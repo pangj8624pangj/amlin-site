@@ -280,7 +280,7 @@ body:has(.prose-wrap) { --wrap: 720px; --prose: 720px; }
   width: 11px; height: 6px; border-left: 1.6px solid var(--accent); border-bottom: 1.6px solid var(--accent);
   transform: rotate(-45deg);
 }
-.plan .btn { width: 100%; }
+.plan .btn { width: 100%; padding-left: 10px; padding-right: 10px; }
 .plan .btn + .btn { margin-top: 10px; }
 .plan .plan-note { font-size: 14px; color: var(--muted); margin-top: 14px; }
 .plans-micro { font-size: 14px; color: var(--muted); margin-top: 26px; }

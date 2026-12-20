@@ -224,6 +224,7 @@
 }
 .home .pricing .plan + .plan { padding-right: 40px; }
 .home .pricing .plan:last-child { padding-right: 0; }
+@media (min-width: 861px) and (max-width: 1000px) { .home .pricing .plan + .plan { padding-left: 24px; padding-right: 16px; } }
 @media (max-width: 860px) { .home .pricing .plan + .plan { padding-right: 0; } }
 
 /* Live Answers section */
