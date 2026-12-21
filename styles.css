@@ -134,14 +134,14 @@ body:has(.prose-wrap) { --wrap: 720px; --prose: 720px; }
 .brand .dot { display: none; }
 .brand-mark { display: block; width: 26px; height: 26px; flex: none; border-radius: 23%; }
 .nav-links { display: flex; align-items: center; gap: 28px; }
-.nav-links a:not(.btn) { color: var(--ink-soft); font-size: 15px; font-weight: 500; }
+.nav-links a:not(.btn) { color: var(--ink-soft); font-size: 16px; font-weight: 500; }
 .nav-links a:not(.btn):hover { color: var(--ink); }
 .nav .btn { padding: 8px 14px; font-size: 14px; }
 
 /* ── buttons ─────────────────────────────────────────── */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  font-family: var(--sans); font-weight: 600; font-size: 15px; line-height: 1.2;
+  font-family: var(--sans); font-weight: 600; font-size: 16px; line-height: 1.2;
   padding: 12px 18px; border-radius: var(--r-md);
   border: 1px solid transparent; cursor: pointer; text-decoration: none;
   transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
@@ -186,7 +186,7 @@ body:has(.prose-wrap) { --wrap: 720px; --prose: 720px; }
 
 /* ── comparison table ────────────────────────────────── */
 .cmp-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
-.cmp { width: 100%; min-width: 620px; border-collapse: collapse; font-size: 15.5px; }
+.cmp { width: 100%; min-width: 620px; border-collapse: collapse; font-size: 15px; }
 .cmp th, .cmp td {
   padding: 14px 16px; text-align: left; vertical-align: top; line-height: 1.5;
   border-bottom: 1px solid var(--line);
@@ -226,7 +226,7 @@ body:has(.prose-wrap) { --wrap: 720px; --prose: 720px; }
 .pillars.four { grid-template-columns: repeat(2, 1fr); }
 .pillar { border-top: 1px solid var(--line-strong); padding: 22px 0 30px; }
 .pillar h3 { font-size: 22px; margin-bottom: 10px; }
-.pillar p { font-size: 16.5px; color: var(--ink-soft); }
+.pillar p { font-size: 16px; color: var(--ink-soft); }
 
 /* a statement band */
 .band { background: var(--accent-deep); color: var(--cream); }
@@ -248,7 +248,7 @@ body:has(.prose-wrap) { --wrap: 720px; --prose: 720px; }
 .faq summary {
   cursor: pointer; list-style: none;
   display: flex; justify-content: space-between; align-items: baseline; gap: 20px;
-  padding: 18px 0; font-weight: 600; font-size: 17px; line-height: 1.45; color: var(--ink);
+  padding: 18px 0; font-weight: 600; font-size: 16px; line-height: 1.45; color: var(--ink);
 }
 .faq summary::-webkit-details-marker { display: none; }
 .faq summary::after {
@@ -257,7 +257,7 @@ body:has(.prose-wrap) { --wrap: 720px; --prose: 720px; }
 }
 .faq details[open] summary::after { transform: rotate(45deg); }
 .faq summary:hover { color: var(--accent-deep); }
-.faq details p { margin: -2px 0 22px; color: var(--ink-soft); font-size: 16.5px; max-width: 62ch; }
+.faq details p { margin: -2px 0 22px; color: var(--ink-soft); font-size: 16px; max-width: 62ch; }
 
 /* ── pricing ─────────────────────────────────────────── */
 .plans { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line-strong); }
@@ -272,7 +272,7 @@ body:has(.prose-wrap) { --wrap: 720px; --prose: 720px; }
   font-variant-numeric: lining-nums tabular-nums; margin: 16px 0 8px;
 }
 .plan .price span { font-family: var(--sans); font-size: 16px; font-weight: 500; color: var(--muted); letter-spacing: 0; }
-.plan .note { font-size: 15px; color: var(--muted); margin-bottom: 22px; }
+.plan .note { font-size: 14px; color: var(--muted); margin-bottom: 22px; }
 .plan ul { list-style: none; margin: 0 0 26px; border-top: 1px solid var(--line); }
 .plan li { position: relative; padding: 11px 0 11px 28px; border-bottom: 1px solid var(--line); font-size: 16px; color: var(--ink-soft); }
 .plan li::before {
@@ -293,12 +293,12 @@ body:has(.prose-wrap) { --wrap: 720px; --prose: 720px; }
 .footer-cols { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 28px 20px; }
 .fcol { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
 .fcol h4 {
-  font-family: var(--sans); font-size: 13px; font-weight: 600; letter-spacing: 0; text-transform: none;
+  font-family: var(--sans); font-size: 14px; font-weight: 600; letter-spacing: 0; text-transform: none;
   color: var(--ink); margin: 0 0 4px;
 }
 .fcol a { color: var(--ink-soft); font-size: 14px; line-height: 1.45; text-decoration: none; }
 .fcol a:hover { color: var(--accent); }
-.copyright { width: 100%; margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+.copyright { width: 100%; margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
 
 /* ── legal and guide prose ───────────────────────────── */
 .prose-wrap {

@@ -12,7 +12,7 @@
 /* a 12-column grid used by most sections */
 .grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; }
 
-.home h2 { font-size: clamp(2rem, 1.15rem + 2.2vw, 3.05rem); line-height: 1.07; letter-spacing: -0.012em; }
+.home h2 { font-size: clamp(1.9rem, 1.2rem + 1.6vw, 2.5rem); line-height: 1.07; letter-spacing: -0.012em; }
 
 /* ── hero ─────────────────────────────────────────────── */
 .hero { padding: clamp(48px, 10vh, 120px) 0 clamp(64px, 10vh, 112px); overflow-x: clip; }
@@ -42,7 +42,7 @@
 
 /* ── the problem ──────────────────────────────────────── */
 .problem .grid { border-top: 1px solid var(--line); padding: clamp(64px, 9vw, 120px) 0 clamp(56px, 8vw, 104px); }
-.problem h2 { grid-column: 1 / -1; font-size: clamp(2.2rem, 1rem + 3.5vw, 4.1rem); line-height: 1.06; }
+.problem h2 { grid-column: 1 / -1; font-size: clamp(2.1rem, 1.1rem + 2.6vw, 3.05rem); line-height: 1.06; }
 .problem h2 span { display: block; }
 /* the second half answers the first: indented, and set lighter */
 .problem h2 .alt { padding-left: 1.55em; font-weight: 330; color: var(--ink); }
@@ -78,7 +78,7 @@
   display: block; font-family: var(--serif); font-weight: 520; font-variation-settings: "SOFT" 30;
   font-size: 21px; line-height: 26px; color: var(--ink);
 }
-.contents span { display: block; margin-top: 2px; font-size: 15px; line-height: 1.45; color: var(--muted); }
+.contents span { display: block; margin-top: 2px; font-size: 14px; line-height: 1.45; color: var(--muted); }
 /* leaders inside the screenshot: a dot on the thing itself, a line out to the edge */
 .pin { position: absolute; left: var(--x); right: 0; top: var(--y); height: 0; pointer-events: none; }
 .pin::before {
@@ -95,14 +95,14 @@
 
 /* ── your dictionary: a short bridge into dictation ───── */
 .dictionary { padding: clamp(40px, 5vw, 72px) 0 clamp(8px, 1.5vw, 24px); }
-.dictionary h2 { grid-column: 4 / span 6; font-size: clamp(1.55rem, 1.05rem + 1.1vw, 2.1rem); margin-bottom: 14px; }
+.dictionary h2 { grid-column: 4 / span 6; font-size: clamp(1.6rem, 1.15rem + 1vw, 2.1rem); margin-bottom: 14px; }
 .dictionary p { grid-column: 4 / span 6; font-size: 19px; line-height: 1.6; color: var(--ink-soft); }
 
 /* ── dictation ────────────────────────────────────────── */
 .dictation .grid { align-items: center; }
 .dictation__copy { grid-column: 1 / span 5; }
 .dictation__copy h2 { margin-bottom: 20px; }
-.dictation__copy p { font-size: 18px; line-height: 1.62; color: var(--ink-soft); }
+.dictation__copy p { font-size: 19px; line-height: 1.6; color: var(--ink-soft); }
 .dictation__copy p + p { margin-top: 16px; }
 .dictation__copy .aside { color: var(--ink); font-weight: 500; }
 .dictation figure { grid-column: 7 / -1; margin: 0; }
@@ -113,7 +113,7 @@
   padding: 16px 18px; margin: 0 28px -14px; position: relative; z-index: 1;
   box-shadow: 0 10px 24px -14px rgba(28, 27, 24, 0.5); min-height: 92px;
 }
-.dd-raw { font-size: 15px; line-height: 1.55; font-style: italic; }
+.dd-raw { font-size: 16px; line-height: 1.55; font-style: italic; }
 .dd-raw .f { color: #e7a38f; }
 .dd-raw .c { color: var(--sage); font-style: normal; }
 .dd-raw .w { opacity: 0; transition: opacity .12s; }
@@ -128,7 +128,7 @@
 .dd-row { padding: 10px 20px; border-bottom: 1px solid var(--line); font-size: 14px; color: var(--ink); }
 .dd-row span { color: var(--muted); margin-right: 10px; }
 .dd-body { padding: 18px 20px 24px; min-height: 196px; }
-.dd-out { font-size: 15.5px; line-height: 1.6; color: var(--ink); }
+.dd-out { font-size: 16px; line-height: 1.6; color: var(--ink); }
 .dd-caret { display: inline-block; width: 1.5px; height: 1.1em; background: var(--accent); vertical-align: -0.18em; margin-left: 1px; animation: dd-blink 1s steps(1) infinite; }
 @keyframes dd-blink { 50% { opacity: 0; } }
 
@@ -147,7 +147,7 @@
 
 /* ── privacy ──────────────────────────────────────────── */
 .privacy { background: var(--accent-deep); color: var(--cream); padding: clamp(80px, 11vw, 148px) 0; }
-.privacy h2 { grid-column: 1 / span 6; color: var(--cream); font-size: clamp(2.3rem, 1.1rem + 3.2vw, 4.1rem); line-height: 1.04; }
+.privacy h2 { grid-column: 1 / span 6; color: var(--cream); font-size: clamp(2.1rem, 1.1rem + 2.6vw, 3.05rem); line-height: 1.04; }
 .privacy__body { grid-column: 7 / -1; padding-top: 0.4em; }
 .privacy p { font-size: 19px; line-height: 1.6; color: rgba(251, 247, 236, 0.86); max-width: 30em; }
 .privacy p + p { margin-top: 20px; }
@@ -160,8 +160,7 @@
 .home-faq h2 { grid-column: 1 / span 4; margin-bottom: 24px; }
 .pricing .sec-head { grid-column: 1 / -1; margin-bottom: 32px; }
 .home .pricing h2, .home .home-faq h2 { font-size: clamp(1.6rem, 1.15rem + 1vw, 2.1rem); line-height: 1.12; }
-.pricing .sec-head h2 { margin-bottom: 12px; }
-.pricing .sec-head p { font-size: 17px; max-width: 22em; }
+.pricing .sec-head h2 { margin-bottom: 0; }
 .pricing .plans, .pricing .plans-micro { grid-column: 1 / -1; }
 .home .pricing .plans { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: none; }
 .home .plan--team { position: relative; }
@@ -213,11 +212,10 @@
   .dd-body { min-height: 236px; }
   .dd-said { margin: 0 12px -14px; }
   .annot .contents { grid-template-columns: 1fr 1fr; gap: 18px 16px; }
-  .contents strong { font-size: 18px; line-height: 23px; }
+  .contents strong { font-size: 19px; line-height: 24px; }
   .contents span { font-size: 14px; }
   .problem h2 .alt { padding-left: 1.1em; }
-  .problem p, .sec-head p, .dictionary p, .todos__lead p, .privacy p, .finale p { font-size: 17px; }
-  .dictation__copy p { font-size: 17px; }
+  .problem p, .sec-head p, .dictionary p, .dictation__copy p, .todos__lead p, .privacy p, .finale p { font-size: 16px; }
   .shot--todo img { aspect-ratio: 1760 / 760; }
 }
 
@@ -231,17 +229,17 @@
 /* Live Answers section */
 .shot--video { background: #1c1b18; line-height: 0; }
 .shot--video video { display: block; width: 100%; height: auto; }
-.live .live__more { margin-top: 14px; font-size: 17px; }
+.live .live__more { margin-top: 14px; font-size: 16px; }
 .live .live__more a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 
 /* Amlin for iPhone (beta) */
-.beta-tag { display: flex; align-items: center; gap: 10px; font-size: 15px !important; font-weight: 500; color: var(--ink) !important; margin-bottom: 16px; }
+.beta-tag { display: flex; align-items: center; gap: 10px; font-size: 16px !important; font-weight: 500; color: var(--ink) !important; margin-bottom: 16px; }
 .beta-tag span { font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 2px 9px; }
 .phones { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 4vw, 56px); max-width: 1040px; }
 .phones img { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto; }
 .phones p { margin: 10px auto 0; max-width: 300px; font-size: 16px; line-height: 1.5; color: var(--ink-soft); }
 .phones strong { color: var(--ink); font-weight: 600; }
-.iphone__beta { margin-top: clamp(28px, 4vw, 44px); font-size: 15px; color: var(--muted); }
+.iphone__beta { margin-top: clamp(28px, 4vw, 44px); font-size: 14px; color: var(--muted); }
 .iphone__beta a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 760px) {
   .phones { grid-template-columns: repeat(3, 72%); gap: 16px; overflow-x: auto; padding-bottom: 8px; margin-right: calc(-1 * var(--gutter)); padding-right: var(--gutter); -webkit-overflow-scrolling: touch; }
