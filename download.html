@@ -83,9 +83,20 @@
       // One download start per session, and never for automation (2026-08-29).
       // Both guards live in ph.js, which also defines amlinTrack, so when it
       // has not loaded there is nothing to capture through anyway.
+      // Amlin only installs on a Mac, and most download starts come from
+      // phones, so each start records whether this device could install it.
+      // iPads in desktop mode also report a Mac platform; touch points tell
+      // them apart. A Mac that starts a download is the base for matching
+      // against the app's own app_installed event.
+      function canInstall() {
+        try {
+          return /^Mac/i.test(navigator.platform || '') && !(navigator.maxTouchPoints > 1);
+        } catch (e) { return null; }
+      }
       function trackDownloadStart(props) {
         if (!window.amlinTrackOnce || !window.amlinIsAutomated) return;
         if (window.amlinIsAutomated()) return;
+        props.installable = canInstall();
         window.amlinTrackOnce('download_clicked', props);
       }
       // The fallback link is a download start too: it fires when the API path
