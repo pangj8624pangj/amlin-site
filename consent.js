@@ -1,6 +1,19 @@
 (function () {
   var GA_ID = 'G-2M4FR77TBB';
-  var KEY = 'amlin-cookie-consent';
+  // The choice covers Google Analytics and PostHog (assets/ph.js). The first
+  // banner named only Google Analytics, so an old "granted" is asked again.
+  // An old "denied" still stands.
+  var KEY = 'amlin-analytics-consent';
+  var OLD_KEY = 'amlin-cookie-consent';
+
+  // ph.js runs later (deferred). It starts if this is already true, and
+  // otherwise waits for the event.
+  window.amlinAnalyticsAllowed = false;
+  function allowAnalytics() {
+    window.amlinAnalyticsAllowed = true;
+    loadGA();
+    document.dispatchEvent(new Event('amlin-analytics-allowed'));
+  }
 
   function loadGA() {
     var s = document.createElement('script');
@@ -32,7 +45,7 @@
     el.setAttribute('role', 'dialog');
     el.setAttribute('aria-label', 'Cookie consent');
     el.innerHTML =
-      '<p>We use Google Analytics cookies to understand how visitors use this site. See our <a href="privacy.html">Privacy Policy</a>.</p>' +
+      '<p>We use Google Analytics and PostHog cookies to understand how visitors use this site. See our <a href="privacy.html">Privacy Policy</a>.</p>' +
       '<div class="cookie-actions">' +
       '<button type="button" class="btn btn-ghost" id="cookie-decline">Decline</button>' +
       '<button type="button" class="btn btn-primary" id="cookie-accept">Accept</button>' +
@@ -41,7 +54,7 @@
     document.getElementById('cookie-accept').onclick = function () {
       try { localStorage.setItem(KEY, 'granted'); } catch (e) {}
       el.remove();
-      loadGA();
+      allowAnalytics();
     };
     document.getElementById('cookie-decline').onclick = function () {
       try { localStorage.setItem(KEY, 'denied'); } catch (e) {}
@@ -50,13 +63,16 @@
   }
 
   var choice = null;
-  try { choice = localStorage.getItem(KEY); } catch (e) {}
+  try {
+    choice = localStorage.getItem(KEY);
+    if (!choice && localStorage.getItem(OLD_KEY) === 'denied') choice = 'denied';
+  } catch (e) {}
 
   if (choice === 'granted') {
-    loadGA();
+    allowAnalytics();
   } else if (choice !== 'denied') {
     if (!needsConsent()) {
-      loadGA();
+      allowAnalytics();
     } else if (document.readyState === 'loading') {
       document.addEventListener('DOMContentLoaded', showBanner);
     } else {

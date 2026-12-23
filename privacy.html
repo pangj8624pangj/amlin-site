@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google Analytics is loaded via consent.js; EU/EEA visitors are asked for consent first -->
+  <!-- Google Analytics and PostHog wait for consent.js; EU/EEA visitors are asked for consent first -->
   <script src="consent.js"></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -39,7 +39,7 @@
     <h2>The short version</h2>
     <ul>
       <li><strong>We do not record or store your meeting audio.</strong> Audio is streamed to our transcription provider, converted to text in real time, and discarded. We never write audio files to disk or keep them.</li>
-      <li><strong>Your notes and transcripts are yours.</strong> They are stored on your device and synced to your account so you can reach them from your other devices.</li>
+      <li><strong>Your notes and transcripts are yours.</strong> Notes are stored on your device and synced to your account so you can reach them from your other devices. Transcripts captured on a Mac stay on that Mac. Transcripts captured on an iPhone sync to your account so you can read them on your Mac.</li>
       <li><strong>No bot joins your meetings.</strong> Amlin captures audio at the operating-system level; it does not join calls as a participant.</li>
       <li>We use a small number of trusted providers to make the product work, listed below.</li>
     </ul>
@@ -49,11 +49,14 @@
     <p>When you sign in with Google, we receive your email address, name, and a Google account identifier. We use this to authenticate you and to associate your notes with your account.</p>
 
     <h3>Your content</h3>
-    <p>Notes you write and transcripts generated during meetings you choose to capture. This content is stored locally on your device and synced to our servers so it is available across your devices. We process it only to provide the service to you.</p>
+    <p>Notes you write and transcripts generated during meetings you choose to capture. This content is stored locally on your device. If you are signed in, your notes and action items sync to our servers so they are available across your devices. Transcripts captured on an iPhone sync too. Transcripts captured on a Mac do not. In both cases, transcript text passes through our servers to our AI provider when you ask Amlin to write or answer something from it. We process your content only to provide the service to you.</p>
 
     <h3>Clipboard history (Mac)</h3>
     <p>The Mac app keeps a history of what you copy, so you can paste it again later. This is on by default and includes text, links, images, and the locations of files you copy. <strong>It is stored only on your Mac.</strong> It does not sync, and it is not sent to us or to any of our service providers. If you paste a copied item into a note, it becomes part of that note.</p>
     <p>Amlin does not save copies that an app marks as private, or copies from password managers it recognizes. Items are deleted 30 days after you last use them unless you pin them or change that setting. You can pause the history, clear it, or turn it off at any time in Settings &rarr; Clipboard.</p>
+
+    <h3>Dictation</h3>
+    <p>Speech recognition for dictation runs on your device, and dictation audio is not sent to us. On a Mac, cleanup runs on your device too, and your dictation history stays there. On an iPhone, the text you dictate is sent to our AI provider for cleanup unless you turn off "Clean up dictation online" in Settings.</p>
 
     <h3>Meeting audio</h3>
     <p>When you start capturing a meeting, Amlin streams microphone and system audio to our transcription provider to produce a live transcript. <strong>The audio is not stored by Amlin</strong>; it is discarded once transcribed. Only the resulting text is kept, as part of your notes.</p>
@@ -61,14 +64,21 @@
     <h3>Calendar and attendees (optional)</h3>
     <p>If you connect Google Calendar (<strong>read-only</strong>), Amlin reads your event details (titles, times, and attendee names) so your meetings appear as notes and to prepare briefings. Event titles and attendee names sync to your account so they are available across your devices. Attendee email addresses are not sent to our servers. Calendar access is optional (you can decline it on Google's consent screen and still use Amlin), and we never modify your calendar.</p>
 
+    <h3>Live Answers and Team Knowledge (Team accounts)</h3>
+    <p>If your team uses Live Answers, the last minute or so of the conversation is sent to our AI provider, Anthropic, so Amlin can spot a product question. We do not store that text. When it finds a question, Amlin rephrases it and uses Anthropic and Voyage AI to find and write an answer from your team's documents.</p>
+    <p>We keep the rephrased question for 90 days so your team's admins can see what went unanswered. We do not store the transcript or the customer's name with it. An admin can turn this log off, which deletes it.</p>
+    <p>Documents and web pages your admin adds to Team Knowledge are stored on our servers as text until the admin removes them.</p>
+
     <h3>Usage information</h3>
-    <p>We record aggregate usage, such as meeting-hours and the number of AI queries, to enforce plan limits and support billing. We keep basic diagnostic logs to operate the service reliably.</p>
+    <p>We record usage, such as meeting-hours and the number of AI queries, to enforce plan limits and support billing. We keep basic diagnostic logs to operate the service reliably.</p>
+    <p>The Amlin apps also send usage statistics: which features are used, how often, how long things take, and error codes. They are linked to a random install ID or your account ID, not your name or email address, and never include your notes, transcripts, dictated text, or copied items. We use PostHog, hosted in the EU, to analyze them. You can turn this off in Settings under "Share anonymous usage statistics". Activity our servers need to record to run your account, such as sign-ins and plan limits, is still recorded and analyzed in PostHog.</p>
+    <p>If you choose to send us a problem report, it can include diagnostic detail. We keep reports for 60 days.</p>
 
     <h3>Payment information</h3>
     <p>Payments are handled by our payment processor, Stripe, which acts as Merchant of Record. We do not receive or store your full card details.</p>
 
     <h3>Website analytics &amp; cookies</h3>
-    <p>Our website (amlin.ai) uses Google Analytics to help us understand how visitors find and use the site: for example, which pages are visited, how visitors arrive, and the general region they visit from. Google Analytics sets cookies and collects information such as your device and browser type, approximate location, and the pages you view. We use this information only in aggregate to improve the site; we do not use it to identify you. You can learn how Google handles this data in <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>, and you can opt out with the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics opt-out browser add-on</a> or by blocking cookies in your browser. If you visit from the EU/EEA or UK, we ask for your consent before loading Google Analytics, and no analytics cookies are set unless you accept; to change your choice later, clear this site's data in your browser and revisit. The Amlin app itself does not use Google Analytics.</p>
+    <p>Our website (amlin.ai) uses Google Analytics and PostHog to help us understand how visitors find and use the site: for example, which pages are visited, how visitors arrive, and the general region they visit from. Google Analytics sets cookies and collects information such as your device and browser type, approximate location, and the pages you view. PostHog records page views and download starts. It does not record your clicks, what you type, or your screen. We use this information only in aggregate to improve the site; we do not use it to identify you. You can learn how Google handles this data in <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>, and you can opt out with the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics opt-out browser add-on</a> or by blocking cookies in your browser. If you visit from the EU/EEA or UK, we ask for your consent before loading Google Analytics or PostHog, and no analytics cookies are set unless you accept; to change your choice later, clear this site's data in your browser and revisit. The Amlin app does not use Google Analytics.</p>
 
     <h3>Support chat</h3>
     <p>Our website uses Intercom to provide the chat messenger you can use to reach us. Intercom sets cookies that are needed to operate the messenger (for example, to keep your conversation as you move between pages) and processes the messages and any contact details you choose to share with us, along with basic device and browser information. You can read how Intercom handles this data in <a href="https://www.intercom.com/legal/privacy" target="_blank" rel="noopener">Intercom's Privacy Policy</a>.</p>
@@ -79,10 +89,12 @@
       <tr><th>Provider</th><th>Purpose</th><th>Data involved</th></tr>
       <tr><td>Google</td><td>Sign-in &amp; optional read-only Calendar</td><td>Account identity, calendar events</td></tr>
       <tr><td>Deepgram</td><td>Speech-to-text transcription</td><td>Live meeting audio (not retained by Amlin)</td></tr>
-      <tr><td>Anthropic</td><td>AI summaries, enhancement &amp; chat</td><td>Your notes and transcript text</td></tr>
+      <tr><td>Anthropic</td><td>AI summaries, enhancement &amp; chat</td><td>Your notes and transcript text, text you dictate on an iPhone, and, for Live Answers, recent conversation text and your team's documents</td></tr>
+      <tr><td>Voyage AI</td><td>Searching Team Knowledge for Live Answers</td><td>Your team's documents as text, and rephrased customer questions</td></tr>
       <tr><td>Fly.io</td><td>Hosting &amp; sync storage</td><td>Notes, transcripts, account &amp; usage data</td></tr>
       <tr><td>Stripe</td><td>Payments (Merchant of Record)</td><td>Billing details you provide at checkout</td></tr>
       <tr><td>Google Analytics</td><td>Website traffic measurement</td><td>Cookies, device &amp; browser info, pages visited on amlin.ai</td></tr>
+      <tr><td>PostHog</td><td>App &amp; website usage analytics (EU)</td><td>Feature use, counts, durations, error codes, account or install ID, pages visited on amlin.ai</td></tr>
       <tr><td>Intercom</td><td>Website support chat</td><td>Messages you send us, contact details you provide, cookies &amp; device info</td></tr>
     </table>
     <p>Each provider processes data under its own terms. We encourage you to review the retention settings we have in place; we configure providers for minimal retention where that option is available.</p>

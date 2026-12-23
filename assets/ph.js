@@ -57,23 +57,67 @@
     (e.__SV = 1));
 })(document, window.posthog || []);
 
-posthog.init("phc_wGpaRh2SCxAxyDbPH3sBd3ConnZ2rbdsDHLXUYGbzjKc", {
-  api_host: "https://eu.i.posthog.com",
-  autocapture: false,
-  // Explicit pageview below instead of the library's automatic one: verified
-  // 2026-08-15 that the automatic capture never fired on these pages, so the
-  // pageview is sent by our own line — one code path, deterministic in every
-  // browser, and it cannot double-count because automatic capture is off.
-  capture_pageview: false,
-  disable_session_recording: true,
-  disable_surveys: true,
-  person_profiles: "identified_only",
-});
-posthog.capture("$pageview");
+/* Nothing below may run before consent.js allows it: EU/EEA and UK visitors are
+ * asked first, and a "Decline" covers PostHog as well as Google Analytics.
+ * Calls made while waiting are held in memory and dropped with the page. */
+var amlinPhStarted = false;
+var amlinPhWaiting = [];
+function amlinPhStart() {
+  if (amlinPhStarted) return;
+  amlinPhStarted = true;
+  posthog.init("phc_wGpaRh2SCxAxyDbPH3sBd3ConnZ2rbdsDHLXUYGbzjKc", {
+    api_host: "https://eu.i.posthog.com",
+    autocapture: false,
+    // Explicit pageview below instead of the library's automatic one: verified
+    // 2026-08-15 that the automatic capture never fired on these pages, so the
+    // pageview is sent by our own line — one code path, deterministic in every
+    // browser, and it cannot double-count because automatic capture is off.
+    capture_pageview: false,
+    disable_session_recording: true,
+    disable_surveys: true,
+    person_profiles: "identified_only",
+  });
+  posthog.capture("$pageview");
+  amlinPhWaiting.splice(0).forEach(function (call) {
+    call();
+  });
+}
+
+/* Before 2026-12-23 PostHog ran without asking. Remove what it left behind for
+ * anyone who has not agreed. */
+function amlinPhForget() {
+  try {
+    Object.keys(localStorage).forEach(function (k) {
+      if (/^(ph_|__ph_)/.test(k)) localStorage.removeItem(k);
+    });
+    document.cookie.split(";").forEach(function (c) {
+      var name = c.split("=")[0].trim();
+      if (!/^(ph_|__ph_)/.test(name)) return;
+      var gone = name + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/";
+      document.cookie = gone;
+      document.cookie = gone + "; domain=." + location.hostname.replace(/^www\./, "");
+    });
+  } catch (e) {
+    /* storage blocked: nothing was kept */
+  }
+}
+
+if (window.amlinAnalyticsAllowed) {
+  amlinPhStart();
+} else {
+  amlinPhForget();
+  document.addEventListener("amlin-analytics-allowed", amlinPhStart);
+}
 
 /* Tiny guarded helper so page scripts never depend on load order or break if
  * the CDN is blocked: the stub above queues calls made before array.js lands. */
 window.amlinTrack = function (name, props) {
+  if (!amlinPhStarted) {
+    amlinPhWaiting.push(function () {
+      window.amlinTrack(name, props);
+    });
+    return;
+  }
   try {
     window.posthog && window.posthog.capture(name, props || {});
   } catch (e) {
@@ -113,6 +157,12 @@ window.amlinIsAutomated = function () {
  * while the DMG finishes) counted the same download twice: 2026-08-29 05:22:12
  * and 05:22:22 were one person, ten seconds apart. */
 window.amlinTrackOnce = function (name, props) {
+  if (!amlinPhStarted) {
+    amlinPhWaiting.push(function () {
+      window.amlinTrackOnce(name, props);
+    });
+    return false;
+  }
   var key = "amlin_once_" + name;
   try {
     if (sessionStorage.getItem(key)) return false;
