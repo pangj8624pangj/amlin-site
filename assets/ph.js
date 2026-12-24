@@ -7,6 +7,10 @@
  *   - session recording OFF.
  *   - person_profiles identified_only: anonymous visitors never become
  *     person profiles.
+ * Later additions, all on download.html and equally content-free:
+ * pro_landing_viewed, download_blocked_mobile (a phone or tablet reached the
+ * download page and was shown the send-to-Mac options) and download_link_sent
+ * (they tapped email or copy).
  * The token below is the public project write key — the same value already
  * shipped inside every desktop build; it can only ingest, never read.
  *
