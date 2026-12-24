@@ -114,6 +114,11 @@
     document.addEventListener('visibilitychange', function () { watch(onScreen && !document.hidden); });
   })();
 
+  // ---- Live Answers video: with reduced motion it waits for the visitor ----
+  if (reduced) all(document, '.film video').forEach(function (v) {
+    v.autoplay = false; v.pause(); v.controls = true;
+  });
+
   // ---- iPhone beta: hand the request to the site's Intercom messenger ----
   // The visitor sends the message, so nothing leaves the page on its own.
   // Without Intercom (blocked, offline) it falls back to an email.

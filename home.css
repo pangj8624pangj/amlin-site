@@ -108,14 +108,14 @@
 
 /* ── quotes ──────────────────────────────────────────── */
 .proof { background: var(--deep); color: var(--cream); padding: clamp(44px, 5vw, 76px) 0; }
-.quotes { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); align-items: end; }
-.quotes blockquote { font: 400 clamp(24px, 2.5vw, 37px)/1.2 var(--serif); letter-spacing: -0.012em; text-wrap: pretty; }
-.quotes .second blockquote { font-size: clamp(20px, 1.7vw, 25px); line-height: 1.3; }
-.quotes figcaption { display: flex; align-items: center; gap: 13px; margin-top: 24px; font-size: 15px; line-height: 1.35; }
+.quotes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(40px, 6vw, 96px); }
+.quotes figure { display: flex; flex-direction: column; }
+.quotes blockquote { font: 400 clamp(23px, 2.1vw, 31px)/1.25 var(--serif); letter-spacing: -0.012em; text-wrap: pretty; }
+.quotes figcaption { display: flex; align-items: center; gap: 13px; margin-top: auto; padding-top: 28px; font-size: 15px; line-height: 1.35; }
 .quotes figcaption b { display: block; font-size: 16px; }
 .quotes figcaption span span { color: #c4d8d2; }
 .face { flex: none; display: grid; place-items: center; width: 50px; height: 50px; border-radius: 50%; background: var(--coral); color: var(--deep); font: 560 19px var(--serif); }
-.second .face { background: var(--sun); }
+.quotes figure + figure .face { background: var(--sun); }
 
 /* ── shared by the color sections ────────────────────── */
 .scene { padding: clamp(64px, 8vw, 128px) 0; }
@@ -124,8 +124,6 @@
 .top { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 24px clamp(32px, 6vw, 96px); align-items: end; margin-bottom: clamp(32px, 4vw, 56px); }
 .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
 .split .lead { margin-top: 24px; }
-.split .lead + .lead { margin-top: 14px; }
-.split .btn { margin-top: 28px; }
 
 /* ── to-dos ──────────────────────────────────────────── */
 .todos { background: var(--sun); color: var(--sun-ink); }
@@ -172,15 +170,13 @@
 
 /* ── live answers ────────────────────────────────────── */
 .answers { background: var(--coral-pale); color: var(--deep); }
-.answers figcaption { font-size: 14px; margin-top: 14px; }
-.callbig { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 12px; background: #16201e; border-radius: 18px; box-shadow: 0 34px 60px -28px rgba(90, 31, 13, 0.6); }
-.callbig img { display: block; width: 100%; height: auto; border-radius: 10px; }
-.card { position: relative; grid-column: 1 / -1; width: min(470px, 92%); margin: -46px auto 14px; padding: 18px 20px; background: #1b2422; color: #f4f1e8; border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 14px; font-size: 15px; line-height: 1.42; }
-.card strong { display: block; font-size: 19px; line-height: 1.3; margin: 8px 0; }
-.home .card ul { list-style: disc; padding-left: 19px; }
-.card__q, .card__none { color: #bcc9c4; }
-.card__none { margin-top: 10px; }
-.card__src { border-top: 1px solid rgba(255, 255, 255, 0.18); margin-top: 12px; padding-top: 10px; text-decoration: underline; text-underline-offset: 3px; }
+.answers figcaption { font-size: 14px; }
+.answers .btn { margin-top: 24px; }
+/* The video has a beige margin baked in. Show only the call window: it spans
+   x 75 to 565 and y 37 to 323 of a 640 by 360 frame. */
+.film { aspect-ratio: 490 / 286; max-width: 1080px; margin: 0 auto; overflow: hidden; border-radius: 14px; background: #14181b; box-shadow: 0 34px 60px -28px rgba(90, 31, 13, 0.6); }
+.film video { display: block; width: 130.61%; max-width: none; height: auto; margin: -7.55% 0 0 -15.31%; }
+.answers figcaption { max-width: 1080px; margin: 14px auto 0; }
 
 /* ── privacy ─────────────────────────────────────────── */
 .private { background: var(--deep); color: var(--cream); }
@@ -256,8 +252,10 @@
   .list label { grid-template-columns: 28px minmax(0, 1fr) auto; gap: 4px 12px; }
   .list small { grid-column: 2; grid-row: 2; }
   .list em { grid-column: 3; grid-row: 1; }
-  .card { margin-top: -24px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .home *, .home *::before, .home *::after { transition: none !important; }
+  /* the video waits with its controls showing, so it can't be cropped */
+  .film { aspect-ratio: 16 / 9; }
+  .film video { width: 100%; margin: 0; }
 }
