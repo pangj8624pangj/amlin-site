@@ -13,31 +13,27 @@
   <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-  <link rel="stylesheet" href="styles.css?v=17" />
+  <link rel="stylesheet" href="styles.css?v=18" />
   <style>
-    .dl-wrap { min-height: 78vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 40px 24px; }
-    .dl-card h1 { font-size: clamp(28px, 5vw, 40px); margin-bottom: 14px; }
-    .dl-card p { font-size: 17px; color: var(--ink-soft); margin: 0 auto 10px; max-width: 460px; }
-    .dl-spin { width: 34px; height: 34px; margin: 0 auto 24px; border: 3px solid var(--accent-tint-2); border-top-color: var(--accent); border-radius: 50%; animation: dl-spin 0.8s linear infinite; }
+    .dl-spin { width: 38px; height: 38px; margin: 0 auto 28px; border: 3px solid rgba(10, 63, 58, 0.2); border-top-color: var(--deep); border-radius: 50%; animation: dl-spin 0.8s linear infinite; }
     @keyframes dl-spin { to { transform: rotate(360deg); } }
-    .dl-card .muted { font-size: 14px; color: var(--muted); margin-top: 20px; }
-    .dl-card .muted a { color: var(--accent); text-decoration: underline; }
+    @media (prefers-reduced-motion: reduce) { .dl-spin { animation-duration: 4s; } }
+    .dl-card .muted { font-size: 16px; margin-top: 24px; }
     /* JUN-133: shown only when Stripe's after-payment redirect lands here with ?pro=1 */
-    .pro-card { margin: 26px auto 0; max-width: 460px; text-align: left; background: var(--accent-tint); border: 1px solid var(--accent-tint-2); border-radius: 12px; padding: 18px 20px; }
-    .pro-card .pro-badge { color: var(--accent); font-weight: 700; margin-bottom: 8px; font-size: 15px; }
-    .pro-card p { font-size: 15px; margin: 0 0 4px; max-width: none; }
+    .pro-card { margin: 36px auto 0; max-width: 500px; text-align: left; background: var(--note); color: var(--ink); border-radius: 18px; padding: 24px 28px; }
+    .pro-card .pro-badge { font: 500 25px/1.2 var(--serif); color: var(--deep); margin-bottom: 8px; }
+    .pro-card p { font-size: 16px; margin: 0 0 4px; max-width: none; }
     .pro-card ol { margin: 8px 0 0 20px; padding: 0; }
-    .pro-card li { margin: 7px 0; font-size: 15px; color: var(--ink-soft); }
+    .pro-card li { margin: 8px 0; font-size: 16px; }
     /* Phones and tablets cannot install a Mac app, so they get a way to send
        the link to their Mac in place of a download. */
-    .dl-phone .dl-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 22px 0 6px; }
-    .dl-phone .dl-iphone { font-size: 15px; margin-top: 18px; }
-    .dl-phone .dl-iphone a { color: var(--accent); text-decoration: underline; }
-    .pro-card .pro-fineprint { font-size: 13px; color: var(--muted); margin-top: 12px; }
+    .dl-phone .dl-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 26px 0 8px; }
+    .dl-phone .dl-iphone { font-size: 16px; margin-top: 22px; }
+    .pro-card .pro-fineprint { font-size: 14px; color: var(--muted); margin-top: 12px; }
   </style>
   <script defer src="assets/ph.js"></script>
 </head>
-<body>
+<body class="msg">
   <nav class="nav">
     <div class="wrap">
       <a class="brand" href="index.html" style="text-decoration:none"><img class="brand-mark" src="assets/icon.svg" alt="" width="26" height="26" />Amlin<span class="dot">.</span></a>
@@ -49,7 +45,7 @@
     </div>
   </nav>
 
-  <main class="dl-wrap">
+  <main>
     <div class="dl-card">
       <div id="dl-mac">
         <div class="dl-spin" aria-hidden="true"></div>
@@ -71,7 +67,7 @@
            here with ?pro=1; the block below is the missing "now what" that tells
            purchasers their plan activates by signing in with the checkout email. -->
       <div class="pro-card" id="pro-card" hidden>
-        <p class="pro-badge">✓ Payment received</p>
+        <p class="pro-badge">Payment received</p>
         <p><b>Two steps to activate Pro:</b></p>
         <ol>
           <li id="pro-step-install">Install Amlin from the download that just started (drag it into Applications and open it).</li>
