@@ -6,7 +6,7 @@ Key facts (checked August 2026):
 
 - Platform: macOS 13 or later, Apple silicon. No Windows or Android app. Amlin for iPhone, with meeting notes and dictation, is in beta.
 - Works with Zoom, Google Meet, Microsoft Teams, and anything else that plays sound on the Mac. No bot joins the call; other participants install nothing.
-- Meeting audio is streamed for live transcription to Deepgram, which may use it to improve its speech models. It is never written to disk or stored by Amlin. Only notes and transcript text remain.
+- Meeting audio is streamed for live transcription to Deepgram, which keeps it to improve its speech models. It is never written to disk or stored by Amlin. Only notes and transcript text remain.
 - Dictation works in any app (hold a key, speak, get cleaned-up text) and runs entirely on-device. It is included in the free plan and never metered.
 - Dictation formats for the destination: emails arrive with greetings and paragraph breaks in place, spoken "new line" becomes a real line break, asking for a bullet list produces real bullet points, and spoken emoji requests are inserted as emoji.
 - Clipboard history: Amlin for Mac remembers copied text, links, images, and files. Control Command V opens a searchable list in any app, and the chosen item is pasted at the cursor. By default it keeps 200 items for 30 days after last use; pinned items stay. It is on by default, included in every plan, and stored only on the Mac: it does not sync, and Amlin's AI does not read it. Details: https://help.amlin.ai/en/articles/19249710-clipboard-history

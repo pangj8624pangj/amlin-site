@@ -38,7 +38,7 @@
 
     <h2>The short version</h2>
     <ul>
-      <li><strong>We do not record or store your meeting audio.</strong> Audio is streamed to our transcription provider, Deepgram, and converted to text in real time. We never write audio files to disk or keep them. Deepgram may keep meeting audio and use it to improve its speech models.</li>
+      <li><strong>We do not record or store your meeting audio.</strong> Audio is streamed to our transcription provider, Deepgram, and converted to text in real time. We never write audio files to disk or keep them. Deepgram keeps the audio and its transcript to improve its speech models.</li>
       <li><strong>Your notes and transcripts are yours.</strong> Notes are stored on your device and synced to your account so you can reach them from your other devices. Transcripts captured on a Mac stay on that Mac. Transcripts captured on an iPhone sync to your account so you can read them on your Mac.</li>
       <li><strong>No bot joins your meetings.</strong> Amlin captures audio at the operating-system level; it does not join calls as a participant.</li>
       <li>We use a small number of trusted providers to make the product work, listed below.</li>
@@ -59,7 +59,7 @@
     <p>Speech recognition for dictation runs on your device, and dictation audio is not sent to us. On a Mac, cleanup runs on your device too, and your dictation history stays there. On an iPhone, the text you dictate is sent to our AI provider for cleanup unless you turn off "Clean up dictation online" in Settings.</p>
 
     <h3>Meeting audio</h3>
-    <p>When you start capturing a meeting, Amlin streams microphone and system audio to our transcription provider, Deepgram, to produce a live transcript. <strong>The audio is not stored by Amlin.</strong> We keep only the resulting text, as part of your notes. Under its own terms, Deepgram may keep meeting audio and use it to improve its speech models.</p>
+    <p>When you start capturing a meeting, Amlin streams microphone and system audio to our transcription provider, Deepgram, to produce a live transcript. <strong>The audio is not stored by Amlin.</strong> We keep only the resulting text, as part of your notes. Under its own terms, Deepgram keeps the audio we send and the transcript it produces, and uses them to improve its speech models. Its <a href="https://developers.deepgram.com/trust-security/your-data">data page</a> explains how it handles them.</p>
 
     <h3>Calendar and attendees (optional)</h3>
     <p>If you connect Google Calendar (<strong>read-only</strong>), Amlin reads your event details (titles, times, and attendee names) so your meetings appear as notes and to prepare briefings. Event titles and attendee names sync to your account so they are available across your devices. Attendee email addresses are not sent to our servers. Calendar access is optional (you can decline it on Google's consent screen and still use Amlin), and we never modify your calendar.</p>
@@ -88,7 +88,7 @@
     <table>
       <tr><th>Provider</th><th>Purpose</th><th>Data involved</th></tr>
       <tr><td>Google</td><td>Sign-in &amp; optional read-only Calendar</td><td>Account identity, calendar events</td></tr>
-      <tr><td>Deepgram</td><td>Speech-to-text transcription</td><td>Live meeting audio (not stored by Amlin; Deepgram may keep it and use it to improve its speech models)</td></tr>
+      <tr><td>Deepgram</td><td>Speech-to-text transcription</td><td>Live meeting audio and its transcript. Amlin does not store the audio; Deepgram keeps both to improve its speech models</td></tr>
       <tr><td>Anthropic</td><td>AI summaries, enhancement &amp; chat</td><td>Your notes and transcript text, text you dictate on an iPhone, and, for Live Answers, recent conversation text and your team's documents</td></tr>
       <tr><td>Voyage AI</td><td>Searching Team Knowledge for Live Answers</td><td>Your team's documents as text, and rephrased customer questions</td></tr>
       <tr><td>Fly.io</td><td>Hosting &amp; sync storage</td><td>Notes, transcripts, account &amp; usage data</td></tr>
