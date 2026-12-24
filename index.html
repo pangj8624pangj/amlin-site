@@ -23,7 +23,7 @@
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="styles.css?v=17" />
-  <link rel="stylesheet" href="home.css?v=15" />
+  <link rel="stylesheet" href="home.css?v=16" />
   <script defer src="assets/ph.js"></script>
   <script type="application/ld+json">
   {
@@ -57,7 +57,7 @@
         "applicationCategory": "BusinessApplication",
         "url": "https://amlin.ai/",
         "image": "https://amlin.ai/assets/desktop-note.jpg?v=2",
-        "description": "Amlin is a macOS app that combines an AI meeting notepad, live answers to customer questions during calls, system-wide voice dictation, and a self-filling to-do list. No bot joins calls; meeting audio is never stored.",
+        "description": "Amlin is a macOS app that combines an AI meeting notepad, live answers to customer questions during calls, system-wide voice dictation, a self-filling to-do list, and clipboard history. No bot joins calls; meeting audio is never stored.",
         "offers": [
           { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD" },
           { "@type": "Offer", "name": "Pro (monthly)", "price": "10", "priceCurrency": "USD" },
@@ -190,6 +190,36 @@
       </div>
     </section>
 
+    <section class="sec clip" id="clipboard">
+      <div class="wrap grid">
+        <div class="clip__copy">
+          <h2>Paste what you copied last week.</h2>
+          <p>Amlin also remembers what you copy: text, links, images, and files. Press Control Command V in any app, find the address or the link you copied days ago, and it pastes where your cursor is. Pin the ones you use all the time.</p>
+          <p class="aside">Included on every plan. The history stays on your Mac, and Amlin&rsquo;s AI never reads it.</p>
+          <p class="clip__more"><a href="https://help.amlin.ai/en/articles/19249710-clipboard-history" target="_blank" rel="noopener">How clipboard history works</a></p>
+        </div>
+        <figure>
+          <div class="shot cb" role="img" aria-label="Amlin's clipboard history: a searchable list of copied text, a link, an image and a file, with a pinned address selected and shown in full.">
+            <div class="cb-head"><span class="cb-q">Search what you copied</span><span class="cb-f"><b>All</b><span>Text</span><span>Links</span><span>Images</span><span>Files</span><span>Pinned</span></span></div>
+            <div class="cb-main">
+              <div class="cb-list">
+              <div class="cb-row is-on"><svg class="cb-ic" viewBox="0 0 16 16"><path d="M2 4h12M2 8h12M2 12h7"/></svg><span class="cb-t">Meridian Studio, 48 Harbor Street, Floor 3</span><svg class="cb-pin" viewBox="0 0 16 16"><path d="M5 2h6v1.2l-1 .8v3l2 2v1.2H8.6V14h-1.2v-3.8H4V9l2-2V4l-1-.8z"/></svg><kbd>⌘1</kbd></div>
+              <div class="cb-row"><svg class="cb-ic" viewBox="0 0 16 16"><path d="M2 4h12M2 8h12M2 12h7"/></svg><span class="cb-t">The beta invite list goes out Thursday</span><kbd>⌘2</kbd></div>
+              <div class="cb-row"><svg class="cb-ic" viewBox="0 0 16 16"><path d="M6.5 9.5l3-3M7.5 4.5l1.6-1.6a2.8 2.8 0 0 1 4 4L11.5 8.5M8.5 11.5l-1.6 1.6a2.8 2.8 0 0 1-4-4L4.5 7.5"/></svg><span class="cb-t">https://meridian.example/docs/api-scope</span><kbd>⌘3</kbd></div>
+              <div class="cb-row"><svg class="cb-ic" viewBox="0 0 16 16"><rect x="2" y="3" width="12" height="10" rx="1.5"/><path d="M2.5 11.5l3.5-3.5 3 3 1.8-1.8 2.7 2.7"/></svg><span class="cb-t">Image 1280 × 720</span><i class="cb-thumb"></i><kbd>⌘4</kbd></div>
+              <div class="cb-row"><svg class="cb-ic" viewBox="0 0 16 16"><path d="M4 2h5l3.5 3.5V14H4z M9 2v3.5h3.5"/></svg><span class="cb-t">Meridian kickoff agenda.pdf</span><kbd>⌘5</kbd></div>
+              <div class="cb-row"><svg class="cb-ic" viewBox="0 0 16 16"><path d="M2 4h12M2 8h12M2 12h7"/></svg><span class="cb-t">PO 20418, net 30, attention accounts payable</span><kbd>⌘6</kbd></div>
+              <div class="cb-row"><svg class="cb-ic" viewBox="0 0 16 16"><path d="M2 4h12M2 8h12M2 12h7"/></svg><span class="cb-t">Thanks for making the time today. Notes below.</span><kbd>⌘7</kbd></div>
+              </div>
+              <div class="cb-prev"><p>Meridian Studio<br />48 Harbor Street, Floor 3<br />Portland, ME 04101</p><div>Mail<br />6 days ago</div></div>
+            </div>
+            <div class="cb-foot"><span><b>Return</b> paste</span><span><b>⇧ Return</b> plain text</span><span><b>⌘P</b> pin</span><span class="cb-stay">Stays on this Mac</span></div>
+          </div>
+          <figcaption class="shot-cap">Everything you copied, one shortcut away</figcaption>
+        </figure>
+      </div>
+    </section>
+
     <section class="sec iphone" id="iphone">
       <div class="wrap">
         <div class="sec-head">
@@ -274,6 +304,7 @@
               <li>10 Ask queries per month</li>
               <li>Notepad, live transcription, and summaries</li>
               <li>Unlimited system-wide dictation</li>
+              <li>Clipboard history on your Mac</li>
             </ul>
             <a class="btn btn-ghost" href="download.html">Download for Mac</a>
           </div>
