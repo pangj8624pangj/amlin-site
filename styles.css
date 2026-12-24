@@ -1,7 +1,7 @@
 /* Amlin site styles, shared by every page.
 
    Warm paper, near-black ink, and the mark's teal for anything you can act on.
-   Fraunces (the app's serif) sets headings at a book weight; Hanken Grotesk
+   Newsreader (the app's serif) sets headings at a book weight; Schibsted Grotesk
    sets everything else. Left-aligned, hairline rules instead of boxes, no
    decoration that is not doing a job. Page-specific layout for the home page
    lives in home.css. */
@@ -35,8 +35,8 @@
   /* a Mac window resting on paper: a hairline edge and a short, soft drop */
   --shadow-window: 0 0 0 1px rgba(28, 27, 24, 0.1), 0 1px 2px rgba(28, 27, 24, 0.04), 0 12px 28px -18px rgba(28, 27, 24, 0.26);
 
-  --serif: "Fraunces", Georgia, "Times New Roman", serif;
-  --sans: "Hanken Grotesk", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --sans: "Schibsted Grotesk", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
 
   --r-sm: 6px;
   --r-md: 8px;
@@ -86,7 +86,6 @@ a:hover { color: var(--accent-deep); }
 h1, h2, h3 {
   font-family: var(--serif);
   font-weight: 460;
-  font-variation-settings: "SOFT" 30;
   line-height: 1.1;
   letter-spacing: -0.008em;
   color: var(--ink);
@@ -127,11 +126,14 @@ body:has(.prose-wrap) { --wrap: 720px; --prose: 720px; }
 .brand {
   display: inline-flex; align-items: center; gap: 10px;
   font-family: var(--serif); font-weight: 560; font-size: 21px;
-  font-variation-settings: "SOFT" 30;
   letter-spacing: -0.01em; color: var(--ink); text-decoration: none;
 }
 .brand:hover { color: var(--ink); }
 .brand .dot { display: none; }
+/* Newsreader sits high in its line box: drop the word, keep the mark in place,
+   so the two share a centre line. */
+.brand { position: relative; top: 0.09em; }
+.brand > svg, .brand > img { position: relative; top: -0.09em; }
 .brand-mark { display: block; width: 26px; height: 26px; flex: none; border-radius: 23%; }
 .nav-links { display: flex; align-items: center; gap: 28px; }
 .nav-links a:not(.btn) { color: var(--ink-soft); font-size: 16px; font-weight: 500; }
@@ -267,7 +269,7 @@ body:has(.prose-wrap) { --wrap: 720px; --prose: 720px; }
 .plan--pro::before { content: ""; position: absolute; left: 0; right: 0; top: -1px; border-top: 2px solid var(--accent); }
 .plan h3 { font-size: 24px; }
 .plan .price {
-  font-family: var(--serif); font-weight: 420; font-variation-settings: "SOFT" 30;
+  font-family: var(--serif); font-weight: 420;
   font-size: clamp(44px, 5vw, 60px); line-height: 1; color: var(--ink);
   font-variant-numeric: lining-nums tabular-nums; margin: 16px 0 8px;
 }
@@ -337,7 +339,7 @@ body:has(.prose-wrap) { --wrap: 720px; --prose: 720px; }
 .dict-said { display: flex; gap: 12px; font-size: 16px; color: var(--muted); font-style: italic; line-height: 1.55; }
 .dict-said .dict-ic { flex: none; font-style: normal; }
 .dict-to { font-size: 14px; font-weight: 600; color: var(--accent); margin: 18px 0 10px; }
-.dict-out { font-family: var(--serif); font-variation-settings: "SOFT" 30; font-size: 21px; line-height: 1.45; color: var(--ink); }
+.dict-out { font-family: var(--serif); font-size: 21px; line-height: 1.45; color: var(--ink); }
 
 /* ── cookie consent banner (consent.js) ──────────────── */
 .cookie-banner {

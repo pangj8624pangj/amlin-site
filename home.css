@@ -20,12 +20,12 @@
 .hero h1 {
   grid-column: 1 / -1;
   font-size: clamp(2.6rem, 1.1rem + 4.5vw, 5rem);
-  font-weight: 440; line-height: 1.02; letter-spacing: -0.016em;
+  font-weight: 440; line-height: 1.02; letter-spacing: -0.02em;
 }
 .hero h1 { text-wrap: wrap; }
 .hero h1 > span { display: block; }
 .hero__body { grid-column: 1 / span 6; margin-top: clamp(26px, 3.2vw, 40px); }
-.hero .lede { font-size: clamp(18px, 1.45vw, 21px); line-height: 1.5; color: var(--ink-soft); max-width: 31em; }
+.hero .lede { text-wrap: pretty; font-size: clamp(18px, 1.45vw, 21px); line-height: 1.5; color: var(--ink-soft); max-width: 31em; }
 .hero .cta-row { margin-top: 30px; }
 .hero .btn, .finale .btn { padding: 14px 22px; font-size: 16px; }
 .hero .micro { margin-top: 16px; }
@@ -75,7 +75,7 @@
   border-top: 1px solid rgba(20, 107, 98, 0.55);
 }
 .contents strong {
-  display: block; font-family: var(--serif); font-weight: 520; font-variation-settings: "SOFT" 30;
+  display: block; font-family: var(--serif); font-weight: 520;
   font-size: 21px; line-height: 26px; color: var(--ink);
 }
 .contents span { display: block; margin-top: 2px; font-size: 14px; line-height: 1.45; color: var(--muted); }
@@ -176,7 +176,7 @@
 @supports not (overflow: clip) { .finale { overflow: hidden; } }
 .home .finale h2 {
   font-size: clamp(2.6rem, 1.1rem + 4.5vw, 5rem);
-  font-weight: 440; line-height: 1.02; letter-spacing: -0.016em;
+  font-weight: 440; line-height: 1.02; letter-spacing: -0.02em;
   /* breaks after "your" by measure: balanced wrapping misplaces the stroke anchor */
   max-width: 6.8em; text-wrap: wrap;
 }
@@ -224,7 +224,8 @@
 }
 .home .pricing .plan + .plan { padding-right: 40px; }
 .home .pricing .plan:last-child { padding-right: 0; }
-@media (min-width: 861px) and (max-width: 1000px) { .home .pricing .plan + .plan { padding-left: 24px; padding-right: 16px; } }
+@media (min-width: 861px) and (max-width: 1000px) { .home .pricing .plan + .plan { padding-left: 24px; padding-right: 16px; }
+  .home .pricing .plan .btn { padding-left: 6px; padding-right: 6px; } }
 @media (max-width: 860px) { .home .pricing .plan + .plan { padding-right: 0; } }
 
 /* Live Answers section */
