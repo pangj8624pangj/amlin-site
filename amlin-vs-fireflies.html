@@ -30,7 +30,7 @@
       {
         "@type": "Question",
         "name": "Is Amlin a good Fireflies.ai alternative?",
-        "acceptedAnswer": { "@type": "Answer", "text": "If you work on a Mac and don't want a bot in your meetings, yes. Amlin captures the sound your Mac plays from your own machine, so nothing joins the call, audio is never stored, and dictation and a cross-meeting to-do list come in the same app. Fireflies is the better fit if you need to capture meetings from Windows, Android, or the browser, want playback of recordings, or run a team that searches one shared library of calls." }
+        "acceptedAnswer": { "@type": "Answer", "text": "If you work on a Mac and don't want a bot in your meetings, yes. Amlin captures the sound your Mac plays from your own machine, so nothing joins the call, Amlin stores no audio, and dictation and a cross-meeting to-do list come in the same app. Fireflies is the better fit if you need to capture meetings from Windows, Android, or the browser, want playback of recordings, or run a team that searches one shared library of calls." }
       },
       {
         "@type": "Question",
@@ -45,7 +45,7 @@
       {
         "@type": "Question",
         "name": "Does Fireflies or Amlin store meeting recordings?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Fireflies keeps recordings of bot-captured meetings in your account for playback, with video on paid plans, and meters that storage in minutes. Amlin never stores audio: sound is transcribed live and discarded on the spot, and only your notes and the transcript text remain." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Fireflies keeps recordings of bot-captured meetings in your account for playback, with video on paid plans, and meters that storage in minutes. Amlin never stores audio: it keeps only your notes and the transcript text. To get that transcript, it streams the audio to Deepgram, which may use it to improve its speech models." }
       },
       {
         "@type": "Question",
@@ -100,7 +100,7 @@
             </tr>
             <tr>
               <th scope="row">Meeting audio</th>
-              <td class="win"><span class="yes">Never stored.</span> Transcribed live, discarded on the spot. Only text remains.</td>
+              <td class="win"><span class="yes">Not stored by Amlin.</span> Streamed to Deepgram for live transcription; only text is saved.</td>
               <td>Bot recordings are kept in your account for playback, with video on paid plans. Take Notes mode keeps the transcript only.</td>
             </tr>
             <tr>
@@ -155,7 +155,7 @@
           <h3>Choose Amlin if…</h3>
           <ul>
             <li>You don't want a client to find "Fireflies Notetaker" waiting in the participant list.</li>
-            <li>A recording of the call should never exist anywhere. Amlin keeps text only, and dictation runs on-device.</li>
+            <li>You don't want your notes app to keep a recording of the call. Amlin keeps text only, and dictation runs on-device.</li>
             <li>You want dictation in every Mac app and a cross-meeting to-do list from the same $10 app.</li>
             <li>You pay month to month and would rather pay $10 than $18.</li>
           </ul>
@@ -181,7 +181,7 @@
       <div class="faq">
         <details>
           <summary>Is Amlin a good Fireflies.ai alternative?</summary>
-          <p>If you work on a Mac and don't want a bot in your meetings, yes. Amlin captures the sound your Mac plays from your own machine, so nothing joins the call, audio is never stored, and dictation and a cross-meeting to-do list come in the same app. Fireflies is the better fit if you need to capture meetings from Windows, Android, or the browser, want playback of recordings, or run a team that searches one shared library of calls.</p>
+          <p>If you work on a Mac and don't want a bot in your meetings, yes. Amlin captures the sound your Mac plays from your own machine, so nothing joins the call, Amlin stores no audio, and dictation and a cross-meeting to-do list come in the same app. Fireflies is the better fit if you need to capture meetings from Windows, Android, or the browser, want playback of recordings, or run a team that searches one shared library of calls.</p>
         </details>
         <details>
           <summary>Does Amlin join meetings the way the Fireflies Notetaker does?</summary>
@@ -193,7 +193,7 @@
         </details>
         <details>
           <summary>Does Fireflies or Amlin store meeting recordings?</summary>
-          <p>Fireflies keeps recordings of bot-captured meetings in your account so you can play them back and share clips; video recording is included on paid plans, and storage is metered in minutes per plan. That playback is a real feature, and it requires storing the recording. Amlin makes the opposite trade: sound is transcribed live and discarded on the spot, so there is no recording to leak, subpoena, or worry about. Only your notes and the transcript text remain. The full picture is in our <a href="privacy.html">privacy policy</a>.</p>
+          <p>Fireflies keeps recordings of bot-captured meetings in your account so you can play them back and share clips; video recording is included on paid plans, and storage is metered in minutes per plan. That playback is a real feature, and it requires storing the recording. Amlin makes the opposite trade: it keeps no recording, only your notes and the transcript text. To get that transcript, it streams the audio to Deepgram, which may use it to improve its speech models. The full picture is in our <a href="privacy.html">privacy policy</a>.</p>
         </details>
         <details>
           <summary>How do the free plans compare?</summary>

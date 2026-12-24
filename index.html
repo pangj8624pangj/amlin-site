@@ -57,7 +57,7 @@
         "applicationCategory": "BusinessApplication",
         "url": "https://amlin.ai/",
         "image": "https://amlin.ai/assets/desktop-note.jpg?v=2",
-        "description": "Amlin is a macOS app that combines an AI meeting notepad, live answers to customer questions during calls, system-wide voice dictation, a self-filling to-do list, and clipboard history. No bot joins calls; meeting audio is never stored.",
+        "description": "Amlin is a macOS app that combines an AI meeting notepad, live answers to customer questions during calls, system-wide voice dictation, a self-filling to-do list, and clipboard history. No bot joins calls, and Amlin never stores meeting audio.",
         "offers": [
           { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD" },
           { "@type": "Offer", "name": "Pro (monthly)", "price": "10", "priceCurrency": "USD" },
@@ -82,7 +82,7 @@
           {
             "@type": "Question",
             "name": "Where does my audio go?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Dictation runs entirely on your Mac; that audio never leaves the device. Meeting audio is streamed for live transcription and never stored by Amlin. Only the text remains, as part of your notes." }
+            "acceptedAnswer": { "@type": "Answer", "text": "Dictation runs entirely on your Mac; that audio never leaves the device. Meeting audio is streamed for live transcription to Deepgram, which may use it to improve its speech models. Amlin never stores it; only the text is kept, as part of your notes." }
           },
           {
             "@type": "Question",
@@ -117,7 +117,7 @@
           <h1>Stay in the conversation. Amlin takes the notes.</h1>
           <p class="sub">Type rough notes during the call. When it ends, Amlin fills in what you missed and adds your action items to your <span class="nw">to-do</span> list.</p>
           <a class="btn btn-big" href="download.html"><span class="on-mac">Download free for Mac</span><span class="on-phone">Send it to my Mac, free</span></a>
-          <p class="fine">No bot joins your call. Your audio is never stored.<br />macOS 13 or later, Apple silicon.</p>
+          <p class="fine">No bot joins your call. Amlin never stores your audio.<br />macOS 13 or later, Apple silicon.</p>
         </div>
         <!-- The finished state is in the markup; home.js replays how it got there. -->
         <figure class="demo">
@@ -280,7 +280,7 @@
 
     <section class="scene private" id="privacy">
       <div class="wrap">
-        <h2>Your audio is never stored.</h2>
+        <h2>Amlin never stores your audio.</h2>
         <div class="rows">
           <div><b>Meetings</b><strong>Transcribed live. Only text is saved.</strong><span>No bot joins the call, and Amlin keeps no recording.</span></div>
           <div><b>Dictation</b><strong>Never leaves your Mac.</strong><span>Speech is turned into text on the device.</span></div>
@@ -358,7 +358,7 @@
           <div>
             <details><summary>What happens when I hit the Free plan&rsquo;s limits?</summary><p>A meeting already in progress always finishes. Amlin checks your hours when you start a meeting, never mid-call. Past the cap, new meeting transcription and Ask questions wait until your month resets (or you upgrade). Your notepad, your existing notes, and dictation keep working: dictation runs on your Mac and is never metered.</p></details>
             <details><summary>Can I cancel anytime?</summary><p>Yes. &ldquo;Manage billing&rdquo; in the app opens your billing portal; cancelling keeps Pro until the end of the period you&rsquo;ve paid for, and you won&rsquo;t be charged again. Refunds are covered by our <a href="refund.html">refund policy</a>.</p></details>
-            <details><summary>Where does my audio go?</summary><p>Dictation runs entirely on your Mac. That audio never leaves the device. Meeting audio is streamed for live transcription and never stored by Amlin; only the text remains, as part of your notes. For details, see our <a href="privacy.html">privacy policy</a>.</p></details>
+            <details><summary>Where does my audio go?</summary><p>Dictation runs entirely on your Mac. That audio never leaves the device. Meeting audio is streamed for live transcription to Deepgram, which may use it to improve its speech models. Amlin never stores it; only the text is kept, as part of your notes. For details, see our <a href="privacy.html">privacy policy</a>.</p></details>
             <details><summary>Does it work with Zoom, Meet, and Teams?</summary><p>With all of them, and anything else that makes sound on your Mac. Amlin captures system audio at the operating-system level, so there&rsquo;s no bot to invite and nothing for other participants to install.</p></details>
           </div>
         </div>

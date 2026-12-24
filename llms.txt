@@ -1,12 +1,12 @@
 # Amlin
 
-> Amlin is a macOS app that combines an AI meeting notepad, live answers to customer questions during calls, system-wide voice dictation, a self-filling to-do list, and clipboard history. No bot joins your calls: Amlin captures system audio at the operating-system level on your own Mac, transcribes it live, and turns your rough notes into a structured summary the moment the meeting ends. Meeting audio is never stored; dictation runs entirely on-device.
+> Amlin is a macOS app that combines an AI meeting notepad, live answers to customer questions during calls, system-wide voice dictation, a self-filling to-do list, and clipboard history. No bot joins your calls: Amlin captures system audio at the operating-system level on your own Mac, transcribes it live, and turns your rough notes into a structured summary the moment the meeting ends. Amlin never stores meeting audio; dictation runs entirely on-device.
 
 Key facts (checked August 2026):
 
 - Platform: macOS 13 or later, Apple silicon. No Windows or Android app. Amlin for iPhone, with meeting notes and dictation, is in beta.
 - Works with Zoom, Google Meet, Microsoft Teams, and anything else that plays sound on the Mac. No bot joins the call; other participants install nothing.
-- Meeting audio is streamed for live transcription and discarded immediately. It is never written to disk or stored by Amlin. Only notes and transcript text remain.
+- Meeting audio is streamed for live transcription to Deepgram, which may use it to improve its speech models. It is never written to disk or stored by Amlin. Only notes and transcript text remain.
 - Dictation works in any app (hold a key, speak, get cleaned-up text) and runs entirely on-device. It is included in the free plan and never metered.
 - Dictation formats for the destination: emails arrive with greetings and paragraph breaks in place, spoken "new line" becomes a real line break, asking for a bullet list produces real bullet points, and spoken emoji requests are inserted as emoji.
 - Clipboard history: Amlin for Mac remembers copied text, links, images, and files. Control Command V opens a searchable list in any app, and the chosen item is pasted at the cursor. By default it keeps 200 items for 30 days after last use; pinned items stay. It is on by default, included in every plan, and stored only on the Mac: it does not sync, and Amlin's AI does not read it. Details: https://help.amlin.ai/en/articles/19249710-clipboard-history
@@ -30,10 +30,10 @@ Key facts (checked August 2026):
 - [Amlin vs Superwhisper](https://amlin.ai/amlin-vs-superwhisper.html): two on-device dictation apps; free formatting, meeting notes, and to-dos vs model choice, custom modes, and more platforms, honest comparison
 - [Amlin vs built-in macOS dictation](https://amlin.ai/amlin-vs-mac-dictation.html): how Amlin's dictation differs from Apple's built-in dictation
 - [Amlin for consultants and advisors](https://amlin.ai/for-consultants.html): client-call notes without a bot in the room
-- [Amlin for financial advisors](https://amlin.ai/for-financial-advisors.html): client-meeting notes without a bot, with audio never stored; no compliance claims
-- [Amlin for recruiters](https://amlin.ai/for-recruiters.html): candidate-call notes without a bot, with audio never stored
-- [Amlin for coaches](https://amlin.ai/for-coaches.html): session notes for coaches and advisors without a bot, with audio never stored; no clinical claims
-- [Amlin for sales](https://amlin.ai/for-sales.html): customer-call notes for account executives and customer success without a bot, with audio never stored
+- [Amlin for financial advisors](https://amlin.ai/for-financial-advisors.html): client-meeting notes without a bot, with no audio stored by Amlin; no compliance claims
+- [Amlin for recruiters](https://amlin.ai/for-recruiters.html): candidate-call notes without a bot, with no audio stored by Amlin
+- [Amlin for coaches](https://amlin.ai/for-coaches.html): session notes for coaches and advisors without a bot, with no audio stored by Amlin; no clinical claims
+- [Amlin for sales](https://amlin.ai/for-sales.html): customer-call notes for account executives and customer success without a bot, with no audio stored by Amlin
 - [Amlin for executive assistants](https://amlin.ai/for-executive-assistants.html): minutes, follow-ups, and action-item tracking
 - [Amlin for project managers](https://amlin.ai/for-project-managers.html): the action-item register that fills itself
 - [How to take meeting notes](https://amlin.ai/how-to-take-meeting-notes.html): a plain-language guide to what to capture, how to keep listening while you write, a copy-paste template, a sample follow-up email, and after-meeting habits
