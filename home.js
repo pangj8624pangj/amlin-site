@@ -30,14 +30,44 @@
     var lines = all(stage, '.me');
     var text = lines.map(function (l) { return l.textContent; });
     var stepButtons = all(steps, '[data-phase]');
+    var todos = all(stage, '.mini li');
+    var sources = todos.map(function (_, i) { return stage.querySelector('[data-todo="' + i + '"]'); });
+    var flying = [];
     var run = 0;                 // a newer run cancels the older one
     var playing = !reduced, visible = true, phase = 3;
     steps.hidden = false;
 
+    function clock(s) { return 'Live, 24:' + (10 + s); }
+    // people type in bursts: quick inside a word, slower between words
+    function keyDelay(typed) {
+      var last = typed.slice(-1);
+      return (last === ',' ? 260 : last === ' ' ? 120 : last === '=' ? 170 : 38) + Math.random() * 65;
+    }
+    function settle(marked) {
+      flying.forEach(function (f) { f.cancel(); });
+      flying = [];
+      todos.forEach(function (t) { t.classList.remove('is-waiting'); });
+      sources.forEach(function (s) { s.classList.toggle('is-marked', marked); });
+    }
+    // a to-do starts on its line in the note and moves to its place in the list
+    function fly(i) {
+      var to = todos[i].getBoundingClientRect(), from = sources[i].getBoundingClientRect();
+      todos[i].classList.remove('is-waiting');
+      if (!todos[i].animate) return;
+      var start = 'translate(' + (from.left - to.left - 30) + 'px,' + (from.top - to.top - 6) + 'px)';
+      var card = { backgroundColor: '#ffd35c', borderRadius: '8px', boxShadow: '0 0 0 8px #ffd35c, 0 16px 26px 4px rgba(90,31,13,.35)' };
+      flying.push(todos[i].animate([
+        Object.assign({ transform: start, opacity: 0 }, card),
+        Object.assign({ transform: start, opacity: 1, offset: 0.2 }, card),
+        Object.assign({ transform: 'none', opacity: 1, offset: 0.92 }, card),
+        { transform: 'none', opacity: 1, backgroundColor: 'transparent', borderRadius: '0', boxShadow: 'none' }
+      ], { duration: 950, easing: 'cubic-bezier(0.45, 0, 0.2, 1)' }));
+    }
+
     function setPhase(n) {
       phase = n;
       stage.className = 'stage p' + n;
-      state.textContent = n === 0 ? 'Live, 24:10' : 'Call ended';
+      state.textContent = n === 0 ? clock(0) : 'Call ended';
       stepButtons.forEach(function (b) {
         b.setAttribute('aria-pressed', String(+b.getAttribute('data-phase') === (n === 2 ? 1 : n)));
       });
@@ -52,19 +82,29 @@
 
     function play(from, once) {
       var id = ++run;
+      settle(false);
       function after(ms, fn) { setTimeout(function () { if (id === run) fn(); }, ms); }
       function onCall() {
         setPhase(0);
+        settle(false);
         if (reduced) { allTyped(); return; }
+        tick(1);
         lines.forEach(function (l, i) { l.textContent = i ? '' : text[0]; l.className = i ? 'me is-empty' : 'me'; });
         after(700, function () { type(1, 1); });
+      }
+      function tick(s) {
+        after(1000, function () {
+          if (phase !== 0 || s > 49) return;
+          state.textContent = clock(s);
+          tick(s + 1);
+        });
       }
       function type(i, n) {
         if (i === lines.length) { if (!once) ends(); return; }
         lines[i].className = 'me is-typing';
         lines[i].textContent = text[i].slice(0, n);
-        if (n < text[i].length) after(48, function () { type(i, n + 1); });
-        else after(420, function () { lines[i].className = 'me'; type(i + 1, 1); });
+        if (n < text[i].length) after(keyDelay(text[i].slice(0, n)), function () { type(i, n + 1); });
+        else after(i === 1 ? 1100 : 600, function () { lines[i].className = 'me'; type(i + 1, 1); });
       }
       function ends() {
         allTyped();
@@ -76,13 +116,23 @@
       }
       function filed() {
         allTyped();
+        var noteOpen = phase >= 2;
         setPhase(3);
-        if (!once) after(5200, onCall);
+        if (reduced) return;
+        todos.forEach(function (t, i) {
+          t.classList.add('is-waiting');
+          // the note may still be unfolding if the visitor skipped ahead
+          var at = (noteOpen ? 0 : 650) + i * 900;
+          after(at, function () { sources[i].classList.add('is-marked'); });
+          after(at + 350, function () { fly(i); });
+        });
+        if (!once) after(7600, onCall);
       }
       (from === 0 ? onCall : from === 1 ? ends : filed)();
     }
     function hold() {
       run++;
+      settle(phase === 3);
       allTyped();
       if (phase === 1) setPhase(2);
     }

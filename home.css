@@ -81,10 +81,10 @@
 .mini li {
   display: grid; grid-template-columns: 20px minmax(0, 1fr) auto; gap: 10px; align-items: start;
   padding: 9px 0; border-top: 1px solid rgba(42, 34, 7, 0.15); font-size: 15px; line-height: 1.35;
-  transition: opacity 0.45s, transform 0.6s cubic-bezier(0.2, 0.9, 0.3, 1);
 }
-.mini li:nth-child(2) { transition-delay: 0.22s; }
-.mini li:nth-child(3) { transition-delay: 0.44s; }
+/* the line in the note that a to-do comes from, marked as the to-do leaves it */
+.ai [data-todo] { background: linear-gradient(#ffe7a3, #ffe7a3) no-repeat 0 / 0 100%; }
+.ai .is-marked { background-size: 100% 100%; transition: background-size 0.35s ease-out; }
 .mini li i { width: 17px; height: 17px; margin-top: 1px; border: 1.5px solid currentColor; border-radius: 5px; }
 .mini li span:last-child { font-size: 13px; font-weight: 600; padding-top: 1px; }
 
@@ -92,8 +92,7 @@
 .p0 .x, .p1 .x { grid-template-rows: 0fr; opacity: 0; }
 .p0 .pad__key, .p1 .pad__key { opacity: 0; }
 .p0 .rec { background: #ff6b57; }
-.p0 .mini li, .p1 .mini li, .p2 .mini li { opacity: 0; transform: translate(-90px, -120px) rotate(-7deg); }
-.p0 .mini li:nth-child(n) { transition: none; }
+.p0 .mini li, .p1 .mini li, .p2 .mini li, .mini li.is-waiting { opacity: 0; }
 .me.is-empty { visibility: hidden; }
 .me.is-typing::after { content: ""; display: inline-block; width: 2px; height: 1.05em; margin-left: 2px; vertical-align: -0.18em; background: var(--petrol); }
 
