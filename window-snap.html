@@ -21,7 +21,7 @@
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="styles.css?v=20" />
-  <link rel="stylesheet" href="features.css?v=4" />
+  <link rel="stylesheet" href="features.css?v=5" />
   <script defer src="assets/ph.js"></script>
   <script defer src="features.js?v=2"></script>
   <script type="application/ld+json">
@@ -150,19 +150,42 @@
           </tbody>
         </table>
       </div>
-      <div class="la-text">
-        <h2>Send a window to your other display</h2>
-        <p>One shortcut moves the window to the same place on your other display. If it fills the left half of your MacBook, it will fill the left half of the other screen too, even if the screens are different sizes. Press it again to bring the window back.</p>
-        <p>macOS has its own tiling shortcuts, but none that does this.</p>
-      </div>
-      <div class="la-text la-wide">
-        <h2>Halves, quarters and thirds</h2>
-        <p>The first five have shortcuts from the start. The rest are in Amlin&rsquo;s menu bar menu, and you can give any of them a shortcut in Settings. You can change or remove the ones you don&rsquo;t want.</p>
-        <ul class="pos"><li><i style="--at:calc(0% + 4px) calc(50% + 4px) calc(0% + 4px) calc(0% + 4px)"></i>Left half<small>⌃⌥⌘ ←</small></li><li><i style="--at:calc(0% + 4px) calc(0% + 4px) calc(0% + 4px) calc(50% + 4px)"></i>Right half<small>⌃⌥⌘ →</small></li><li><i style="--at:calc(0% + 4px) calc(0% + 4px) calc(50% + 4px) calc(0% + 4px)"></i>Top half<small>⌃⌥⌘ ↑</small></li><li><i style="--at:calc(50% + 4px) calc(0% + 4px) calc(0% + 4px) calc(0% + 4px)"></i>Bottom half<small>⌃⌥⌘ ↓</small></li><li><i style="--at:calc(0% + 4px) calc(0% + 4px) calc(0% + 4px) calc(0% + 4px)"></i>Maximize<small>⌃⌥⌘ M</small></li><li><i style="--at:calc(18% + 4px) calc(20% + 4px) calc(18% + 4px) calc(20% + 4px)"></i>Center</li><li><i style="--at:calc(0% + 4px) calc(50% + 4px) calc(50% + 4px) calc(0% + 4px)"></i>Top left</li><li><i style="--at:calc(0% + 4px) calc(0% + 4px) calc(50% + 4px) calc(50% + 4px)"></i>Top right</li><li><i style="--at:calc(50% + 4px) calc(50% + 4px) calc(0% + 4px) calc(0% + 4px)"></i>Bottom left</li><li><i style="--at:calc(50% + 4px) calc(0% + 4px) calc(0% + 4px) calc(50% + 4px)"></i>Bottom right</li><li><i style="--at:calc(0% + 4px) calc(66.7% + 4px) calc(0% + 4px) calc(0% + 4px)"></i>Left third</li><li><i style="--at:calc(0% + 4px) calc(33.3% + 4px) calc(0% + 4px) calc(33.3% + 4px)"></i>Middle third</li><li><i style="--at:calc(0% + 4px) calc(0% + 4px) calc(0% + 4px) calc(66.7% + 4px)"></i>Right third</li><li><i style="--at:calc(0% + 4px) calc(33.3% + 4px) calc(0% + 4px) calc(0% + 4px)"></i>Left two thirds</li><li><i style="--at:calc(0% + 4px) calc(0% + 4px) calc(0% + 4px) calc(33.3% + 4px)"></i>Right two thirds</li></ul>
-      </div>
-      <div class="la-text">
-        <h2>Set up your screen for a call</h2>
-        <p>Use two shortcuts to put the call on the right and your Amlin notes on the left, so you can see both.</p>
+      <div class="tiles">
+        <div class="tile tile--coral">
+          <div class="tile__text">
+            <h2>Send a window to your other display</h2>
+            <p>One shortcut moves the window to the same place on your other display. If it fills the left half of your MacBook, it will fill the left half of the other screen too, even if the screens are different sizes. Press it again to bring the window back.</p>
+            <p>macOS has its own tiling shortcuts, but none that does this.</p>
+          </div>
+          <figure role="img" aria-label="Example: a window on the left half of a MacBook moves to the left half of a larger display.">
+            <span class="tl-key"><kbd>Control</kbd> <kbd>Option</kbd> <kbd>&rarr;</kbd></span>
+            <div class="wd__desk">
+              <div class="wd__screen wd__a"></div><div class="wd__screen wd__b"></div>
+              <div class="wd__was" style="left:2%;top:33%;width:18%;height:45%"></div>
+              <div class="wd__win wd__on" style="left:45%;top:6.85%;width:27%;height:73.15%"><div class="wd__bar"><i></i><i></i><i></i><span>Amlin</span></div><div class="wd__body"><b>Acme renewal</b><span>wants 2 yr, not 3<br />SSO = blocker<br />send quote thurs</span></div></div>
+              <span class="wd__name" style="left:1%">Your MacBook</span><span class="wd__name" style="left:45%">Your other display</span>
+            </div>
+          </figure>
+        </div>
+        <div class="tile tile--sun">
+          <div class="tile__text">
+            <h2>Set up your screen for a call</h2>
+            <p>Use two shortcuts to put the call on the right and your Amlin notes on the left, so you can see both.</p>
+          </div>
+          <figure role="img" aria-label="Example: Amlin notes fill the left half of the screen and a video call fills the right half.">
+            <div class="tl-screen"><div class="wd__screen"></div>
+              <div class="wd__win wd__on" style="left:0"><div class="wd__bar"><i></i><i></i><i></i><span>Amlin</span></div><div class="wd__body"><b>Acme renewal</b>wants 2 yr, not 3<br />SSO = blocker<br />send quote thurs</div></div>
+              <div class="wd__win" style="left:50%"><div class="wd__bar"><i></i><i></i><i></i><span>Call</span></div><img src="assets/call-customer.jpg" alt="" loading="lazy" /></div>
+            </div>
+          </figure>
+        </div>
+        <div class="tile tile--full">
+          <div class="tile__text">
+            <h2>Halves, quarters and thirds</h2>
+            <p>The first five have shortcuts from the start. The rest are in Amlin&rsquo;s menu bar menu, and you can give any of them a shortcut in Settings. You can change or remove the ones you don&rsquo;t want.</p>
+          </div>
+          <figure><ul class="pos"><li><i style="--at:calc(0% + 4px) calc(50% + 4px) calc(0% + 4px) calc(0% + 4px)"></i>Left half<small>⌃⌥⌘ ←</small></li><li><i style="--at:calc(0% + 4px) calc(0% + 4px) calc(0% + 4px) calc(50% + 4px)"></i>Right half<small>⌃⌥⌘ →</small></li><li><i style="--at:calc(0% + 4px) calc(0% + 4px) calc(50% + 4px) calc(0% + 4px)"></i>Top half<small>⌃⌥⌘ ↑</small></li><li><i style="--at:calc(50% + 4px) calc(0% + 4px) calc(0% + 4px) calc(0% + 4px)"></i>Bottom half<small>⌃⌥⌘ ↓</small></li><li><i style="--at:calc(0% + 4px) calc(0% + 4px) calc(0% + 4px) calc(0% + 4px)"></i>Maximize<small>⌃⌥⌘ M</small></li><li><i style="--at:calc(18% + 4px) calc(20% + 4px) calc(18% + 4px) calc(20% + 4px)"></i>Center</li><li><i style="--at:calc(0% + 4px) calc(50% + 4px) calc(50% + 4px) calc(0% + 4px)"></i>Top left</li><li><i style="--at:calc(0% + 4px) calc(0% + 4px) calc(50% + 4px) calc(50% + 4px)"></i>Top right</li><li><i style="--at:calc(50% + 4px) calc(50% + 4px) calc(0% + 4px) calc(0% + 4px)"></i>Bottom left</li><li><i style="--at:calc(50% + 4px) calc(0% + 4px) calc(0% + 4px) calc(50% + 4px)"></i>Bottom right</li><li><i style="--at:calc(0% + 4px) calc(66.7% + 4px) calc(0% + 4px) calc(0% + 4px)"></i>Left third</li><li><i style="--at:calc(0% + 4px) calc(33.3% + 4px) calc(0% + 4px) calc(33.3% + 4px)"></i>Middle third</li><li><i style="--at:calc(0% + 4px) calc(0% + 4px) calc(0% + 4px) calc(66.7% + 4px)"></i>Right third</li><li><i style="--at:calc(0% + 4px) calc(33.3% + 4px) calc(0% + 4px) calc(0% + 4px)"></i>Left two thirds</li><li><i style="--at:calc(0% + 4px) calc(0% + 4px) calc(0% + 4px) calc(33.3% + 4px)"></i>Right two thirds</li></ul></figure>
+        </div>
       </div>
     </div>
   </section>

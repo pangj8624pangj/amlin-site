@@ -21,7 +21,7 @@
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="styles.css?v=20" />
-  <link rel="stylesheet" href="features.css?v=4" />
+  <link rel="stylesheet" href="features.css?v=5" />
   <script defer src="assets/ph.js"></script>
   <script defer src="features.js?v=2"></script>
   <script type="application/ld+json">
@@ -192,13 +192,37 @@
           </tbody>
         </table>
       </div>
-      <div class="la-text">
-        <h2>Search your history</h2>
-        <p>Search by the text, a file name or the app you copied from. Each item has a preview, so you can check it before you paste.</p>
-      </div>
-      <div class="la-text">
-        <h2>Pin what you paste often</h2>
-        <p>You can pin things like a booking link, your address or a standard reply. Pinned items stay at the top and don&rsquo;t expire. Other items are removed 30 days after you last used them, and you can change that in Settings.</p>
+      <div class="tiles">
+        <div class="tile tile--petrol">
+          <div class="tile__text">
+            <h2>Search your history</h2>
+            <p>Search by the text, a file name or the app you copied from. Each item has a preview, so you can check it before you paste.</p>
+          </div>
+          <figure>
+            <div class="tl-pick" data-pick role="group" aria-label="Example searches" hidden>
+              <button type="button" data-show="cs0" aria-pressed="true">By text</button>
+              <button type="button" data-show="cs1" aria-pressed="false">By file name</button>
+              <button type="button" data-show="cs2" aria-pressed="false">By app</button>
+            </div>
+            <div class="tl-card tl-results" aria-live="polite">
+              <div id="cs0" style="padding:0"><div class="tl-find"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.5"/><path d="m13.2 13.2 3.8 3.8"/></svg>quote</div><div class="tl-rows" style="padding:8px"><div class="tl-row"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5h12M4 9h12M4 13h8"/></svg><span>Revised two-year <mark>quote</mark> goes to Dana by Thursday</span><small>Mail</small></div><div class="tl-row"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m8.5 11.5 3-3M9 6l2-2a3.5 3.5 0 0 1 5 5l-2 2M11 14l-2 2a3.5 3.5 0 0 1-5-5l2-2"/></svg><span>example.com/<mark>quote</mark>-v2</span><small>Safari</small></div></div></div>
+              <div id="cs1" hidden style="padding:0"><div class="tl-find"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.5"/><path d="m13.2 13.2 3.8 3.8"/></svg>questionnaire</div><div class="tl-rows" style="padding:8px"><div class="tl-row"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3h6l4 4v10H5zM11 3v4h4"/></svg><span>Acme security <mark>questionnaire</mark>.pdf</span><small>Finder</small></div></div></div>
+              <div id="cs2" hidden style="padding:0"><div class="tl-find"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.5"/><path d="m13.2 13.2 3.8 3.8"/></svg>slack</div><div class="tl-rows" style="padding:8px"><div class="tl-row"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5h12M4 9h12M4 13h8"/></svg><span>Can we move Friday to 2pm?</span><small><mark>Slack</mark></small></div><div class="tl-row"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="4" width="14" height="12" rx="2"/><path d="m4 14 4-4 3 3 2-2 3 3"/></svg><span>Screenshot</span><small><mark>Slack</mark></small></div><div class="tl-row"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5h12M4 9h12M4 13h8"/></svg><span>Beta invites go out Thursday</span><small><mark>Slack</mark></small></div></div></div>
+            </div>
+          </figure>
+        </div>
+        <div class="tile tile--coral">
+          <div class="tile__text">
+            <h2>Pin what you paste often</h2>
+            <p>Pinned items stay at the top and don&rsquo;t expire. Other items are removed 30 days after you last used them, and you can change that in Settings.</p>
+          </div>
+          <figure role="img" aria-label="Example: a booking link, an office address and a standard reply are pinned above two items copied recently.">
+            <div class="tl-card">
+              <div class="tl-rows"><div class="tl-row"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m8.5 11.5 3-3M9 6l2-2a3.5 3.5 0 0 1 5 5l-2 2M11 14l-2 2a3.5 3.5 0 0 1-5-5l2-2"/></svg><span>example.com/book/sam</span><em>Pinned</em></div><div class="tl-row"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5h12M4 9h12M4 13h8"/></svg><span>415 Market Street, Suite 200, San Francisco</span><em>Pinned</em></div><div class="tl-row"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5h12M4 9h12M4 13h8"/></svg><span>Thanks for the introduction. I&rsquo;d be glad to talk.</span><em>Pinned</em></div></div>
+              <div class="tl-rows"><div class="tl-row"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="4" width="14" height="12" rx="2"/><path d="m4 14 4-4 3 3 2-2 3 3"/></svg><span>Screenshot</span><small>1 hour ago</small></div><div class="tl-row"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5h12M4 9h12M4 13h8"/></svg><span>Can we move Friday to 2pm?</span><small>2 days ago</small></div></div>
+            </div>
+          </figure>
+        </div>
       </div>
     </div>
   </section>

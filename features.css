@@ -241,3 +241,27 @@ kbd { display: inline-block; padding: 2px 8px; border: 1px solid var(--line-stro
   .tl-saved th { padding: 14px 20px 0; }
   .tl-saved td { padding-top: 3px; border-top: 0; }
 }
+.tile--full { grid-column: 1 / -1; }
+.tile--full .tile__text p { max-width: 44rem; }
+.tile--full .pos { margin: 0 !important; }
+
+/* search results and pinned items */
+.tl-find { display: flex; align-items: center; gap: 12px; padding: 13px 20px; border-bottom: 1px solid var(--line); font-size: 18px; }
+.tl-find svg, .tl-row svg { flex: none; width: 18px; height: 18px; fill: none; stroke: var(--muted); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.tl-card > .tl-rows { padding: 8px; }
+.tl-results { min-height: 186px; }
+.tl-row { display: flex; align-items: center; gap: 11px; padding: 9px 12px; border-radius: 7px; }
+.tl-row span { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.tl-row small { flex: none; color: var(--muted); font-size: 14px; }
+.tl-row em { flex: none; color: var(--accent); font-size: 14px; font-style: normal; font-weight: 600; }
+.tl-row mark { border-radius: 3px; background: var(--accent-tint-2); color: inherit; }
+.tl-rows + .tl-rows { border-top: 1px solid var(--line); }
+
+/* a window's old place on the first display, and a call beside its notes */
+.wd__was { position: absolute; border: 2px dashed var(--cream); border-radius: 7px; opacity: 0.75; }
+.tl-screen { position: relative; aspect-ratio: 16 / 10; margin: 5px; }
+.tl-screen .wd__screen { inset: 0; }
+.tl-screen .wd__win { top: 5%; width: 50%; height: 95%; border-radius: 5px; }
+.tl-screen img { flex: 1; min-height: 0; width: 100%; object-fit: cover; }
+.tile .wd__name { color: inherit; }
+@media (max-width: 480px) { .tile .wd__body span { display: none; } }
