@@ -85,7 +85,7 @@
         "name": "Does it matter if the notetaker is on my device or in the cloud?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "It matters in two ways. Anything processed on the vendor's servers is a copy that leaves your control, and a bot has to send the whole call there. An app that listens from your own computer can still send audio out for transcription, so ask the same questions about it. Amlin does that: it streams the audio to Deepgram, which keeps it to improve its speech models. Amlin itself keeps only the text."
+          "text": "Yes. Anything processed on the vendor's servers is a copy you don't control, and a bot has to send the whole call there. An app that listens from your own computer can still send audio out for transcription, so ask the same questions about it. Amlin does that: it streams the audio to Deepgram, which keeps it to improve its speech models. Amlin itself keeps only the text."
         }
       }
     ]
@@ -121,12 +121,12 @@
   <section class="section" style="padding-top:12px">
     <div class="wrap prose-wrap" style="padding-top:0">
       <div class="sa">
-        <p><strong>The short version:</strong> an AI notetaker can keep up to five things from a call: the audio, the video, a word-for-word transcript, a summary, and details about who attended. Apps differ a lot on which of these they save, for how long, and who can open them. Amlin keeps the transcript, your notes, and a summary as text and never stores the meeting audio. It has no video at all.</p>
+        <p><strong>Summary:</strong> an AI notetaker can keep up to five things from a call: the audio, the video, a word-for-word transcript, a summary, and details about who attended. Apps differ a lot on which of these they save, for how long, and who can open them. Amlin keeps the transcript, your notes, and a summary as text and never stores the meeting audio. It doesn't record video.</p>
       </div>
 
       <h2>What can an AI notetaker keep from a meeting?</h2>
       <ul>
-        <li><strong>Audio.</strong> The sound of everyone speaking. This is the most sensitive item, because it holds voices and every word, including the ones that never made it into a summary.</li>
+        <li><strong>Audio.</strong> The sound of everyone speaking. This is the most sensitive item, because it holds voices and every word, including things the summary leaves out.</li>
         <li><strong>Video.</strong> Bot-based tools that join through Zoom, Meet, or Teams often save the screen share and the faces too.</li>
         <li><strong>Transcript.</strong> The conversation as text, usually labeled by speaker.</li>
         <li><strong>Summary and action items.</strong> A short version written by an AI model from the transcript or your notes.</li>
@@ -136,7 +136,7 @@
 
       <h2>Where does the data go?</h2>
       <p>Almost every AI notetaker sends something to computers other than yours. Turning speech into text takes heavy processing, and writing a summary needs an AI model, so most apps pay outside companies to do both. Those companies are called service providers or subprocessors, and the privacy policy should name them.</p>
-      <p>Then there is storage. The finished notes usually sit on the vendor's servers so you can open them from a phone or another computer. If the audio or video is kept, it sits there too. Each copy could be hacked, subpoenaed, or opened by an employee with access.</p>
+      <p>The finished notes are usually stored on the vendor's servers so you can open them from a phone or another computer. If the audio or video is kept, it is stored there too. Each copy could be hacked, subpoenaed, or opened by an employee with access.</p>
 
       <h2>Who else can see my meetings?</h2>
       <p>Start with the people you share with. Some tools make every transcript visible to your whole workspace until you change a setting, and some post summaries automatically to a chat channel or email them to every invitee. After that come the vendor's staff, who may be able to open stored data for support or abuse checks, and the providers named in the policy. A few vendors allow customer content to be used for improving their AI models, and the policy will say so, sometimes in a settings page rather than the main text.</p>
@@ -157,7 +157,7 @@
       <p>Partly. With no bot, there is no extra attendee on the call and no copy of the video made by a guest account. You still need to check where your audio goes, because an app on your own computer can still upload sound for transcription and keep it. The questions above apply to every kind of notetaker. For how the two designs work, see <a href="notes-without-a-bot.html">notes without a bot</a>.</p>
 
       <h2>What about the other people on the call?</h2>
-      <p>The other people on the call didn't choose your notetaker. In many places the law expects you to tell them or get their agreement before recording or transcribing. You can say, "I'm using an app on my computer to take notes, is that okay?" Remember that a transcript can be forwarded.</p>
+      <p>The other people on the call didn't choose your notetaker. In many places the law expects you to tell them or get their agreement before recording or transcribing. You can say, "I'm using an app that transcribes this call for my notes. Is that okay?" Remember that a transcript can be forwarded.</p>
 
       <h2>If you want text-only notes</h2>
       <p>Amlin transcribes your meetings live and keeps only the text. Here is what its privacy policy says it does with your meeting:</p>
@@ -168,7 +168,7 @@
         <li>Amlin states that it does not sell personal information or use your notes to train its own models.</li>
         <li>No video is recorded and no bot joins the call.</li>
       </ul>
-      <p>Audio does leave your Mac for transcription, so Amlin is not an offline tool. You can read the full list of providers in the <a href="privacy.html">privacy policy</a>. Recording consent is your responsibility under the <a href="terms.html">terms</a>. Amlin needs macOS 14 or later on Apple silicon, and the free plan covers 4 meeting-hours a month with full history. Pro costs $10 a month or $108 a year.</p>
+      <p>Audio does leave your Mac for transcription, so meeting notes need an internet connection. You can read the full list of providers in the <a href="privacy.html">privacy policy</a>. Recording consent is your responsibility under the <a href="terms.html">terms</a>. Amlin needs macOS 14 or later on Apple silicon, and the free plan covers 4 meeting-hours a month with full history. Pro costs $10 a month or $108 a year.</p>
       <div class="cta-row" style="justify-content:center; margin-top:12px">
         <a class="btn btn-primary" href="download.html">Download Amlin for Mac</a>
       </div>
@@ -203,7 +203,7 @@
         </details>
         <details>
           <summary>Does it matter if the notetaker is on my device or in the cloud?</summary>
-          <p>It matters in two ways. Anything processed on the vendor's servers is a copy that leaves your control, and a bot has to send the whole call there. An app that listens from your own computer can still send audio out for transcription, so ask the same questions about it. Amlin does that: it streams the audio to Deepgram, which keeps it to improve its speech models. Amlin itself keeps only the text.</p>
+          <p>Yes. Anything processed on the vendor's servers is a copy you don't control, and a bot has to send the whole call there. An app that listens from your own computer can still send audio out for transcription, so ask the same questions about it. Amlin does that: it streams the audio to Deepgram, which keeps it to improve its speech models. Amlin itself keeps only the text.</p>
         </details>
       </div>
     </div>
