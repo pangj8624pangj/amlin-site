@@ -87,9 +87,8 @@
     }
   }
 
-  // ---- questions asked in another AI tool ----
-  var asks = document.getElementById('askDemo');
-  if (asks) {
+  // ---- buttons that switch between examples ----
+  all(document, '#askDemo, [data-pick]').forEach(function (asks) {
     var buttons = all(asks, 'button');
     asks.hidden = false;
     buttons.forEach(function (b) {
@@ -98,5 +97,5 @@
         buttons.forEach(function (o) { document.getElementById(o.getAttribute('data-show')).hidden = o !== b; });
       });
     });
-  }
+  });
 })();

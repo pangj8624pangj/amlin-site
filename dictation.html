@@ -21,9 +21,9 @@
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="styles.css?v=20" />
-  <link rel="stylesheet" href="features.css?v=3" />
+  <link rel="stylesheet" href="features.css?v=4" />
   <script defer src="assets/ph.js"></script>
-  <script defer src="features.js?v=1"></script>
+  <script defer src="features.js?v=2"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -150,21 +150,55 @@
           </tbody>
         </table>
       </div>
-      <div class="la-text">
-        <h2>Teach it names and terms</h2>
-        <p>Add names, products and acronyms to your dictionary. Amlin uses them when you dictate and in your <a href="ai-notepad.html">meeting notes</a>, and when you correct a word after dictating, it learns the fix.</p>
-      </div>
-      <div class="la-text">
-        <h2>Add a to-do by voice</h2>
-        <p>Hold the right Option key and say &ldquo;remind me to send Alec the deck Friday.&rdquo; Amlin adds it to your to-do list with the date. It doesn&rsquo;t type anything into the app you&rsquo;re using.</p>
-      </div>
-      <div class="la-text">
-        <h2>Save text you use often</h2>
-        <p>Choose a short phrase for your booking link, address or a standard reply. When you say the phrase, Amlin types the full text.</p>
-      </div>
-      <div class="la-text">
-        <h2>Set the tone for each app</h2>
-        <p>You can have casual text in Slack and formal text in Mail. You can also choose how much Amlin edits what you say, or turn dictation off in some apps.</p>
+      <div class="tiles">
+        <div class="tile tile--coral">
+          <div class="tile__text">
+            <h2>Teach it names and terms</h2>
+            <p>Add names, products and acronyms to your dictionary. Amlin uses them when you dictate and in your <a href="ai-notepad.html">meeting notes</a>. When you correct a word after dictating, it learns the fix.</p>
+          </div>
+          <figure role="img" aria-label="Example: Shavon is corrected to Siobhan in a message, and Amlin shows that it learned the name, with an Undo button.">
+            <div class="tl-card"><div class="tl-fix"><p>Can you add <s>Shavon</s> <mark>Siobhan</mark> to the kickoff invite?</p></div></div>
+            <span class="tl-learned">Learned &ldquo;Siobhan&rdquo; <b>Undo</b></span>
+          </figure>
+        </div>
+        <div class="tile tile--petrol">
+          <div class="tile__text">
+            <h2>Add a to-do by voice</h2>
+            <p>Hold the right Option key and say what you need to do. Amlin adds it to your to-do list with the date. It doesn&rsquo;t type anything into the app you&rsquo;re using.</p>
+          </div>
+          <figure role="img" aria-label="Example: holding right Option and saying, remind me to send Alec the deck Friday, adds a to-do due Friday.">
+            <span class="tl-key">Hold right <kbd>Option</kbd></span>
+            <p class="tl-said">&ldquo;remind me to send Alec the deck Friday&rdquo;</p>
+            <div class="tl-card"><div class="tl-todo"><i></i><span>Send Alec the deck</span><em>Fri</em></div></div>
+          </figure>
+        </div>
+        <div class="tile">
+          <div class="tile__text">
+            <h2>Save text you use often</h2>
+            <p>Choose a short phrase for your booking link, address or a standard reply. Say just the phrase, and Amlin types the full text.</p>
+          </div>
+          <figure>
+            <div class="tl-card">
+              <table class="tl-saved">
+                <tbody>
+                  <tr><th scope="row">&ldquo;my booking link&rdquo;</th><td>example.com/book/sam</td></tr>
+                  <tr><th scope="row">&ldquo;office address&rdquo;</th><td>415 Market Street, Suite 200, San Francisco</td></tr>
+                  <tr><th scope="row">&ldquo;intro reply&rdquo;</th><td>Thanks for the introduction. I&rsquo;d be glad to talk.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </figure>
+        </div>
+        <div class="tile tile--sun">
+          <div class="tile__text">
+            <h2>Set the tone for each app</h2>
+            <p>You can have casual text in Slack and formal text in Mail. You can also choose how much Amlin edits what you say, or turn dictation off in some apps.</p>
+          </div>
+          <figure role="img" aria-label="Example: the same message in a casual tone in Slack and a formal tone in Mail.">
+            <div class="tl-card"><span class="tl-bar">Slack, casual</span><div><p>Can&rsquo;t make 3 today, does 4 work?</p></div></div>
+            <div class="tl-card"><span class="tl-bar">Mail, formal</span><div><p>I am unable to meet at 3:00 today. Would 4:00 work for you?</p></div></div>
+          </figure>
+        </div>
       </div>
     </div>
   </section>
@@ -247,7 +281,7 @@
       <div class="inner">
         <div>
           <span class="brand"><img class="brand-mark" src="assets/icon.svg" alt="Amlin" width="26" height="26" />Amlin</span>
-          <p class="tagline">Meeting notes, live answers, dictation &amp; to-dos in one Mac app.</p>
+          <p class="tagline">Meeting notes, dictation, clipboard history and more in one Mac app.</p>
         </div>
         <div class="footer-cols">
           <nav class="fcol" aria-label="Product">

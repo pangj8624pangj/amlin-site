@@ -21,9 +21,9 @@
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="styles.css?v=20" />
-  <link rel="stylesheet" href="features.css?v=3" />
+  <link rel="stylesheet" href="features.css?v=4" />
   <script defer src="assets/ph.js"></script>
-  <script defer src="features.js?v=1"></script>
+  <script defer src="features.js?v=2"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -163,18 +163,48 @@
         </div>
         <figure class="la-shot"><img src="assets/features/todos.jpg" width="1324" height="640" alt="Amlin's Action items list, grouped into overdue, today and this week, with the meeting each one came from." loading="lazy" /></figure>
       </div>
-      <div class="la-text">
-        <h2>Catch up during a call</h2>
-        <p>Click <strong>What did I miss?</strong> and Amlin sums up the conversation so far. You can ask follow-up questions too, like what they decided about pricing.</p>
-      </div>
-      <div class="la-text">
-        <h2>Ask about past meetings</h2>
-        <p>Ask a question about one meeting or all of them, and see the line in the transcript each answer came from. Before your next call with someone, <strong>Brief me</strong> sums up where you left things.</p>
-        <p>You can also <a href="chatgpt-and-claude.html">ask from ChatGPT or Claude</a>.</p>
-      </div>
-      <div class="la-text">
-        <h2>Choose a template</h2>
-        <p>Pick a template for client calls, one-on-ones or project meetings, or describe your own in a few words and Amlin makes it. You can switch templates on a finished note, and Amlin rewrites it.</p>
+      <div class="tiles">
+        <div class="tile tile--petrol">
+          <div class="tile__text">
+            <h2>Catch up during a call</h2>
+            <p>Click <strong>What did I miss?</strong> and Amlin sums up the conversation so far. You can ask follow-up questions too, like what they decided about pricing.</p>
+          </div>
+          <figure role="img" aria-label="Example: What did I miss? is clicked during a call, and Amlin lists three points from the conversation so far. A follow-up question about pricing gets a short answer.">
+            <span class="tl-chip">What did I miss?</span>
+            <div class="tl-card"><div><ul><li>Dana can approve two years, not three.</li><li>IT needs Okta sign-in set up before anyone gets access.</li><li>You said you&rsquo;d send a new quote by Thursday.</li></ul></div></div>
+            <span class="tl-q">What did they decide about pricing?</span>
+            <div class="tl-card"><div><p>The price stays the same if Dana signs this month.</p></div></div>
+          </figure>
+        </div>
+        <div class="tile tile--sun">
+          <div class="tile__text">
+            <h2>Choose a template</h2>
+            <p>Pick one for sales calls, one-on-ones, standups or user interviews, or describe your own in a few words and Amlin makes it. You can switch templates on a finished note, and Amlin rewrites it.</p>
+          </div>
+          <figure>
+            <div class="tl-pick" data-pick role="group" aria-label="Example templates" hidden>
+              <button type="button" data-show="tp0" aria-pressed="true">Sales Call</button>
+              <button type="button" data-show="tp1" aria-pressed="false">1:1</button>
+              <button type="button" data-show="tp2" aria-pressed="false">Standup</button>
+            </div>
+            <div class="tl-card tl-tpl" aria-live="polite">
+              <div id="tp0"><h3>Acme renewal</h3><b>Needs</b><p>Okta sign-in for the whole team</p><b>Objections</b><p>Three years is too long</p><b>Next steps</b><p>Send the two-year quote by Thursday</p></div>
+              <div id="tp1" hidden><h3>Priya and Sam</h3><b>Wins</b><p>Beta invites went out on time</p><b>Blockers</b><p>Waiting on the final pricing copy</p><b>Growth</b><p>Wants to run the next kickoff</p></div>
+              <div id="tp2" hidden><h3>Monday standup</h3><b>Yesterday</b><p>Priya finished the onboarding fix</p><b>Today</b><p>Sam is trimming the pricing page</p><b>Blockers</b><p>None</p></div>
+            </div>
+          </figure>
+        </div>
+        <div class="tile tile--coral tile--wide">
+          <div class="tile__text">
+            <h2>Ask about past meetings</h2>
+            <p>Ask a question about one meeting or all of them, and see the line in the transcript each answer came from. Before your next call with someone, <strong>Brief me</strong> sums up where you left things.</p>
+            <p>You can also <a href="chatgpt-and-claude.html">ask from ChatGPT or Claude</a>.</p>
+          </div>
+          <figure role="img" aria-label="Example: someone asks what Dana said about the contract length. Amlin answers and links to the Acme renewal meeting.">
+            <span class="tl-q">What did Dana say about the contract length?</span>
+            <div class="tl-card"><div><p>Dana has approval for two years. If the price holds, Dana can sign this month.</p><span class="tl-cite">[1] Acme renewal</span></div></div>
+          </figure>
+        </div>
       </div>
     </div>
   </section>
@@ -258,7 +288,7 @@
       <div class="inner">
         <div>
           <span class="brand"><img class="brand-mark" src="assets/icon.svg" alt="Amlin" width="26" height="26" />Amlin</span>
-          <p class="tagline">Meeting notes, live answers, dictation &amp; to-dos in one Mac app.</p>
+          <p class="tagline">Meeting notes, dictation, clipboard history and more in one Mac app.</p>
         </div>
         <div class="footer-cols">
           <nav class="fcol" aria-label="Product">
