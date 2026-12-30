@@ -6,7 +6,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Clipboard history for Mac, free | Amlin</title>
-  <meta name="description" content="Find and paste text, links, images and files you copied days ago. Press Control Command V in any Mac app. Included in Amlin’s Free plan." />
+  <meta name="description" content="Find and paste text, links, screenshots and files you copied days ago. Press Control Command V in any Mac app. Included in Amlin’s Free plan." />
   <link rel="canonical" href="https://amlin.ai/clipboard-history.html" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Clipboard history for Mac, free | Amlin" />
@@ -25,60 +25,68 @@
   <script defer src="assets/ph.js"></script>
   <script defer src="features.js?v=1"></script>
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Is clipboard history free?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. It’s included in the Free plan, and in Pro and Team. There is no separate charge."
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is clipboard history free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. It’s included in the Free plan, and in Pro and Team. There is no separate charge."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it save my passwords?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Amlin skips copies that an app marks as private, and copies from password managers it recognizes. A password you copy from somewhere else, such as a plain text note, looks like any other text and is saved. You can remove it from the list, or tell Amlin to skip that app."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it save screenshots?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, if the screenshot is copied. Control Shift Command 4 copies it. Shift Command 4 saves a file to your Desktop, unless you choose Clipboard under Options in Shift Command 5."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does it keep?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "200 items for 30 days after you last used them. In Settings you can change that to as many as 1,000 items, and keep them for a day, a week, 90 days or forever. Single copies over 20 MB are skipped."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I change the shortcut?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, in Settings, under Shortcuts."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I turn it off?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Open Settings, then Clipboard, to pause it, clear it or switch it off."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where can I read more?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The help center has a full guide to clipboard history."
+        }
       }
-    },
-    {
-      "@type": "Question",
-      "name": "Does it save my passwords?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Amlin skips copies that an app marks as private, and copies from password managers it recognizes. A password you copy from somewhere else, such as a plain text note, looks like any other text and is saved. You can remove it from the list, or tell Amlin to skip that app."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much does it keep?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "200 items for 30 days after you last used them. In Settings you can change that to as many as 1,000 items, and keep them for a day, a week, 90 days or forever. Single copies over 20 MB are skipped."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I change the shortcut?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, in Settings, under Shortcuts."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I turn it off?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Open Settings, then Clipboard, to pause it, clear it or switch it off."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Where can I read more?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The help center has a full guide to clipboard history."
-      }
-    }
-  ]
-}
+    ]
+  }
   </script>
 </head>
 <body>
@@ -153,9 +161,9 @@
         <div class="ftext">
           <h2>How it works</h2>
           <ol class="la-steps">
-            <li><strong>Copy as you always do.</strong> Amlin saves each copy in the background. It&rsquo;s on from the start, so there is nothing to set up.</li>
-            <li><strong>Press Control Command V.</strong> The list opens over whatever you&rsquo;re doing, full screen apps included.</li>
-            <li><strong>Pick one.</strong> Press Return, or click it, and it goes in at your cursor.</li>
+            <li><strong>Copy something.</strong> Amlin saves it in the background. Clipboard history is on when you install Amlin.</li>
+            <li><strong>Press Control Command V.</strong> The list opens on top of the app you&rsquo;re using, including full screen apps.</li>
+            <li><strong>Pick one.</strong> Press Return or click it, and Amlin pastes it where your cursor is.</li>
           </ol>
         </div>
         <table class="keys">
@@ -169,13 +177,28 @@
           </tbody>
         </table>
       </div>
-      <div class="la-text">
-        <h2>Search by what it said, or where it came from</h2>
-        <p>Start typing and the list narrows to match. You can search the text itself, a file name, or the app you copied from. Each item shows a preview, so you can check it&rsquo;s the right one before you paste.</p>
+      <div class="frow la-row">
+        <div class="ftext">
+          <h2>Paste screenshots</h2>
+          <p>Take a screenshot with Control Shift Command 4, and it goes into your clipboard history. You can take several in a row, then open the list and paste each one into Slack, an email or a document.</p>
+          <p><strong>If you use Shift Command 4:</strong> your Mac normally saves those to the Desktop as files. To copy them instead, press Shift Command 5, click Options and choose Clipboard. After that, every Shift Command 4 screenshot goes into your history.</p>
+        </div>
+        <table class="keys">
+          <tbody>
+            <tr><th scope="row">Copy part of the screen</th><td><kbd>Control</kbd> <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>4</kbd></td></tr>
+            <tr><th scope="row">Copy the whole screen</th><td><kbd>Control</kbd> <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>3</kbd></td></tr>
+            <tr><th scope="row">Change where they go</th><td><kbd>Shift</kbd> <kbd>Command</kbd> <kbd>5</kbd></td></tr>
+            <tr><th scope="row">Open your history</th><td><kbd>Control</kbd> <kbd>Command</kbd> <kbd>V</kbd></td></tr>
+          </tbody>
+        </table>
       </div>
       <div class="la-text">
-        <h2>Pin the things you paste every week</h2>
-        <p>A booking link, your address, the reply you send to every new client. Pinned items stay at the top and don&rsquo;t expire. Everything else is removed 30 days after you last used it, and you can change that to a day, a week, 90 days or never.</p>
+        <h2>Search your history</h2>
+        <p>Search by the text, a file name or the app you copied from. Each item has a preview, so you can check it before you paste.</p>
+      </div>
+      <div class="la-text">
+        <h2>Pin what you paste often</h2>
+        <p>You can pin things like a booking link, your address or a standard reply. Pinned items stay at the top and don&rsquo;t expire. Other items are removed 30 days after you last used them, and you can change that in Settings.</p>
       </div>
     </div>
   </section>
@@ -199,14 +222,14 @@
     <div class="wrap">
       <div class="freebox">
         <div>
-          <h2>Free, on every plan</h2>
-          <p>Clipboard history comes with every Amlin plan, including Free. It doesn&rsquo;t use up your meeting-hours or Ask queries.</p>
+          <h2>Clipboard history is free</h2>
+          <p>It comes with every Amlin plan, including Free. It doesn&rsquo;t use up your meeting-hours or Ask queries.</p>
           <p><a class="btn btn-primary" href="download.html">Download free</a></p>
         </div>
         <ul>
           <li>No limit on how often you use it</li>
           <li>Keeps 200 items to start with, and up to 1,000</li>
-          <li>Works whether or not you&rsquo;re in a meeting</li>
+          <li>Saves text, links, images, screenshots and files</li>
           <li>Comes with free dictation and <a href="window-snap.html">Window Snap</a></li>
         </ul>
       </div>
@@ -224,6 +247,10 @@
           <details>
             <summary>Does it save my passwords?</summary>
             <p>Amlin skips copies that an app marks as private, and copies from password managers it recognizes. A password you copy from somewhere else, such as a plain text note, looks like any other text and is saved. You can remove it from the list, or tell Amlin to skip that app.</p>
+          </details>
+          <details>
+            <summary>Does it save screenshots?</summary>
+            <p>Yes, if the screenshot is copied. Control Shift Command 4 copies it. Shift Command 4 saves a file to your Desktop, unless you choose Clipboard under Options in Shift Command 5.</p>
           </details>
           <details>
             <summary>How much does it keep?</summary>
@@ -247,7 +274,7 @@
 
   <section class="close-cta">
     <div class="wrap">
-      <h2>Find the thing you copied on Tuesday</h2>
+      <h2>Try clipboard history on your Mac</h2>
       <a class="btn btn-primary" href="download.html">Download free for Mac</a>
       <p class="micro" style="margin-top:16px">Included in the Free plan. macOS 14 or later, Apple silicon.</p>
     </div>

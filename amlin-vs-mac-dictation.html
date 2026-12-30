@@ -5,12 +5,12 @@
   <script src="consent.js"></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Amlin vs built-in macOS dictation · Why your Mac types your ums</title>
-  <meta name="description" content="Apple's built-in dictation types what you said, filler words and false starts included. Amlin types what you meant: cleaned up on-device, punctuated, in any app. A plain-spoken comparison." />
+  <title>Amlin vs Mac Dictation: What Each One Does (2026)</title>
+  <meta name="description" content="Apple's dictation types your words as you say them. Amlin also removes filler words, fixes false starts and formats emails, all on your Mac. Both are free." />
   <link rel="canonical" href="https://amlin.ai/amlin-vs-mac-dictation.html" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Amlin vs built-in macOS dictation" />
-  <meta property="og:description" content="Apple's dictation types what you said. Amlin types what you meant. Compared honestly, including where the built-in tool is enough." />
+  <meta property="og:description" content="How Amlin's dictation compares with the one built into your Mac, and when Apple's is enough." />
   <meta property="og:url" content="https://amlin.ai/amlin-vs-mac-dictation.html" />
   <meta property="og:image" content="https://amlin.ai/assets/desktop-note.jpg?v=2" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -30,22 +30,34 @@
       {
         "@type": "Question",
         "name": "Is Amlin's dictation private?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Amlin's dictation runs entirely on your Mac. The audio never leaves the device, and the cleanup (removing filler, fixing punctuation and casing) happens on-device too." }
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. It runs entirely on your Mac: the audio never leaves the device, and the cleanup happens on-device too. Meeting transcription works differently: it streams audio to Deepgram for live transcription. Amlin does not store that audio either. Details are in our privacy policy."
+        }
       },
       {
         "@type": "Question",
         "name": "Does dictation cost extra in Amlin?",
-        "acceptedAnswer": { "@type": "Answer", "text": "No. System-wide dictation is included in Amlin's free plan and is never metered. Meeting-hour limits apply only to meeting transcription." }
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. System-wide dictation is included in the free plan with no word limit. The free plan's 4 meeting-hours apply to meeting transcription only."
+        }
       },
       {
         "@type": "Question",
-        "name": "Which apps does Amlin's dictation work in?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Any app with a text field: Mail, Slack, your code editor, your browser. Hold the dictation key, speak, and the finished text is typed where your cursor is." }
+        "name": "Which apps does it work in?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Any app with a text field: Mail, Slack, your code editor, your browser, a form on a website. Hold the dictation key, speak, and the finished text is typed where your cursor is."
+        }
       },
       {
         "@type": "Question",
-        "name": "When is built-in macOS dictation enough?",
-        "acceptedAnswer": { "@type": "Answer", "text": "For a short sentence you'd have typed anyway, like a quick reply or a search query, the built-in tool is free and fine. The gap appears in longer, messier speech: thinking out loud, drafting emails, or capturing tasks, where verbatim transcription needs heavy editing afterward." }
+        "name": "When is the built-in dictation enough?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For short sentences, Apple's dictation works well and you don't need another app. Amlin helps more with longer text, like a full email, where you'd otherwise have to remove the ums and fix the layout yourself."
+        }
       }
     ]
   }
@@ -73,8 +85,8 @@
 
   <header class="lp-hero">
     <span class="eyebrow">Comparison</span>
-    <h1>Your Mac types what you said.<br />Amlin types what you meant.</h1>
-    <p class="lp-sub">Built-in macOS dictation is a transcriber: every um, every false start, every missing comma lands in your document, and the editing becomes your job. Amlin treats your speech as a draft and hands you the finished text.</p>
+    <h1>Amlin vs Mac dictation</h1>
+    <p class="lp-sub">The dictation built into your Mac types your words as you say them, including the ums and false starts. Amlin removes those, adds punctuation and formats your emails. Both are free and work in any app.</p>
     <p class="lp-updated">Comparing Amlin with the dictation built into macOS, August 2026.</p>
   </header>
 
@@ -82,10 +94,10 @@
     <div class="wrap">
       <div class="frow">
         <div class="ftext">
-          <div class="kicker">The difference, in one utterance</div>
-          <h2>Speech is messy. Text shouldn't be.</h2>
-          <p>Say the sentence on the right into a Mail draft with built-in dictation and you get it back word for word, ums included, with punctuation only where you dictated it aloud. Say it while holding Amlin's dictation key and the cleaned-up version is typed at your cursor.</p>
-          <p>The cleanup runs on your Mac. Nothing is sent anywhere, and nothing needs a network connection.</p>
+          <div class="kicker">Example</div>
+          <h2>The same sentence in both</h2>
+          <p>If you say this into a Mail draft with Mac dictation, you get it back word for word, ums included. If you say it with Amlin, you get the cleaned-up version.</p>
+          <p>The cleanup runs on your Mac and works offline.</p>
         </div>
         <div class="dict-demo">
           <div class="dict-said"><span class="dict-ic">🎙</span><span>“um, remind matt to send the launch email by thursday, and uh loop in dana on the onboarding fix”</span></div>
@@ -100,7 +112,7 @@
     <div class="wrap">
       <div class="section-head">
         <h2>Side by side</h2>
-        <p style="max-width:680px">Credit where due: Apple's dictation is free, built in, and processed on-device on Apple silicon. For a quick sentence it's fine. Here is where the paths diverge.</p>
+        <p style="max-width:680px">Apple's dictation is free, already on your Mac, and fine for a quick sentence. Here's how the two compare.</p>
       </div>
       <div class="cmp-scroll">
         <table class="cmp">
@@ -110,33 +122,33 @@
           <tbody>
             <tr>
               <th scope="row">Filler words</th>
-              <td><span class="yes">Removed.</span> Ums, uhs, and "you know" never reach the page.</td>
+              <td><span class="yes">Removed,</span> including "um", "uh" and "you know".</td>
               <td class="meh">Transcribed as spoken.</td>
             </tr>
             <tr>
               <th scope="row">False starts</th>
-              <td><span class="yes">Resolved.</span> "Send it Monday, no wait, Tuesday" comes out as Tuesday.</td>
-              <td class="meh">Both versions land in your text.</td>
+              <td><span class="yes">Fixed.</span> "Send it Monday, no wait, Tuesday" comes out as Tuesday.</td>
+              <td class="meh">Both versions stay in your text.</td>
             </tr>
             <tr>
               <th scope="row">Punctuation &amp; casing</th>
               <td><span class="yes">Handled for you</span>, including names and sentence structure.</td>
-              <td class="meh">Basic auto-punctuation; commas and structure are hit-or-miss on longer passages.</td>
+              <td class="meh">Basic auto-punctuation; longer text may need fixing.</td>
             </tr>
             <tr>
               <th scope="row">Your jargon</th>
-              <td><span class="yes">Learned.</span> Dictation shares a custom dictionary with your meeting notes, so product names, teammates, and terms you actually use come out spelled right, and keep getting better.</td>
+              <td><span class="yes">Custom dictionary.</span> You can add names and terms, and your meeting notes use them too. Amlin also learns from your corrections.</td>
               <td class="meh">Recognizes contacts; niche terms often garbled.</td>
             </tr>
             <tr>
               <th scope="row">Formatting</th>
-              <td><span class="yes">Shaped for the destination.</span> An email arrives with the greeting on its own line and clean paragraphs. Ask for a bullet list and you get real bullets; say "new line" or ask for a 🙂 and both land where you meant them.</td>
-              <td class="meh">Spoken commands insert punctuation and breaks verbatim; arranging the text stays your job.</td>
+              <td><span class="yes">Automatic for emails.</span> They get a greeting line and paragraphs. You can also ask for a bullet list, a new line or an emoji.</td>
+              <td class="meh">You say commands like "new line" to add breaks and punctuation.</td>
             </tr>
             <tr>
               <th scope="row">Long-form drafting</th>
-              <td>Think out loud for a paragraph; it arrives as readable prose.</td>
-              <td class="meh">Verbatim output means the longer you speak, the more you edit.</td>
+              <td>You can talk for a paragraph and get readable text.</td>
+              <td class="meh">The longer you talk, the more you have to edit.</td>
             </tr>
             <tr>
               <th scope="row">Where it works</th>
@@ -150,21 +162,21 @@
             </tr>
             <tr>
               <th scope="row">Price</th>
-              <td>Included in Amlin's free plan, <span class="yes">never metered</span>.</td>
+              <td><span class="yes">Free</span>, with no word limit.</td>
               <td><span class="yes">Free</span>, built into macOS.</td>
             </tr>
           </tbody>
         </table>
       </div>
-      <p class="cmp-note">Amlin's meeting-hour limits apply to meeting transcription only. Dictation is unmetered on every plan.</p>
+      <p class="cmp-note">Amlin's meeting-hour limits apply to meeting transcription only. Dictation has no word limit on any plan.</p>
     </div>
   </section>
 
   <section class="section" style="padding-top:0">
     <div class="wrap">
       <div class="section-head">
-        <h2>Why this matters more than it sounds</h2>
-        <p style="max-width:720px; text-align:left; margin:0">Most people speak around 150 words a minute and type around 40. Dictation should be the fastest way to get words out of your head, and with the built-in tool it often isn't, because you pay the speed back in editing. Once the cleanup is automatic, speaking becomes the default way to answer email, capture a task the moment you think of it, or draft the first version of anything. That's the habit Amlin's dictation is built for, and it's the same engine that writes up your meetings.</p>
+        <h2>Is it worth switching?</h2>
+        <p style="max-width:720px; text-align:left; margin:0">Most people speak around 150 words a minute and type around 40, so dictation can save a lot of time. If you have to fix the text afterward, you lose some of that. Amlin is worth trying if you dictate emails or anything longer than a sentence or two.</p>
       </div>
     </div>
   </section>
@@ -177,11 +189,11 @@
       <div class="faq">
         <details>
           <summary>Is Amlin's dictation private?</summary>
-          <p>Yes. It runs entirely on your Mac: the audio never leaves the device, and the cleanup happens on-device too. This is a different path from Amlin's meeting transcription, which streams audio to Deepgram for live transcription. Amlin does not store that audio either. The full picture is in our <a href="privacy.html">privacy policy</a>.</p>
+          <p>Yes. It runs entirely on your Mac: the audio never leaves the device, and the cleanup happens on-device too. Meeting transcription works differently: it streams audio to Deepgram for live transcription. Amlin does not store that audio either. Details are in our <a href="privacy.html">privacy policy</a>.</p>
         </details>
         <details>
           <summary>Does dictation cost extra in Amlin?</summary>
-          <p>No. System-wide dictation is included in the free plan and never metered. The free plan's 4 meeting-hours apply to meeting transcription only.</p>
+          <p>No. System-wide dictation is included in the free plan with no word limit. The free plan's 4 meeting-hours apply to meeting transcription only.</p>
         </details>
         <details>
           <summary>Which apps does it work in?</summary>
@@ -189,7 +201,7 @@
         </details>
         <details>
           <summary>When is the built-in dictation enough?</summary>
-          <p>For a short sentence you'd have typed anyway, it's free and fine, and we'd say use it. The gap opens up in longer, messier speech: drafting emails, capturing tasks, thinking out loud. If you've tried dictating a full email with the built-in tool and gone back to typing, that's the experience Amlin exists to fix.</p>
+          <p>For short sentences, Apple's dictation works well and you don't need another app. Amlin helps more with longer text, like a full email, where you'd otherwise have to remove the ums and fix the layout yourself.</p>
         </details>
       </div>
     </div>
@@ -197,8 +209,8 @@
 
   <section class="close-cta">
     <div class="wrap">
-      <h2>Talk. It comes out written.</h2>
-      <p>Download Amlin and dictate your next email instead of typing it. Dictation is free and unmetered.</p>
+      <h2>Try Amlin dictation on your Mac.</h2>
+      <p>Download Amlin and dictate your next email instead of typing it. Dictation is free with no word limit.</p>
       <a class="btn btn-primary" href="download.html">Download for Mac</a>
       <p class="micro" style="margin-top:16px">Free to start. macOS 14 or later.</p>
     </div>

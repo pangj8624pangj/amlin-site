@@ -6,10 +6,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Amlin: Meeting notes, live answers, dictation & to-dos in one Mac app</title>
-  <meta name="description" content="Jot rough notes while you talk. Amlin transcribes the call on your Mac and turns them into a clean, structured summary the moment it ends, then hands you the action items and lets you dictate into any app. No bot joins your call; we never store your audio." />
+  <meta name="description" content="Type rough notes during a call and Amlin writes up the rest when it ends, including your action items. You can also dictate in any Mac app. No bot joins the call, and Amlin never stores your audio." />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Amlin: Meeting notes, live answers, dictation & to-dos in one Mac app" />
-  <meta property="og:description" content="Stay in the conversation. Amlin takes the notes: clean summaries the moment a call ends, answers to customer questions during the call, action items caught automatically, and voice dictation in every app." />
+  <meta property="og:description" content="Meeting notes and to-dos when your call ends, answers to customer questions during it, and dictation in any Mac app." />
   <meta property="og:url" content="https://amlin.ai/" />
   <meta property="og:image" content="https://amlin.ai/assets/desktop-note.jpg?v=2" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -35,7 +35,11 @@
         "@id": "https://amlin.ai/#org",
         "name": "Amlin",
         "legalName": "Amlin Labs LLC",
-        "alternateName": ["Amlin Labs", "Amlin app", "Amlin for Mac"],
+        "alternateName": [
+          "Amlin Labs",
+          "Amlin app",
+          "Amlin for Mac"
+        ],
         "url": "https://amlin.ai/",
         "logo": "https://amlin.ai/assets/apple-touch-icon.png",
         "email": "support@amlin.ai",
@@ -47,7 +51,9 @@
         "name": "Amlin",
         "alternateName": "Amlin for Mac",
         "url": "https://amlin.ai/",
-        "publisher": { "@id": "https://amlin.ai/#org" },
+        "publisher": {
+          "@id": "https://amlin.ai/#org"
+        },
         "inLanguage": "en"
       },
       {
@@ -58,13 +64,30 @@
         "applicationCategory": "BusinessApplication",
         "url": "https://amlin.ai/",
         "image": "https://amlin.ai/assets/desktop-note.jpg?v=2",
-        "description": "Amlin is a macOS app that combines an AI meeting notepad, live answers to customer questions during calls, system-wide voice dictation, a self-filling to-do list, clipboard history, Window Snap for arranging windows from the keyboard, and an MCP connection to ChatGPT, Claude and other AI tools. No bot joins calls, and Amlin never stores meeting audio.",
+        "description": "Amlin is a macOS app that combines an AI meeting notepad, live answers to customer questions during calls, system-wide voice dictation, a to-do list filled from your meetings, clipboard history, Window Snap for arranging windows from the keyboard, and an MCP connection to ChatGPT, Claude and other AI tools. No bot joins calls, and Amlin never stores meeting audio.",
         "offers": [
-          { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD" },
-          { "@type": "Offer", "name": "Pro (monthly)", "price": "10", "priceCurrency": "USD" },
-          { "@type": "Offer", "name": "Pro (annual)", "price": "108", "priceCurrency": "USD" }
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro (monthly)",
+            "price": "10",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro (annual)",
+            "price": "108",
+            "priceCurrency": "USD"
+          }
         ],
-        "author": { "@id": "https://amlin.ai/#org" }
+        "author": {
+          "@id": "https://amlin.ai/#org"
+        }
       },
       {
         "@type": "FAQPage",
@@ -72,23 +95,35 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What happens when I hit the Free plan's limits?",
-            "acceptedAnswer": { "@type": "Answer", "text": "A meeting already in progress always finishes. Amlin checks your hours when you start a meeting, never mid-call. Past the cap, new meeting transcription and Ask questions wait until your month resets or you upgrade. Your notepad, existing notes, and dictation keep working: dictation runs on your Mac and is never metered." }
+            "name": "What happens when I hit the Free plan’s limits?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A meeting already in progress always finishes, because Amlin only checks your hours when a meeting starts. After you reach the limit, you can't transcribe new meetings or ask questions until your month resets or you upgrade. You can still take notes, read your old ones and dictate."
+            }
           },
           {
             "@type": "Question",
             "name": "Can I cancel anytime?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Manage billing in the app opens your billing portal; cancelling keeps Pro until the end of the period you've paid for, and you won't be charged again." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. “Manage billing” in the app opens your billing portal; cancelling keeps Pro until the end of the period you’ve paid for, and you won’t be charged again. Refunds are covered by our refund policy."
+            }
           },
           {
             "@type": "Question",
             "name": "Where does my audio go?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Dictation runs entirely on your Mac; that audio never leaves the device. Meeting audio is streamed for live transcription to Deepgram, which keeps it to improve its speech models. Amlin never stores it; only the text is kept, as part of your notes." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dictation audio stays on your Mac. Meeting audio is streamed for live transcription to Deepgram, which keeps it to improve its speech models. Amlin never stores the audio. It saves the text as part of your notes. For details, see our privacy policy."
+            }
           },
           {
             "@type": "Question",
             "name": "Does it work with Zoom, Meet, and Teams?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes, and with anything else that makes sound on your Mac. Amlin captures system audio at the operating-system level, so there's no bot to invite and nothing for other participants to install." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, and with any other app that plays sound on your Mac. There's no bot to invite, and other people on the call don't have to install anything."
+            }
           }
         ]
       }
@@ -289,20 +324,20 @@
     <section class="scene more" id="features">
       <div class="wrap">
         <div class="top">
-          <h2>Also included, free.</h2>
+          <h2>More free features.</h2>
           <p class="lead">These come with every plan, including Free. They don’t use up your meeting-hours.</p>
         </div>
         <div class="more__grid">
           <article id="clipboard">
             <div class="more__pic" aria-hidden="true"><div class="cb"><div class="cb__top"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M13 13l4 4M14 9A5 5 0 114 9a5 5 0 0110 0z"/></svg>Search what you copied</div><div class="cb__list"><div class="cb__row is-on"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8.5 11.5l3-3M7 9.5L5.2 11.3a2.6 2.6 0 003.6 3.6L10.6 13M9.4 7l1.8-1.8a2.6 2.6 0 013.6 3.6L13 10.6"/></svg><span>example.com/acme/renewal-quote-v2</span><small>⌘1</small></div><div class="cb__row"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5h12M4 9h12M4 13h8"/></svg><span>415 Market Street, Suite 200</span><small>⌘2</small></div><div class="cb__row"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3h6l4 4v10H5zM11 3v4h4"/></svg><span>Acme security questionnaire.pdf</span><small>⌘3</small></div><div class="cb__row"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5h12M4 9h12M4 13h8"/></svg><span>Can we move Friday to 2pm?</span><small>⌘4</small></div></div></div></div>
             <h3>Clipboard history</h3>
-            <p>Press Control Command V in any app to paste something you copied days ago. It stays on your Mac, and Amlin’s AI never reads it.</p>
+            <p>Press Control Command V in any app to paste something you copied days ago, including screenshots. Your history stays on your Mac.</p>
             <p><a href="clipboard-history.html">See clipboard history</a></p>
           </article>
           <article id="windows">
             <div class="more__pic" aria-hidden="true"><div class="wd__screen"><div class="wd__win wd__on" style="left:0;top:5%;width:50%;height:95%"><div class="wd__bar"><i></i><i></i><i></i><span>Notes</span></div><div class="wd__body"><b>Acme renewal</b>wants 2 yr, not 3<br />SSO = blocker</div></div><div class="wd__win" style="left:50%;top:5%;width:50%;height:95%"><div class="wd__bar"><i></i><i></i><i></i><span>Browser</span></div><div class="wd__lines"></div></div></div></div>
             <h3>Window Snap</h3>
-            <p>Press a shortcut and the window you’re in fills half the screen, fills all of it, or jumps to your other display.</p>
+            <p>Press a shortcut and the window you're in fills half the screen or all of it, or moves to your other display.</p>
             <p><a href="window-snap.html">See Window Snap</a></p>
           </article>
           <article id="mcp">
@@ -390,10 +425,10 @@
         <div class="questions" id="faq">
           <h2>Frequently Asked Questions</h2>
           <div>
-            <details><summary>What happens when I hit the Free plan&rsquo;s limits?</summary><p>A meeting already in progress always finishes. Amlin checks your hours when you start a meeting, never mid-call. Past the cap, new meeting transcription and Ask questions wait until your month resets (or you upgrade). Your notepad, your existing notes, and dictation keep working: dictation runs on your Mac and is never metered.</p></details>
+            <details><summary>What happens when I hit the Free plan&rsquo;s limits?</summary><p>A meeting already in progress always finishes, because Amlin only checks your hours when a meeting starts. After you reach the limit, you can't transcribe new meetings or ask questions until your month resets or you upgrade. You can still take notes, read your old ones and dictate.</p></details>
             <details><summary>Can I cancel anytime?</summary><p>Yes. &ldquo;Manage billing&rdquo; in the app opens your billing portal; cancelling keeps Pro until the end of the period you&rsquo;ve paid for, and you won&rsquo;t be charged again. Refunds are covered by our <a href="refund.html">refund policy</a>.</p></details>
-            <details><summary>Where does my audio go?</summary><p>Dictation runs entirely on your Mac. That audio never leaves the device. Meeting audio is streamed for live transcription to Deepgram, which keeps it to improve its speech models. Amlin never stores it; only the text is kept, as part of your notes. For details, see our <a href="privacy.html">privacy policy</a>.</p></details>
-            <details><summary>Does it work with Zoom, Meet, and Teams?</summary><p>With all of them, and anything else that makes sound on your Mac. Amlin captures system audio at the operating-system level, so there&rsquo;s no bot to invite and nothing for other participants to install.</p></details>
+            <details><summary>Where does my audio go?</summary><p>Dictation audio stays on your Mac. Meeting audio is streamed for live transcription to Deepgram, which keeps it to improve its speech models. Amlin never stores the audio. It saves the text as part of your notes. For details, see our <a href="privacy.html">privacy policy</a>.</p></details>
+            <details><summary>Does it work with Zoom, Meet, and Teams?</summary><p>Yes, and with any other app that plays sound on your Mac. There's no bot to invite, and other people on the call don't have to install anything.</p></details>
           </div>
         </div>
       </div>

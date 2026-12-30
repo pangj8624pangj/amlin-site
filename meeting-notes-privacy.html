@@ -36,60 +36,60 @@
 }
   </script>
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Do AI notetakers store my meeting recordings?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Many do. Bot-based tools commonly keep the audio, and often the video, on their servers so you can replay the meeting later. Other apps keep only the text, though the service that transcribes the sound may have its own terms for it. The vendor's privacy policy or help pages should say which, and how long a stored copy is kept. Amlin stores no meeting audio and keeps only the text. The audio goes to Deepgram, which keeps it to improve its speech models."
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do AI notetakers store my meeting recordings?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Many do. Bot-based tools commonly keep the audio, and often the video, on their servers so you can replay the meeting later. Other apps keep only the text, though the service that transcribes the sound may have its own terms for it. The vendor's privacy policy or help pages should say which, and how long a stored copy is kept. Amlin stores no meeting audio and keeps only the text. The audio goes to Deepgram, which keeps it to improve its speech models."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who can read my meeting transcript?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You can, and so can anyone you share it with. Beyond that, it depends on the app. Some tools make transcripts visible to everyone in your workspace by default, and the company's own staff or its service providers may be able to access them under its policy. Check the sharing defaults and the list of providers the company names."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my meeting used to train AI models?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Some companies say they may use customer content to improve their models, and others say they do not. Look for a plain sentence about it in the privacy policy. Amlin's privacy policy states that it does not use notes or transcripts to train its own models."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What does Amlin send to outside companies?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Amlin streams meeting audio to its transcription provider, Deepgram, to get a live transcript. Amlin does not store the audio, but Deepgram keeps it to improve its speech models. It sends note and transcript text to Anthropic to write summaries and answer questions. Fly.io hosts the synced notes. The privacy policy lists every provider and what each one receives."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I delete my notes and transcripts?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Amlin you can delete individual notes in the app at any time, and you can email support@amlin.ai to have your account and its data removed. For any other app, find the deletion steps before you start using it, and check whether deleting a note also deletes the stored audio."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it matter if the notetaker is on my device or in the cloud?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It matters in two ways. Anything processed on the vendor's servers is a copy that leaves your control, and a bot has to send the whole call there. An app that listens from your own computer can still send audio out for transcription, so ask the same questions about it. Amlin does that: it streams the audio to Deepgram, which keeps it to improve its speech models. Amlin itself keeps only the text."
+        }
       }
-    },
-    {
-      "@type": "Question",
-      "name": "Who can read my meeting transcript?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "You can, and so can anyone you share it with. Beyond that, it depends on the app. Some tools make transcripts visible to everyone in your workspace by default, and the company's own staff or its service providers may be able to access them under its policy. Check the sharing defaults and the list of providers the company names."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is my meeting used to train AI models?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Some companies say they may use customer content to improve their models, and others say they do not. Look for a plain sentence about it in the privacy policy. Amlin's privacy policy states that it does not use notes or transcripts to train its own models."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What does Amlin send to outside companies?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Amlin streams meeting audio to its transcription provider, Deepgram, to get a live transcript. Amlin does not store the audio, but Deepgram keeps it to improve its speech models. It sends note and transcript text to Anthropic to write summaries and answer questions. Fly.io hosts the synced notes. The privacy policy lists every provider and what each one receives."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I delete my notes and transcripts?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "In Amlin you can delete individual notes in the app at any time, and you can email support@amlin.ai to have your account and its data removed. For any other app, find the deletion steps before you start using it, and check whether deleting a note also deletes the stored audio."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does it matter if the notetaker is on my device or in the cloud?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It matters in two ways. Anything processed on the vendor's servers is a copy that leaves your control, and a bot has to send the whole call there. An app that listens from your own computer can still send audio out for transcription, so ask the same questions about it. Amlin does that: it streams the audio to Deepgram, which keeps it to improve its speech models. Amlin itself keeps only the text."
-      }
-    }
-  ]
-}
+    ]
+  }
   </script>
 </head>
 <body>
@@ -115,7 +115,7 @@
   <header class="lp-hero">
     <span class="eyebrow">Explainer</span>
     <h1>What do AI meeting notetakers store, and where?</h1>
-    <p class="lp-sub">A meeting is full of things you never wrote down anywhere else: prices, opinions, health news, a client's worries. Before an app listens to it, you should know what the app keeps afterward. This page lists what can be stored and the questions that get a straight answer.</p>
+    <p class="lp-sub">Before you let an app listen to a private call, find out what it keeps afterward. This page lists what AI notetakers can store and the questions to ask before you use one.</p>
   </header>
 
   <section class="section" style="padding-top:12px">
@@ -132,16 +132,16 @@
         <li><strong>Summary and action items.</strong> A short version written by an AI model from the transcript or your notes.</li>
         <li><strong>Attendee details.</strong> Names, and sometimes email addresses, pulled from a calendar invite.</li>
       </ul>
-      <p>Two apps that both say "we take your notes" can differ on all five. Reading the privacy policy for these specific items tells you more than any marketing page.</p>
+      <p>Apps can differ on all five, so look for each one in the privacy policy.</p>
 
       <h2>Where does the data go?</h2>
-      <p>Almost every AI notetaker sends something to computers other than yours. Turning speech into text takes heavy processing, and writing a summary needs an AI model, so most apps pay outside companies to do both. Those companies are called service providers or subprocessors, and a trustworthy policy names them.</p>
-      <p>Then there is storage. The finished notes usually sit on the vendor's servers so you can open them from a phone or another computer. If the audio or video is kept, it sits there too. Each place a copy lives is another place to be hacked, subpoenaed, or opened by an employee with access.</p>
+      <p>Almost every AI notetaker sends something to computers other than yours. Turning speech into text takes heavy processing, and writing a summary needs an AI model, so most apps pay outside companies to do both. Those companies are called service providers or subprocessors, and the privacy policy should name them.</p>
+      <p>Then there is storage. The finished notes usually sit on the vendor's servers so you can open them from a phone or another computer. If the audio or video is kept, it sits there too. Each copy could be hacked, subpoenaed, or opened by an employee with access.</p>
 
       <h2>Who else can see my meetings?</h2>
       <p>Start with the people you share with. Some tools make every transcript visible to your whole workspace until you change a setting, and some post summaries automatically to a chat channel or email them to every invitee. After that come the vendor's staff, who may be able to open stored data for support or abuse checks, and the providers named in the policy. A few vendors allow customer content to be used for improving their AI models, and the policy will say so, sometimes in a settings page rather than the main text.</p>
 
-      <h2>Which questions get a straight answer?</h2>
+      <h2>What should I ask before using one?</h2>
       <ol>
         <li>Is the audio saved? If yes, for how long?</li>
         <li>Is video saved?</li>
@@ -151,16 +151,16 @@
         <li>How do I delete a meeting, and does that remove every copy?</li>
         <li>Does the app tell the other people on the call that it is listening?</li>
       </ol>
-      <p>If the answers are hard to find, that tells you something too. A good policy answers each in a sentence.</p>
+      <p>A good privacy policy answers these clearly. If you can't find an answer, ask the company.</p>
 
       <h2>Does skipping the bot make a notetaker more private?</h2>
-      <p>It removes one problem. With no bot, there is no extra attendee on the call and no copy of the video made by a guest account. It does not settle where your audio goes, because an app on your own computer can still upload sound for transcription and keep it. The questions above apply to every kind of notetaker. For how the two designs work, see <a href="notes-without-a-bot.html">notes without a bot</a>.</p>
+      <p>Partly. With no bot, there is no extra attendee on the call and no copy of the video made by a guest account. You still need to check where your audio goes, because an app on your own computer can still upload sound for transcription and keep it. The questions above apply to every kind of notetaker. For how the two designs work, see <a href="notes-without-a-bot.html">notes without a bot</a>.</p>
 
       <h2>What about the other people on the call?</h2>
-      <p>Privacy runs both ways. Your client, candidate, or colleague did not choose your notetaker. In many places the law expects you to tell them or get their agreement before recording or transcribing. Saying "I'm using an app on my computer to take notes, is that okay?" takes five seconds. Keep in mind that a transcript can be forwarded, so the people you speak with are trusting your tool as well as you.</p>
+      <p>The other people on the call didn't choose your notetaker. In many places the law expects you to tell them or get their agreement before recording or transcribing. You can say, "I'm using an app on my computer to take notes, is that okay?" Remember that a transcript can be forwarded.</p>
 
       <h2>If you want text-only notes</h2>
-      <p>Amlin transcribes live on your Mac and keeps the text. Here is what its privacy policy says it does with your meeting:</p>
+      <p>Amlin transcribes your meetings live and keeps only the text. Here is what its privacy policy says it does with your meeting:</p>
       <ul>
         <li>Audio from your microphone and from the sound your Mac plays is streamed to its transcription provider, Deepgram, which keeps it to improve its speech models. Amlin never writes audio files to disk or keeps them.</li>
         <li>Your notes are stored on your device and synced to your account. Amlin stores transcripts captured on your Mac only on that Mac, unless you choose to share them with an AI tool. You can delete notes in the app or ask support@amlin.ai to remove your account.</li>
@@ -211,7 +211,7 @@
 
   <section class="close-cta">
     <div class="wrap">
-      <h2>Amlin keeps the text and stores no audio.</h2>
+      <h2>Try Amlin on your next call.</h2>
       <p>Amlin's free plan covers 4 meeting-hours a month with full history.</p>
       <a class="btn btn-primary" href="download.html">Download for Mac</a>
       <p class="micro" style="margin-top:16px">Free to start. macOS 14 or later.</p>

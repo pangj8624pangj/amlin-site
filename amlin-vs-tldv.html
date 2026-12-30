@@ -30,27 +30,42 @@
       {
         "@type": "Question",
         "name": "Is Amlin a good tl;dv alternative?",
-        "acceptedAnswer": { "@type": "Answer", "text": "If you work on a Mac and don't want a recorder in your meetings, yes. Amlin captures the sound your Mac plays from your own machine, so nothing joins the call, Amlin stores no audio, and dictation and a cross-meeting to-do list come in the same app. tl;dv is the better fit if you need Windows or a browser, want video playback and clips of your calls, or transcribe calls in many languages." }
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "If you work on a Mac and don't want a recorder in your meetings, yes. Amlin captures the sound your Mac plays from your own machine, so nothing joins the call, Amlin stores no audio, and dictation and a cross-meeting to-do list come in the same app. tl;dv is the better fit if you need Windows or a browser, want video playback and clips of your calls, or transcribe calls in many languages."
+        }
       },
       {
         "@type": "Question",
         "name": "Does tl;dv join meetings as a bot?",
-        "acceptedAnswer": { "@type": "Answer", "text": "By default, yes. tl;dv's recorder joins Zoom, Google Meet, and Microsoft Teams calls as a participant that other attendees can see. Amlin never uses a bot: it listens to the sound your Mac plays, so the participant list shows only people." }
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "By default, yes. tl;dv's recorder joins Zoom, Google Meet, and Microsoft Teams calls as a participant that other attendees can see, and in some calls the host has to let it in. Amlin never uses a bot: it listens to the sound your Mac plays, so the participant list shows only people, and nobody else has anything to admit or install."
+        }
       },
       {
         "@type": "Question",
         "name": "Can tl;dv record without a bot?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. The tl;dv desktop app for Mac and Windows records your computer's audio and microphone with no bot in the call, and works with any meeting tool that plays sound. It captures audio only, with no video, screen share, or chat. On a Mac you grant it Screen Recording and Microphone permissions first." }
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The tl;dv desktop app for Mac and Windows records your computer's audio and microphone with no bot in the call, and it works with any meeting tool that plays sound. It captures audio only, with no video, screen share, or chat, so the clip and replay features built around video don't apply. On a Mac you grant it Screen Recording and Microphone permissions in System Settings first."
+        }
       },
       {
         "@type": "Question",
         "name": "Does tl;dv or Amlin store meeting recordings?",
-        "acceptedAnswer": { "@type": "Answer", "text": "tl;dv keeps video recordings of bot-captured meetings in your account so you can replay them and cut clips. On the free plan, recordings move to archived storage after 3 days and must be unarchived to watch. Amlin never stores audio: it keeps only your notes and the transcript text. To get that transcript, it streams the audio to Deepgram, which keeps it to improve its speech models." }
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "tl;dv keeps video recordings of bot-captured meetings in your account so you can replay them and cut clips. On the free plan, recordings move to archived storage after 3 days; the notes stay readable, and you unarchive a recording to watch it. Amlin doesn't keep a recording. It saves your notes and the transcript as text. To get that transcript, it streams the audio to Deepgram, which keeps it to improve its speech models. The details are in our privacy policy."
+        }
       },
       {
         "@type": "Question",
         "name": "How do the free plans compare?",
-        "acceptedAnswer": { "@type": "Answer", "text": "tl;dv's free plan includes unlimited recordings and transcripts, but AI notes cover only 10 meetings for the lifetime of the account, and the allowance does not renew. Amlin's free plan includes 4 meeting-hours that renew every month, your full note history, and dictation that is never metered." }
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "tl;dv's free plan includes unlimited recordings and transcripts, but AI notes cover only 10 meetings for the lifetime of the account, and that allowance does not renew. Amlin's free plan includes 4 meeting-hours that renew every month, a meeting in progress always finishes, your full note history is kept, and dictation is included with no word limit."
+        }
       }
     ]
   }
@@ -123,7 +138,7 @@
             <tr>
               <th scope="row">Free plan</th>
               <td>4 meeting-hours every month, full note history, dictation included.</td>
-              <td>Unlimited recordings and transcripts. AI notes for 10 meetings in total, a lifetime cap that never renews.</td>
+              <td>Unlimited recordings and transcripts. AI notes for 10 meetings in total, with no monthly renewal.</td>
             </tr>
             <tr>
               <th scope="row">Video and clips</th>
@@ -148,7 +163,7 @@
           </tbody>
         </table>
       </div>
-      <p class="cmp-note"><span class="cmp-key" aria-hidden="true"></span>Highlighted rows are where Amlin pulls ahead: no bot, no stored audio, dictation in every app, and a lower price. tl;dv's pricing and features change; treat their <a href="https://tldv.io/" rel="noopener" target="_blank">official site</a> as the source of truth. We update this page when we notice a change.</p>
+      <p class="cmp-note"><span class="cmp-key" aria-hidden="true"></span>Amlin does better on the highlighted rows: no bot, no stored audio, dictation in every app, and a lower price. tl;dv's pricing and features change, so check their <a href="https://tldv.io/" rel="noopener" target="_blank">official site</a> for the latest. We update this page when we notice a change.</p>
     </div>
   </section>
 
@@ -161,9 +176,9 @@
         <div class="card us">
           <h3>Choose Amlin if…</h3>
           <ul>
-            <li>You'd rather a client never see a recorder sitting in the participant list.</li>
+            <li>You don't want clients to see a recorder in the participant list.</li>
             <li>You don't want your notes app to keep video or audio of the call. Amlin keeps text only, and dictation runs on-device.</li>
-            <li>You want a free allowance that renews every month; tl;dv's free AI notes stop after 10 meetings for good.</li>
+            <li>You want a free allowance that renews every month; tl;dv's free AI notes cover 10 meetings in total.</li>
             <li>You want dictation in every Mac app and a cross-meeting to-do list for $10 a month, against $29 for tl;dv Pro.</li>
           </ul>
         </div>
@@ -171,7 +186,7 @@
           <h3>Choose tl;dv if…</h3>
           <ul>
             <li>You need Windows or the browser; Amlin runs on a Mac, with an iPhone app in beta.</li>
-            <li>You want to rewatch calls and send teammates short video clips of the moments that matter.</li>
+            <li>You want to rewatch calls and send teammates short video clips.</li>
             <li>You run calls in many languages; tl;dv transcribes more than 30.</li>
           </ul>
         </div>
@@ -199,11 +214,11 @@
         </details>
         <details>
           <summary>Does tl;dv or Amlin store meeting recordings?</summary>
-          <p>tl;dv keeps video recordings of bot-captured meetings in your account so you can replay them and cut clips. That replay is the heart of the product, and it requires storing the recording. On the free plan, recordings move to archived storage after 3 days; the notes stay readable, and you unarchive a recording to watch it. Amlin makes the opposite trade: it keeps no recording, only your notes and the transcript text. To get that transcript, it streams the audio to Deepgram, which keeps it to improve its speech models. The details are in our <a href="privacy.html">privacy policy</a>.</p>
+          <p>tl;dv keeps video recordings of bot-captured meetings in your account so you can replay them and cut clips. On the free plan, recordings move to archived storage after 3 days; the notes stay readable, and you unarchive a recording to watch it. Amlin doesn't keep a recording. It saves your notes and the transcript as text. To get that transcript, it streams the audio to Deepgram, which keeps it to improve its speech models. The details are in our <a href="privacy.html">privacy policy</a>.</p>
         </details>
         <details>
           <summary>How do the free plans compare?</summary>
-          <p>tl;dv's free plan includes unlimited recordings and transcripts, but AI notes cover only 10 meetings for the lifetime of the account, and that allowance does not renew. Amlin's free plan includes 4 meeting-hours that renew every month, a meeting in progress always finishes, your full note history is kept, and dictation is included and never metered.</p>
+          <p>tl;dv's free plan includes unlimited recordings and transcripts, but AI notes cover only 10 meetings for the lifetime of the account, and that allowance does not renew. Amlin's free plan includes 4 meeting-hours that renew every month, a meeting in progress always finishes, your full note history is kept, and dictation is included with no word limit.</p>
         </details>
       </div>
     </div>
@@ -211,8 +226,8 @@
 
   <section class="close-cta">
     <div class="wrap">
-      <h2>Notes without the recorder.</h2>
-      <p>Download Amlin and run your next meeting with nobody extra in the room.</p>
+      <h2>Try Amlin on your next call.</h2>
+      <p>Amlin takes notes from your own Mac, with no bot in the call.</p>
       <a class="btn btn-primary" href="download.html">Download for Mac</a>
       <p class="micro" style="margin-top:16px">Free to start. macOS 14 or later.</p>
     </div>
