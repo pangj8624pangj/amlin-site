@@ -144,3 +144,40 @@ kbd { display: inline-block; padding: 2px 8px; border: 1px solid var(--line-stro
   .keys th, .keys td { font-size: 15px; }
 }
 @media (prefers-reduced-motion: reduce) { .wd__win { transition: none; } }
+
+/* ── the notepad: during the call, after it, and what comes out ─ */
+.np { min-height: 452px; }
+.np .ac__chat { padding: 0; }
+.np__two { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); min-height: 408px; }
+.np__note { padding: clamp(18px, 2.6vw, 32px); }
+.np__note h3 { margin-bottom: 4px; font-size: 28px; }
+.np__note > small, .np__side > small { display: block; margin-bottom: 18px; color: var(--muted); font-size: 14px; }
+.np__note h4 { margin: 18px 0 5px; color: var(--muted); font: 600 18px/1.2 var(--serif); }
+.np__me { font-weight: 500; }
+.np__ai { padding-left: 24px; color: #77726a; font-size: 16px; }
+.np__note p { line-height: 1.5; margin-bottom: 6px; }
+.np__side { padding: clamp(18px, 2.2vw, 28px); border-left: 1px solid var(--line); background: var(--paper-2); }
+.np__side p { margin-bottom: 13px; font-size: 15px; line-height: 1.5; }
+.np__side b { display: block; color: var(--accent); font-size: 13px; }
+.np__todo { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; gap: 2px 13px; padding: 15px 0; border-top: 1px solid var(--line); }
+.np__todo i { width: 20px; height: 20px; margin-top: 3px; border: 1.5px solid var(--ink); border-radius: 6px; }
+.np__todo small { grid-column: 2; color: var(--muted); font-size: 14px; }
+.np__todo em { font-style: normal; font-weight: 600; font-size: 15px; }
+
+/* ── dictation: what you said, what it typed ─────────── */
+.dc { display: grid; grid-template-columns: 1fr 1fr; min-height: 340px; border-radius: 18px; overflow: hidden; }
+.dc[hidden] { display: none; }
+.dc > div { padding: clamp(22px, 3vw, 44px); }
+.dc__label { display: block; margin-bottom: 14px; font-size: 15px; font-weight: 600; }
+.dc__said { background: var(--coral); color: var(--deep); }
+.dc__said p { font: 400 clamp(21px, 2vw, 28px)/1.34 var(--serif); }
+.dc__said s { opacity: 0.6; text-decoration-thickness: 2px; }
+.dc__out { background: var(--petrol); color: var(--cream); }
+.dc__out > div { padding: 20px 22px; border-radius: 12px; background: #fff; color: var(--ink); line-height: 1.55; }
+.dc__out p + p, .dc__out p + ol { margin-top: 12px; }
+.dc__out ol { padding-left: 1.3em; }
+
+@media (max-width: 700px) {
+  .np__two, .dc { grid-template-columns: minmax(0, 1fr); }
+  .np__side { border-left: 0; border-top: 1px solid var(--line); }
+}

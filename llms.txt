@@ -22,6 +22,8 @@ Key facts (checked August 2026):
 ## Pages
 
 - [Home](https://amlin.ai/): product overview, how it works, pricing, FAQ
+- [AI notepad](https://amlin.ai/ai-notepad.html): rough notes typed during a call become a finished note with decisions and to-dos, with no bot; free for 4 meeting-hours a month
+- [Dictation](https://amlin.ai/dictation.html): hold a key and talk in any Mac app; runs on the Mac, free with no word limit
 - [Live Answers](https://amlin.ai/live-answers.html): answers to customers' product questions on your screen during a call, from your own help center and documents; part of the Amlin Team plan ($69 per seat a month billed yearly, $79 monthly)
 - [Clipboard history](https://amlin.ai/clipboard-history.html): find and paste what you copied days ago, in any Mac app; included in the Free plan
 - [Window Snap](https://amlin.ai/window-snap.html): move Mac windows to halves, quarters, thirds or another display from the keyboard; included in the Free plan

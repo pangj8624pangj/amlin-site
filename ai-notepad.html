@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Analytics and PostHog wait for consent.js; EU/EEA visitors are asked for consent first -->
+  <script src="consent.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI notepad for meetings on Mac, no bot | Amlin</title>
+  <meta name="description" content="Type rough notes during a call and Amlin fills in the rest: details, decisions and to-dos. No bot joins. Free for 4 meeting-hours a month. For Mac." />
+  <link rel="canonical" href="https://amlin.ai/ai-notepad.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="AI notepad for meetings on Mac, no bot | Amlin" />
+  <meta property="og:description" content="Type rough notes during a call. When it ends, Amlin fills in the details, decisions and to-dos. No bot joins." />
+  <meta property="og:url" content="https://amlin.ai/ai-notepad.html" />
+  <meta property="og:image" content="https://amlin.ai/assets/features/ai-notepad.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300..700&family=Schibsted+Grotesk:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="styles.css?v=19" />
+  <link rel="stylesheet" href="features.css?v=2" />
+  <script defer src="assets/ph.js"></script>
+  <script defer src="features.js?v=1"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does a bot join my call?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Amlin runs on your Mac and listens to the sound of the call. Nobody new shows up in the meeting, and other people have nothing to install."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I have to take notes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. If you type nothing, Amlin writes the note from the conversation. If you do type, your words stay as you wrote them and shape what Amlin adds."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens to the audio?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It’s streamed to Deepgram for live transcription, and Deepgram keeps it to improve its speech models. Amlin never stores it. The text is saved as part of your notes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I tell people I’m transcribing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The law differs from place to place, and some places require everyone on the call to agree. Getting that consent is up to you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if I go over 4 hours in a month?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A meeting that’s already going always finishes. After that, new transcription waits until your month resets or you upgrade. Your notes and dictation keep working."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work for in-person meetings?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Start a note and Amlin listens through your Mac’s microphone."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="wrap">
+      <a class="brand" href="index.html" style="text-decoration:none"><img class="brand-mark" src="assets/icon.svg" alt="" width="26" height="26" />Amlin<span class="dot">.</span></a>
+      <div class="nav-links">
+        <a href="index.html#how">How it works</a>
+        <span class="nav-menu"><a href="index.html#features">Features</a><span class="nav-drop">
+          <a href="ai-notepad.html">AI notepad</a>
+          <a href="dictation.html">Dictation</a>
+          <a href="live-answers.html">Live Answers</a>
+          <a href="clipboard-history.html">Clipboard history</a>
+          <a href="window-snap.html">Window Snap</a>
+          <a href="chatgpt-and-claude.html">ChatGPT and Claude</a>
+        </span></span>
+        <a href="index.html#pricing">Pricing</a>
+        <a class="btn btn-primary" href="download.html">Download free</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="lp-hero">
+    <span class="eyebrow">AI notepad</span>
+    <h1>Type a few words. Get the whole meeting back.</h1>
+    <p class="lp-sub">Jot rough notes while you talk. Amlin listens along, and when the call ends it fills in what you missed: the details, the decisions and who agreed to do what. No bot joins the call.</p>
+    <span class="free-tag">Free for 4 meeting-hours a month</span>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="download.html">Download free</a>
+      <a class="btn btn-ghost" href="#how">See how it works</a>
+    </div>
+  </header>
+
+  <section class="fx">
+    <div class="wrap">
+      <figure>
+        <div class="ac__asks" id="askDemo" role="group" aria-label="Example call" hidden>
+          <button type="button" data-show="np0" aria-pressed="false">During the call</button>
+          <button type="button" data-show="np1" aria-pressed="true">When it ends</button>
+          <button type="button" data-show="np2" aria-pressed="false">Your to-dos</button>
+          <button type="button" data-show="np3" aria-pressed="false">The follow-up</button>
+        </div>
+        <div class="ac np" aria-live="polite"><div class="ac__bar"><i></i><i></i><i></i><span>Amlin</span></div>
+          <div class="ac__chat" id="np0" hidden><div class="np__two">
+            <div class="np__note"><h3>Acme renewal</h3><small>Today, with Dana Kim</small><p class="np__me">wants 2 yr, not 3</p><p class="np__me">SSO = blocker</p><p class="np__me">send quote thurs</p></div>
+            <div class="np__side"><small>Live transcript</small><p><b>Them</b>Two years is what I have approval for. If the price holds, I can sign this month.</p><p><b>Me</b>That works. What else has to happen first?</p><p><b>Them</b>IT won&rsquo;t let anyone in until Okta sign-in is set up.</p><p><b>Me</b>I&rsquo;ll get you the two-year version by Thursday.</p></div>
+          </div></div>
+          <div class="ac__chat" id="np1"><div class="np__two">
+            <div class="np__note"><h3>Acme renewal</h3><small>Today, with Dana Kim</small><h4>Terms</h4><p class="np__me">wants 2 yr, not 3</p><p class="np__ai">Dana can sign a two-year term this month if the price holds</p><h4>Security</h4><p class="np__me">SSO = blocker</p><p class="np__ai">Their IT team needs Okta sign-in before anyone rolls out</p><h4>Next steps</h4><p class="np__me">send quote thurs</p><p class="np__ai">Revised two-year quote goes to Dana by Thursday</p></div>
+            <div class="np__side"><small>How to read it</small><p><b>Black</b>What you typed. Amlin keeps your words as you wrote them.</p><p><b>Gray</b>What Amlin added from the conversation.</p><p><b>Your original notes</b>Always one click away, unchanged.</p></div>
+          </div></div>
+          <div class="ac__chat" id="np2" hidden><div class="np__note"><h3>Action items</h3><small>From every meeting, on one list</small>
+            <div class="np__todo"><i></i><span>Send Dana the two-year quote</span><em>Thu</em><small>Acme renewal</small></div>
+            <div class="np__todo"><i></i><span>Confirm Okta sign-in</span><em>Fri</em><small>Acme renewal</small></div>
+            <div class="np__todo"><i></i><span>Tighten the pricing page copy</span><em>Fri</em><small>Beta launch planning</small></div>
+            <div class="np__todo"><i></i><span>Waiting on Dana: security questionnaire</span><em>Wed</em><small>Acme renewal</small></div></div></div>
+          <div class="ac__chat" id="np3" hidden><div class="np__note"><h3>Follow-up email</h3><small>Drafted from your note, for you to edit</small><p>Hi Dana,</p><p>Thanks for the time today. Here&rsquo;s where we landed:</p><p>I&rsquo;ll send the revised two-year quote by Thursday. I&rsquo;ll also confirm Okta sign-in with your IT team so the rollout isn&rsquo;t held up.</p><p>Could you send over the security questionnaire when you have a minute?</p><p>Thanks,<br />Sam</p></div></div>
+        </div>
+        <figcaption>An example call, with made-up people. Pick a step to see what Amlin does with it.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="wrap">
+      <div class="frow la-row">
+        <div class="ftext">
+          <h2>How it works</h2>
+          <ol class="la-steps">
+            <li><strong>Open a note.</strong> Click the meeting on your calendar, or press Control Option N from any app.</li>
+            <li><strong>Type as little as you like.</strong> A name, a number, a half sentence. If you type nothing, Amlin writes the note from the conversation.</li>
+            <li><strong>Hang up.</strong> Amlin notices the call is over and writes up the note.</li>
+          </ol>
+          <p>It works with Zoom, Google Meet, Teams, and anything else that makes sound on your Mac.</p>
+        </div>
+        <figure class="la-shot"><img src="assets/features/note.jpg" width="1324" height="978" alt="A finished note in Amlin. The user's own words are black and the details Amlin added are gray." loading="lazy" /></figure>
+      </div>
+      <div class="frow la-row flip">
+        <div class="ftext">
+          <h2>What you promised, on one list</h2>
+          <p>Amlin picks out what you agreed to do, what you&rsquo;re waiting on from other people, and when it&rsquo;s due. To-dos from all your meetings go on the same list, and each one links back to where it came up.</p>
+        </div>
+        <figure class="la-shot"><img src="assets/features/todos.jpg" width="1324" height="640" alt="Amlin's Action items list, grouped into overdue, today and this week, with the meeting each one came from." loading="lazy" /></figure>
+      </div>
+      <div class="la-text">
+        <h2>Zoned out for a minute?</h2>
+        <p>Click <strong>What did I miss?</strong> during the call and Amlin catches you up on the conversation so far. You can ask a follow-up, like what they decided about pricing, while the call is still going.</p>
+      </div>
+      <div class="la-text">
+        <h2>Ask about it later</h2>
+        <p>Ask a question about one meeting or all of them, and see the line in the transcript each answer came from. Before your next call with someone, <strong>Brief me</strong> sums up where you left things.</p>
+        <p>You can also <a href="chatgpt-and-claude.html">ask from ChatGPT or Claude</a>.</p>
+      </div>
+      <div class="la-text">
+        <h2>Notes laid out the way you like</h2>
+        <p>Pick a template for client calls, one-on-ones or project meetings, or describe your own in a few words and Amlin makes it. If you change your mind, choose a different one and the note is rewritten.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="inner">
+        <h2>Amlin never stores your audio</h2>
+        <ul class="la-band-list">
+          <li>The call is transcribed as it happens. Amlin saves the text and keeps no recording.</li>
+          <li>Transcription is done by Deepgram, which keeps the audio to improve its speech models.</li>
+          <li>Nothing joins the meeting, so there&rsquo;s no extra name in the participant list.</li>
+          <li>Recording starts only when you start it, or say yes when Amlin offers.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <div style="height:clamp(56px, 7vw, 100px)"></div>
+
+  <section class="section" id="free" style="padding-top:0">
+    <div class="wrap">
+      <div class="freebox">
+        <div>
+          <h2>Free to start</h2>
+          <p>The Free plan covers 4 meeting-hours a month, which is about 5 or 6 meetings. <a href="index.html#pricing">Pro</a> is $10 a month for 40 hours.</p>
+          <p><a class="btn btn-primary" href="download.html">Download free</a></p>
+        </div>
+        <ul>
+          <li>Notes, live transcripts and summaries</li>
+          <li>To-dos from every meeting</li>
+          <li>Every note you&rsquo;ve taken, kept</li>
+          <li>10 Ask questions a month</li>
+          <li>Unlimited <a href="dictation.html">dictation</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head"><h2>Questions</h2></div>
+      <div class="faq">
+          <details>
+            <summary>Does a bot join my call?</summary>
+            <p>No. Amlin runs on your Mac and listens to the sound of the call. Nobody new shows up in the meeting, and other people have nothing to install.</p>
+          </details>
+          <details>
+            <summary>Do I have to take notes?</summary>
+            <p>No. If you type nothing, Amlin writes the note from the conversation. If you do type, your words stay as you wrote them and shape what Amlin adds.</p>
+          </details>
+          <details>
+            <summary>What happens to the audio?</summary>
+            <p>It&rsquo;s streamed to Deepgram for live transcription, and Deepgram keeps it to improve its speech models. Amlin never stores it. The text is saved as part of your notes.</p>
+          </details>
+          <details>
+            <summary>Should I tell people I&rsquo;m transcribing?</summary>
+            <p>Yes. The law differs from place to place, and some places require everyone on the call to agree. Getting that consent is up to you.</p>
+          </details>
+          <details>
+            <summary>What if I go over 4 hours in a month?</summary>
+            <p>A meeting that&rsquo;s already going always finishes. After that, new transcription waits until your month resets or you upgrade. Your notes and dictation keep working.</p>
+          </details>
+          <details>
+            <summary>Does it work for in-person meetings?</summary>
+            <p>Yes. Start a note and Amlin listens through your Mac&rsquo;s microphone.</p>
+          </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="close-cta">
+    <div class="wrap">
+      <h2>Try it on your next call</h2>
+      <a class="btn btn-primary" href="download.html">Download free for Mac</a>
+      <p class="micro" style="margin-top:16px">Free for 4 meeting-hours a month. macOS 14 or later, Apple silicon.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="inner">
+        <div>
+          <span class="brand"><img class="brand-mark" src="assets/icon.svg" alt="Amlin" width="26" height="26" />Amlin</span>
+          <p class="tagline">Meeting notes, live answers, dictation &amp; to-dos in one Mac app.</p>
+        </div>
+        <div class="footer-cols">
+          <nav class="fcol" aria-label="Product">
+            <h4>Product</h4>
+            <a href="index.html#how">How it works</a>
+            <a href="ai-notepad.html">AI notepad</a>
+            <a href="dictation.html">Dictation</a>
+            <a href="live-answers.html">Live Answers</a>
+            <a href="clipboard-history.html">Clipboard history</a>
+            <a href="window-snap.html">Window Snap</a>
+            <a href="chatgpt-and-claude.html">ChatGPT and Claude</a>
+            <a href="index.html#pricing">Pricing</a>
+            <a href="download.html">Download</a>
+          </nav>
+          <nav class="fcol" aria-label="Compare">
+            <h4>Compare</h4>
+            <a href="amlin-vs-granola.html">Amlin vs Granola</a>
+            <a href="amlin-vs-otter.html">Amlin vs Otter</a>
+            <a href="amlin-vs-fathom.html">Amlin vs Fathom</a>
+            <a href="amlin-vs-fireflies.html">Amlin vs Fireflies</a>
+            <a href="amlin-vs-tldv.html">Amlin vs tl;dv</a>
+            <a href="amlin-vs-wispr-flow.html">Amlin vs Wispr Flow</a>
+            <a href="amlin-vs-superwhisper.html">Amlin vs Superwhisper</a>
+            <a href="amlin-vs-mac-dictation.html">Amlin vs Mac dictation</a>
+          </nav>
+          <nav class="fcol" aria-label="Who it's for">
+            <h4>Who it&rsquo;s for</h4>
+            <a href="for-consultants.html">Consultants &amp; advisors</a>
+            <a href="for-financial-advisors.html">Financial advisors</a>
+            <a href="for-recruiters.html">Recruiters</a>
+            <a href="for-coaches.html">Coaches</a>
+            <a href="for-sales.html">Sales</a>
+            <a href="for-executive-assistants.html">Executive assistants</a>
+            <a href="for-project-managers.html">Project managers</a>
+          </nav>
+          <nav class="fcol" aria-label="Learn">
+            <h4>Learn</h4>
+            <a href="how-to-take-meeting-notes.html">How to take meeting notes</a>
+            <a href="meeting-notes-template.html">Meeting notes template</a>
+            <a href="talk-to-text-mac.html">Talk to text on Mac</a>
+            <a href="app-that-takes-notes-for-you.html">App that takes notes for you</a>
+            <a href="notes-without-a-bot.html">Notes without a bot</a>
+            <a href="meeting-notes-privacy.html">Meeting notes privacy</a>
+          </nav>
+          <nav class="fcol" aria-label="Support and legal">
+            <h4>Support &amp; legal</h4>
+            <a href="https://help.amlin.ai/" target="_blank" rel="noopener">Help Center</a>
+            <a href="mailto:support@amlin.ai">support@amlin.ai</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="terms.html">Terms</a>
+            <a href="refund.html">Refunds</a>
+          </nav>
+        </div>
+      </div>
+      <div class="copyright">© 2026 Amlin. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Intercom messenger -->
+  <script>
+    const APP_ID = "l6xy5i6c"
+    window.intercomSettings = {
+      api_base: "https://api-iam.intercom.io",
+      app_id: APP_ID,
+    };
+    (function () { var w = window; var ic = w.Intercom; if (typeof ic === "function") { ic('reattach_activator'); ic('update', w.intercomSettings); } else { var d = document; var i = function () { i.c(arguments); }; i.q = []; i.c = function (args) { i.q.push(args); }; w.Intercom = i; var l = function () { var s = d.createElement('script'); s.type = 'text/javascript'; s.async = true; s.src = 'https://widget.intercom.io/widget/' + APP_ID; var x = d.getElementsByTagName('script')[0]; x.parentNode.insertBefore(s, x); }; if (document.readyState === 'complete') { l(); } else if (w.attachEvent) { w.attachEvent('onload', l); } else { w.addEventListener('load', l, false); } } })();
+  </script>
+</body>
+</html>

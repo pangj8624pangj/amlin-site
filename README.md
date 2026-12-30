@@ -4,6 +4,8 @@ Source for [amlin.ai](https://amlin.ai/), the website for Amlin, a Mac app for A
 
 Static HTML served by GitHub Pages. Pages worth reading:
 
+- [AI notepad](https://amlin.ai/ai-notepad.html)
+- [Dictation](https://amlin.ai/dictation.html)
 - [Clipboard history](https://amlin.ai/clipboard-history.html)
 - [Window Snap](https://amlin.ai/window-snap.html)
 - [Amlin in ChatGPT and Claude](https://amlin.ai/chatgpt-and-claude.html)

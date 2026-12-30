@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Analytics and PostHog wait for consent.js; EU/EEA visitors are asked for consent first -->
+  <script src="consent.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free dictation for Mac, no word limit | Amlin</title>
+  <meta name="description" content="Hold a key and talk in any Mac app. Amlin removes the ums, adds punctuation and formats your emails, all on your Mac. Free with no word limit." />
+  <link rel="canonical" href="https://amlin.ai/dictation.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Free dictation for Mac, no word limit | Amlin" />
+  <meta property="og:description" content="Hold a key and talk in any Mac app. Amlin removes the ums, punctuates and formats. Free, with no word limit." />
+  <meta property="og:url" content="https://amlin.ai/dictation.html" />
+  <meta property="og:image" content="https://amlin.ai/assets/features/dictation.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300..700&family=Schibsted+Grotesk:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="styles.css?v=19" />
+  <link rel="stylesheet" href="features.css?v=2" />
+  <script defer src="assets/ph.js"></script>
+  <script defer src="features.js?v=1"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is dictation really free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It’s included in the Free plan with no word limit, and in Pro and Team."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my voice sent anywhere?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. On a Mac, both the speech recognition and the cleanup run on the computer itself."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is it different from the dictation built into my Mac?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Amlin takes out filler words and false starts, lays out emails, and uses a dictionary you can add names to. There is a full comparison, and a guide to using Apple’s dictation if that’s all you need."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does it compare with Wispr Flow and Superwhisper?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We wrote up both, including where they are the better choice: Amlin vs Wispr Flow and Amlin vs Superwhisper."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which apps does it work in?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Any Mac app where you can type, including websites in your browser. Password fields are the exception."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use it on my iPhone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The iPhone app is in beta and includes a keyboard for dictating in other apps. On iPhone, the text you dictate is sent to our AI provider for cleanup unless you turn that off."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="wrap">
+      <a class="brand" href="index.html" style="text-decoration:none"><img class="brand-mark" src="assets/icon.svg" alt="" width="26" height="26" />Amlin<span class="dot">.</span></a>
+      <div class="nav-links">
+        <a href="index.html#how">How it works</a>
+        <span class="nav-menu"><a href="index.html#features">Features</a><span class="nav-drop">
+          <a href="ai-notepad.html">AI notepad</a>
+          <a href="dictation.html">Dictation</a>
+          <a href="live-answers.html">Live Answers</a>
+          <a href="clipboard-history.html">Clipboard history</a>
+          <a href="window-snap.html">Window Snap</a>
+          <a href="chatgpt-and-claude.html">ChatGPT and Claude</a>
+        </span></span>
+        <a href="index.html#pricing">Pricing</a>
+        <a class="btn btn-primary" href="download.html">Download free</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="lp-hero">
+    <span class="eyebrow">Dictation</span>
+    <h1>Talk, and Amlin types it properly</h1>
+    <p class="lp-sub">Hold a key in any Mac app and say what you mean. Amlin drops the ums, adds the punctuation, and lays out your email like an email. The text lands where your cursor is.</p>
+    <span class="free-tag">Free, with no word limit</span>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="download.html">Download free</a>
+      <a class="btn btn-ghost" href="#how">See how it works</a>
+    </div>
+  </header>
+
+  <section class="fx">
+    <div class="wrap">
+      <figure>
+        <div class="ac__asks" id="askDemo" role="group" aria-label="Examples" hidden>
+          <button type="button" data-show="dc0" aria-pressed="true">An email</button>
+          <button type="button" data-show="dc1" aria-pressed="false">A list</button>
+          <button type="button" data-show="dc2" aria-pressed="false">A quick message</button>
+        </div>
+        <div aria-live="polite">
+          <div class="dc" id="dc0"><div class="dc__said"><span class="dc__label">What you said</span><p><s>um</s> hey frank <s>so</s> quick update from the <s>uh</s> meridian kickoff we confirmed the api scope and the <s>uh</s> beta invite list goes out thursday thanks sam</p></div><div class="dc__out"><span class="dc__label">What Amlin typed</span><div><p>Hey Frank,</p><p>Quick update from the Meridian kickoff. We confirmed the API scope, and the beta invite list goes out Thursday.</p><p>Thanks,<br />Sam</p></div></div></div>
+          <div class="dc" id="dc1" hidden><div class="dc__said"><span class="dc__label">What you said</span><p>before we launch we need to <s>um</s> one finish the onboarding fix two trim the pricing copy and three <s>uh</s> send the invites</p></div><div class="dc__out"><span class="dc__label">What Amlin typed</span><div><p>Before we launch, we need to:</p><ol><li>Finish the onboarding fix</li><li>Trim the pricing copy</li><li>Send the invites</li></ol></div></div></div>
+          <div class="dc" id="dc2" hidden><div class="dc__said"><span class="dc__label">What you said</span><p>yep works for me <s>uh</s> can you send the deck to dana at acme dot com before lunch thumbs up emoji</p></div><div class="dc__out"><span class="dc__label">What Amlin typed</span><div><p>Yep, works for me. Can you send the deck to dana@acme.com before lunch? 👍</p></div></div></div>
+        </div>
+        <figcaption>Made-up examples of what dictation does. Crossed-out words are the ones Amlin leaves out.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="wrap">
+      <div class="frow la-row">
+        <div class="ftext">
+          <h2>How it works</h2>
+          <ol class="la-steps">
+            <li><strong>Click where you want the words.</strong> An email, a chat, a document, a form on a website.</li>
+            <li><strong>Hold fn and talk.</strong> Say it the way you&rsquo;d say it to a person.</li>
+            <li><strong>Let go.</strong> The cleaned-up text appears. Amlin never presses Return for you, so nothing is sent until you send it.</li>
+          </ol>
+        </div>
+        <table class="keys">
+          <tbody>
+            <tr><th scope="row">Dictate</th><td>Hold <kbd>fn</kbd></td></tr>
+            <tr><th scope="row">Dictate hands-free</th><td><kbd>fn</kbd> <kbd>Space</kbd></td></tr>
+            <tr><th scope="row">Cancel</th><td><kbd>Esc</kbd></td></tr>
+            <tr><th scope="row">Add a to-do by voice</th><td>Hold right <kbd>Option</kbd></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="la-text">
+        <h2>It spells your clients&rsquo; names right</h2>
+        <p>Add a name, a product or an acronym to your dictionary once. Amlin uses it when you dictate and in your <a href="ai-notepad.html">meeting notes</a>, and when you correct a word after dictating, it learns the fix.</p>
+      </div>
+      <div class="la-text">
+        <h2>Say a to-do and get on with your day</h2>
+        <p>Hold the right Option key and say &ldquo;remind me to send Alec the deck Friday.&rdquo; It goes on your to-do list with the date filled in. Nothing is typed into the app you&rsquo;re using.</p>
+      </div>
+      <div class="la-text">
+        <h2>Save the things you say a lot</h2>
+        <p>Give your booking link, address or standard reply a short phrase. Say the phrase, and Amlin types the whole thing.</p>
+      </div>
+      <div class="la-text">
+        <h2>Different apps, different tone</h2>
+        <p>Keep it casual in Slack and formal in Mail. You can choose how much Amlin tidies up, from every word exactly as you said it to a light polish, and turn dictation off in apps where you don&rsquo;t want it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="inner">
+        <h2>Your voice stays on your Mac</h2>
+        <ul class="la-band-list">
+          <li>Your Mac turns the speech into text and cleans it up. The audio is never sent to a server.</li>
+          <li>It works without an internet connection.</li>
+          <li>Your dictation history is saved only on your Mac.</li>
+          <li>Amlin won&rsquo;t type into password fields.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <div style="height:clamp(56px, 7vw, 100px)"></div>
+
+  <section class="section" id="free" style="padding-top:0">
+    <div class="wrap">
+      <div class="freebox">
+        <div>
+          <h2>Free, with no word limit</h2>
+          <p>Dictation comes with every Amlin plan, including Free. It doesn&rsquo;t use up your meeting-hours, however much you talk.</p>
+          <p><a class="btn btn-primary" href="download.html">Download free</a></p>
+        </div>
+        <ul>
+          <li>Dictate in any Mac app</li>
+          <li>Custom dictionary, saved phrases and per-app tone</li>
+          <li>To-dos by voice</li>
+          <li>Comes with free <a href="clipboard-history.html">clipboard history</a> and <a href="window-snap.html">Window Snap</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head"><h2>Questions</h2></div>
+      <div class="faq">
+          <details>
+            <summary>Is dictation really free?</summary>
+            <p>Yes. It&rsquo;s included in the Free plan with no word limit, and in Pro and Team.</p>
+          </details>
+          <details>
+            <summary>Is my voice sent anywhere?</summary>
+            <p>No. On a Mac, both the speech recognition and the cleanup run on the computer itself.</p>
+          </details>
+          <details>
+            <summary>How is it different from the dictation built into my Mac?</summary>
+            <p>Amlin takes out filler words and false starts, lays out emails, and uses a dictionary you can add names to. There is <a href="amlin-vs-mac-dictation.html">a full comparison</a>, and <a href="talk-to-text-mac.html">a guide to using Apple&rsquo;s dictation</a> if that&rsquo;s all you need.</p>
+          </details>
+          <details>
+            <summary>How does it compare with Wispr Flow and Superwhisper?</summary>
+            <p>We wrote up both, including where they are the better choice: <a href="amlin-vs-wispr-flow.html">Amlin vs Wispr Flow</a> and <a href="amlin-vs-superwhisper.html">Amlin vs Superwhisper</a>.</p>
+          </details>
+          <details>
+            <summary>Which apps does it work in?</summary>
+            <p>Any Mac app where you can type, including websites in your browser. Password fields are the exception.</p>
+          </details>
+          <details>
+            <summary>Can I use it on my iPhone?</summary>
+            <p>The iPhone app is in beta and includes a keyboard for dictating in other apps. On iPhone, the text you dictate is sent to our AI provider for cleanup unless you turn that off.</p>
+          </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="close-cta">
+    <div class="wrap">
+      <h2>Say your next email out loud</h2>
+      <a class="btn btn-primary" href="download.html">Download free for Mac</a>
+      <p class="micro" style="margin-top:16px">Free, with no word limit. macOS 14 or later, Apple silicon.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="inner">
+        <div>
+          <span class="brand"><img class="brand-mark" src="assets/icon.svg" alt="Amlin" width="26" height="26" />Amlin</span>
+          <p class="tagline">Meeting notes, live answers, dictation &amp; to-dos in one Mac app.</p>
+        </div>
+        <div class="footer-cols">
+          <nav class="fcol" aria-label="Product">
+            <h4>Product</h4>
+            <a href="index.html#how">How it works</a>
+            <a href="ai-notepad.html">AI notepad</a>
+            <a href="dictation.html">Dictation</a>
+            <a href="live-answers.html">Live Answers</a>
+            <a href="clipboard-history.html">Clipboard history</a>
+            <a href="window-snap.html">Window Snap</a>
+            <a href="chatgpt-and-claude.html">ChatGPT and Claude</a>
+            <a href="index.html#pricing">Pricing</a>
+            <a href="download.html">Download</a>
+          </nav>
+          <nav class="fcol" aria-label="Compare">
+            <h4>Compare</h4>
+            <a href="amlin-vs-granola.html">Amlin vs Granola</a>
+            <a href="amlin-vs-otter.html">Amlin vs Otter</a>
+            <a href="amlin-vs-fathom.html">Amlin vs Fathom</a>
+            <a href="amlin-vs-fireflies.html">Amlin vs Fireflies</a>
+            <a href="amlin-vs-tldv.html">Amlin vs tl;dv</a>
+            <a href="amlin-vs-wispr-flow.html">Amlin vs Wispr Flow</a>
+            <a href="amlin-vs-superwhisper.html">Amlin vs Superwhisper</a>
+            <a href="amlin-vs-mac-dictation.html">Amlin vs Mac dictation</a>
+          </nav>
+          <nav class="fcol" aria-label="Who it's for">
+            <h4>Who it&rsquo;s for</h4>
+            <a href="for-consultants.html">Consultants &amp; advisors</a>
+            <a href="for-financial-advisors.html">Financial advisors</a>
+            <a href="for-recruiters.html">Recruiters</a>
+            <a href="for-coaches.html">Coaches</a>
+            <a href="for-sales.html">Sales</a>
+            <a href="for-executive-assistants.html">Executive assistants</a>
+            <a href="for-project-managers.html">Project managers</a>
+          </nav>
+          <nav class="fcol" aria-label="Learn">
+            <h4>Learn</h4>
+            <a href="how-to-take-meeting-notes.html">How to take meeting notes</a>
+            <a href="meeting-notes-template.html">Meeting notes template</a>
+            <a href="talk-to-text-mac.html">Talk to text on Mac</a>
+            <a href="app-that-takes-notes-for-you.html">App that takes notes for you</a>
+            <a href="notes-without-a-bot.html">Notes without a bot</a>
+            <a href="meeting-notes-privacy.html">Meeting notes privacy</a>
+          </nav>
+          <nav class="fcol" aria-label="Support and legal">
+            <h4>Support &amp; legal</h4>
+            <a href="https://help.amlin.ai/" target="_blank" rel="noopener">Help Center</a>
+            <a href="mailto:support@amlin.ai">support@amlin.ai</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="terms.html">Terms</a>
+            <a href="refund.html">Refunds</a>
+          </nav>
+        </div>
+      </div>
+      <div class="copyright">© 2026 Amlin. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Intercom messenger -->
+  <script>
+    const APP_ID = "l6xy5i6c"
+    window.intercomSettings = {
+      api_base: "https://api-iam.intercom.io",
+      app_id: APP_ID,
+    };
+    (function () { var w = window; var ic = w.Intercom; if (typeof ic === "function") { ic('reattach_activator'); ic('update', w.intercomSettings); } else { var d = document; var i = function () { i.c(arguments); }; i.q = []; i.c = function (args) { i.q.push(args); }; w.Intercom = i; var l = function () { var s = d.createElement('script'); s.type = 'text/javascript'; s.async = true; s.src = 'https://widget.intercom.io/widget/' + APP_ID; var x = d.getElementsByTagName('script')[0]; x.parentNode.insertBefore(s, x); }; if (document.readyState === 'complete') { l(); } else if (w.attachEvent) { w.attachEvent('onload', l); } else { w.addEventListener('load', l, false); } } })();
+  </script>
+</body>
+</html>
