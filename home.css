@@ -201,7 +201,8 @@
 .tier ul + .btn { margin-top: auto; }
 .tier .btn + .btn { margin-top: 10px; }
 .tier__note { font-size: 14px; line-height: 1.5; margin-top: 14px; }
-.extras { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 28px; }
+.extras { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; margin-top: 28px; }
+.extras p, .extras form { max-width: 40em; }
 .extras p + p, .extras form { margin-top: 14px; }
 .extras form { display: flex; flex-wrap: wrap; gap: 8px; }
 .extras input { flex: 1 1 190px; min-width: 0; min-height: 50px; padding: 0 14px; font: 16px var(--sans); color: var(--ink); background: #fff; border: 1.5px solid rgba(28, 27, 24, 0.5); border-radius: 10px; }

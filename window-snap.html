@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Analytics and PostHog wait for consent.js; EU/EEA visitors are asked for consent first -->
+  <script src="consent.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Window Snap: Mac window shortcuts, free | Amlin</title>
+  <meta name="description" content="Snap a Mac window to half the screen, maximize it, or send it to your other display with a keyboard shortcut. Included in Amlin’s Free plan." />
+  <link rel="canonical" href="https://amlin.ai/window-snap.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Window Snap: Mac window shortcuts, free | Amlin" />
+  <meta property="og:description" content="Move Mac windows to halves, quarters, thirds or your other display with a keyboard shortcut. Free with Amlin." />
+  <meta property="og:url" content="https://amlin.ai/window-snap.html" />
+  <meta property="og:image" content="https://amlin.ai/assets/features/window-snap.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300..700&family=Schibsted+Grotesk:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="styles.css?v=19" />
+  <link rel="stylesheet" href="features.css?v=1" />
+  <script defer src="assets/ph.js"></script>
+  <script defer src="features.js?v=1"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is Window Snap free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It’s included in the Free plan, and in Pro and Team. There is no separate charge."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where do I turn it on?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In Amlin, open Settings, then Windows, and switch on Window shortcuts. You can also turn it on from Amlin’s menu bar menu. If you don’t see it, update Amlin."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I drag a window to the edge of the screen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Window Snap works from the keyboard and the menu bar. macOS 15 and later can already snap a window when you drag it to an edge, and you can use both."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work in every app?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Almost. A few apps ignore requests to move their windows. Some have a minimum size, and those stay against the edge you asked for. Windows in full screen are left alone."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "I already use another window app. Will they clash?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "They can if both use the same shortcut. Amlin tells you when it sees another window app running. Change the shortcut in one of them, or use just one app."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Amlin have to be running?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The shortcuts work while Amlin is open, including when it’s only in your menu bar."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="wrap">
+      <a class="brand" href="index.html" style="text-decoration:none"><img class="brand-mark" src="assets/icon.svg" alt="" width="26" height="26" />Amlin<span class="dot">.</span></a>
+      <div class="nav-links">
+        <a href="index.html#how">How it works</a>
+        <span class="nav-menu"><a href="index.html#features">Features</a><span class="nav-drop">
+          <a href="live-answers.html">Live Answers</a>
+          <a href="clipboard-history.html">Clipboard history</a>
+          <a href="window-snap.html">Window Snap</a>
+          <a href="chatgpt-and-claude.html">ChatGPT and Claude</a>
+        </span></span>
+        <a href="index.html#pricing">Pricing</a>
+        <a class="btn btn-primary" href="download.html">Download free</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="lp-hero">
+    <span class="eyebrow">Window Snap</span>
+    <h1>Put your windows where you want them, from the keyboard</h1>
+    <p class="lp-sub">Press a shortcut and the window you&rsquo;re in fills half the screen, fills all of it, or jumps to your other display. It works in almost any Mac app.</p>
+    <span class="free-tag">Included in the Free plan</span>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="download.html">Download free</a>
+      <a class="btn btn-ghost" href="#how">See how it works</a>
+    </div>
+  </header>
+
+  <section class="fx">
+    <div class="wrap">
+      <figure class="wd" id="windowDemo">
+        <div class="wd__desk">
+          <div class="wd__screen wd__a"></div>
+          <div class="wd__screen wd__b"></div>
+          <span class="wd__name" style="left:1%">Your MacBook</span><span class="wd__name" style="left:45%">Your other display</span>
+          <div class="wd__win" style="left:4%;top:37%;width:30%;height:36%" aria-hidden="true"><div class="wd__bar"><i></i><i></i><i></i><span>Browser</span></div><div class="wd__lines"></div></div>
+          <div class="wd__win" style="left:70%;top:14%;width:26%;height:46%" aria-hidden="true"><div class="wd__bar"><i></i><i></i><i></i><span>Calendar</span></div><div class="wd__lines"></div></div>
+          <div class="wd__win wd__on" style="left:52.56%;top:15.63%;width:33.48%;height:48.28%"><div class="wd__bar"><i></i><i></i><i></i><span>Notes</span></div><div class="wd__body"><b>Acme renewal</b>wants 2 yr, not 3<br />SSO = blocker<br />send quote thurs</div></div>
+        </div>
+        <div class="wd__keys" role="group" aria-label="Move the example window"><button type="button" data-do="left" aria-pressed="false">Left half <span aria-hidden="true">⌃⌥⌘ ←</span></button><button type="button" data-do="right" aria-pressed="false">Right half <span aria-hidden="true">⌃⌥⌘ →</span></button><button type="button" data-do="top" aria-pressed="false">Top half <span aria-hidden="true">⌃⌥⌘ ↑</span></button><button type="button" data-do="bottom" aria-pressed="false">Bottom half <span aria-hidden="true">⌃⌥⌘ ↓</span></button><button type="button" data-do="max" aria-pressed="false">Maximize <span aria-hidden="true">⌃⌥⌘ M</span></button><button type="button" data-do="next" aria-pressed="false">Next display <span aria-hidden="true">⌃⌥ →</span></button><button type="button" data-do="restore" aria-pressed="false">Restore <span aria-hidden="true">⌃⌥⌘ R</span></button></div>
+        <figcaption>Try it: click a shortcut and watch the Notes window move. On your Mac you press the keys instead. ⌃ is Control, ⌥ is Option and ⌘ is Command.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="wrap">
+      <div class="frow la-row">
+        <div class="ftext">
+          <h2>How it works</h2>
+          <ol class="la-steps">
+            <li><strong>Turn it on.</strong> Open Settings in Amlin, then Windows, and switch on Window shortcuts. It&rsquo;s off until you do.</li>
+            <li><strong>Allow it once.</strong> macOS asks you to let Amlin Dictate move windows, under Accessibility. If you already use Amlin&rsquo;s dictation, that&rsquo;s done.</li>
+            <li><strong>Press a shortcut.</strong> The window you&rsquo;re in moves. Press Restore to put it back the way it was.</li>
+          </ol>
+        </div>
+        <table class="keys">
+          <tbody>
+            <tr><th scope="row">Halves</th><td><kbd>Control</kbd> <kbd>Option</kbd> <kbd>Command</kbd> <kbd>any arrow</kbd></td></tr>
+            <tr><th scope="row">Maximize</th><td><kbd>Control</kbd> <kbd>Option</kbd> <kbd>Command</kbd> <kbd>M</kbd></td></tr>
+            <tr><th scope="row">Next display</th><td><kbd>Control</kbd> <kbd>Option</kbd> <kbd>&rarr;</kbd></td></tr>
+            <tr><th scope="row">Previous display</th><td><kbd>Control</kbd> <kbd>Option</kbd> <kbd>&larr;</kbd></td></tr>
+            <tr><th scope="row">Restore</th><td><kbd>Control</kbd> <kbd>Option</kbd> <kbd>Command</kbd> <kbd>R</kbd></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="la-text">
+        <h2>Send a window to your other display</h2>
+        <p>One shortcut moves the window across and keeps its place. A window filling the left half of your MacBook fills the left half of the big screen, even when the two are different sizes. Press it again to bring the window back.</p>
+        <p>macOS has tiling shortcuts of its own, but it doesn&rsquo;t come with one for this.</p>
+      </div>
+      <div class="la-text la-wide">
+        <h2>Halves, quarters and thirds</h2>
+        <p>The first five have shortcuts from the start. The rest are in Amlin&rsquo;s menu bar menu, and you can give any of them a shortcut in Settings. You can change or remove the ones you don&rsquo;t want.</p>
+        <ul class="pos"><li><i style="--at:calc(0% + 4px) calc(50% + 4px) calc(0% + 4px) calc(0% + 4px)"></i>Left half<small>⌃⌥⌘ ←</small></li><li><i style="--at:calc(0% + 4px) calc(0% + 4px) calc(0% + 4px) calc(50% + 4px)"></i>Right half<small>⌃⌥⌘ →</small></li><li><i style="--at:calc(0% + 4px) calc(0% + 4px) calc(50% + 4px) calc(0% + 4px)"></i>Top half<small>⌃⌥⌘ ↑</small></li><li><i style="--at:calc(50% + 4px) calc(0% + 4px) calc(0% + 4px) calc(0% + 4px)"></i>Bottom half<small>⌃⌥⌘ ↓</small></li><li><i style="--at:calc(0% + 4px) calc(0% + 4px) calc(0% + 4px) calc(0% + 4px)"></i>Maximize<small>⌃⌥⌘ M</small></li><li><i style="--at:calc(18% + 4px) calc(20% + 4px) calc(18% + 4px) calc(20% + 4px)"></i>Center</li><li><i style="--at:calc(0% + 4px) calc(50% + 4px) calc(50% + 4px) calc(0% + 4px)"></i>Top left</li><li><i style="--at:calc(0% + 4px) calc(0% + 4px) calc(50% + 4px) calc(50% + 4px)"></i>Top right</li><li><i style="--at:calc(50% + 4px) calc(50% + 4px) calc(0% + 4px) calc(0% + 4px)"></i>Bottom left</li><li><i style="--at:calc(50% + 4px) calc(0% + 4px) calc(0% + 4px) calc(50% + 4px)"></i>Bottom right</li><li><i style="--at:calc(0% + 4px) calc(66.7% + 4px) calc(0% + 4px) calc(0% + 4px)"></i>Left third</li><li><i style="--at:calc(0% + 4px) calc(33.3% + 4px) calc(0% + 4px) calc(33.3% + 4px)"></i>Middle third</li><li><i style="--at:calc(0% + 4px) calc(0% + 4px) calc(0% + 4px) calc(66.7% + 4px)"></i>Right third</li><li><i style="--at:calc(0% + 4px) calc(33.3% + 4px) calc(0% + 4px) calc(0% + 4px)"></i>Left two thirds</li><li><i style="--at:calc(0% + 4px) calc(0% + 4px) calc(0% + 4px) calc(33.3% + 4px)"></i>Right two thirds</li></ul>
+      </div>
+      <div class="la-text">
+        <h2>Handy before a call</h2>
+        <p>Put the call on the right and your Amlin notes on the left with two shortcuts, and you can type and watch the other person at the same time.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="inner">
+        <h2>Amlin never reads your windows</h2>
+        <ul class="la-band-list">
+          <li>It moves the window you&rsquo;re in. It never looks at what&rsquo;s inside, or at the title.</li>
+          <li>No AI is involved.</li>
+          <li>While it&rsquo;s off, its shortcuts are free for your other apps.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <div style="height:clamp(56px, 7vw, 100px)"></div>
+
+  <section class="section" id="free" style="padding-top:0">
+    <div class="wrap">
+      <div class="freebox">
+        <div>
+          <h2>Free, on every plan</h2>
+          <p>Window Snap comes with every Amlin plan, including Free. It doesn&rsquo;t use up your meeting-hours or Ask queries.</p>
+          <p><a class="btn btn-primary" href="download.html">Download free</a></p>
+        </div>
+        <ul>
+          <li>Every position and shortcut included</li>
+          <li>No limit on how often you use it</li>
+          <li>One less app to install and keep updated</li>
+          <li>Comes with free dictation and <a href="clipboard-history.html">clipboard history</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head"><h2>Questions</h2></div>
+      <div class="faq">
+          <details>
+            <summary>Is Window Snap free?</summary>
+            <p>Yes. It&rsquo;s included in the Free plan, and in Pro and Team. There is no separate charge.</p>
+          </details>
+          <details>
+            <summary>Where do I turn it on?</summary>
+            <p>In Amlin, open Settings, then Windows, and switch on Window shortcuts. You can also turn it on from Amlin&rsquo;s menu bar menu. If you don&rsquo;t see it, update Amlin.</p>
+          </details>
+          <details>
+            <summary>Can I drag a window to the edge of the screen?</summary>
+            <p>Window Snap works from the keyboard and the menu bar. macOS 15 and later can already snap a window when you drag it to an edge, and you can use both.</p>
+          </details>
+          <details>
+            <summary>Does it work in every app?</summary>
+            <p>Almost. A few apps ignore requests to move their windows. Some have a minimum size, and those stay against the edge you asked for. Windows in full screen are left alone.</p>
+          </details>
+          <details>
+            <summary>I already use another window app. Will they clash?</summary>
+            <p>They can if both use the same shortcut. Amlin tells you when it sees another window app running. Change the shortcut in one of them, or use just one app.</p>
+          </details>
+          <details>
+            <summary>Does Amlin have to be running?</summary>
+            <p>Yes. The shortcuts work while Amlin is open, including when it&rsquo;s only in your menu bar.</p>
+          </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="close-cta">
+    <div class="wrap">
+      <h2>Tidy your screen from the keyboard</h2>
+      <a class="btn btn-primary" href="download.html">Download free for Mac</a>
+      <p class="micro" style="margin-top:16px">Included in the Free plan. macOS 14 or later, Apple silicon.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="inner">
+        <div>
+          <span class="brand"><img class="brand-mark" src="assets/icon.svg" alt="Amlin" width="26" height="26" />Amlin</span>
+          <p class="tagline">Meeting notes, live answers, dictation &amp; to-dos in one Mac app.</p>
+        </div>
+        <div class="footer-cols">
+          <nav class="fcol" aria-label="Product">
+            <h4>Product</h4>
+            <a href="index.html#how">How it works</a>
+            <a href="live-answers.html">Live Answers</a>
+            <a href="clipboard-history.html">Clipboard history</a>
+            <a href="window-snap.html">Window Snap</a>
+            <a href="chatgpt-and-claude.html">ChatGPT and Claude</a>
+            <a href="index.html#pricing">Pricing</a>
+            <a href="download.html">Download</a>
+          </nav>
+          <nav class="fcol" aria-label="Compare">
+            <h4>Compare</h4>
+            <a href="amlin-vs-granola.html">Amlin vs Granola</a>
+            <a href="amlin-vs-otter.html">Amlin vs Otter</a>
+            <a href="amlin-vs-fathom.html">Amlin vs Fathom</a>
+            <a href="amlin-vs-fireflies.html">Amlin vs Fireflies</a>
+            <a href="amlin-vs-tldv.html">Amlin vs tl;dv</a>
+            <a href="amlin-vs-wispr-flow.html">Amlin vs Wispr Flow</a>
+            <a href="amlin-vs-superwhisper.html">Amlin vs Superwhisper</a>
+            <a href="amlin-vs-mac-dictation.html">Amlin vs Mac dictation</a>
+          </nav>
+          <nav class="fcol" aria-label="Who it's for">
+            <h4>Who it&rsquo;s for</h4>
+            <a href="for-consultants.html">Consultants &amp; advisors</a>
+            <a href="for-financial-advisors.html">Financial advisors</a>
+            <a href="for-recruiters.html">Recruiters</a>
+            <a href="for-coaches.html">Coaches</a>
+            <a href="for-sales.html">Sales</a>
+            <a href="for-executive-assistants.html">Executive assistants</a>
+            <a href="for-project-managers.html">Project managers</a>
+          </nav>
+          <nav class="fcol" aria-label="Learn">
+            <h4>Learn</h4>
+            <a href="how-to-take-meeting-notes.html">How to take meeting notes</a>
+            <a href="meeting-notes-template.html">Meeting notes template</a>
+            <a href="talk-to-text-mac.html">Talk to text on Mac</a>
+            <a href="app-that-takes-notes-for-you.html">App that takes notes for you</a>
+            <a href="notes-without-a-bot.html">Notes without a bot</a>
+            <a href="meeting-notes-privacy.html">Meeting notes privacy</a>
+          </nav>
+          <nav class="fcol" aria-label="Support and legal">
+            <h4>Support &amp; legal</h4>
+            <a href="https://help.amlin.ai/" target="_blank" rel="noopener">Help Center</a>
+            <a href="mailto:support@amlin.ai">support@amlin.ai</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="terms.html">Terms</a>
+            <a href="refund.html">Refunds</a>
+          </nav>
+        </div>
+      </div>
+      <div class="copyright">© 2026 Amlin. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Intercom messenger -->
+  <script>
+    const APP_ID = "l6xy5i6c"
+    window.intercomSettings = {
+      api_base: "https://api-iam.intercom.io",
+      app_id: APP_ID,
+    };
+    (function () { var w = window; var ic = w.Intercom; if (typeof ic === "function") { ic('reattach_activator'); ic('update', w.intercomSettings); } else { var d = document; var i = function () { i.c(arguments); }; i.q = []; i.c = function (args) { i.q.push(args); }; w.Intercom = i; var l = function () { var s = d.createElement('script'); s.type = 'text/javascript'; s.async = true; s.src = 'https://widget.intercom.io/widget/' + APP_ID; var x = d.getElementsByTagName('script')[0]; x.parentNode.insertBefore(s, x); }; if (document.readyState === 'complete') { l(); } else if (w.attachEvent) { w.attachEvent('onload', l); } else { w.addEventListener('load', l, false); } } })();
+  </script>
+</body>
+</html>

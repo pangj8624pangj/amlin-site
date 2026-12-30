@@ -456,3 +456,14 @@ body:has(.prose-wrap) { --wrap: 720px; --prose: 720px; }
 .msg h1 { font-size: clamp(42px, 6.4vw, 92px); line-height: 1; letter-spacing: -0.025em; margin: 0 auto 22px; max-width: 11em; }
 .msg main p { font-size: 18px; max-width: 32em; margin: 0 auto 10px; }
 .msg main p a, .msg main li a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
+/* the Features menu opens on hover and on keyboard focus; on a touch screen
+   the word itself is a link to the same list on the home page */
+.nav-menu { position: relative; }
+.nav-menu > a::after { content: ""; display: inline-block; width: 7px; height: 7px; margin: -4px 2px 0 8px; vertical-align: middle; border: solid currentColor; border-width: 0 1.7px 1.7px 0; transform: rotate(45deg); }
+.nav-drop { display: none; position: absolute; top: 100%; left: -18px; min-width: 216px; padding: 14px 0 0; }
+.nav-menu:hover .nav-drop, .nav-menu:focus-within .nav-drop { display: block; }
+.nav-drop a { display: block; padding: 11px 18px; background: #fff; }
+.nav-drop a:first-child { padding-top: 16px; border-radius: 12px 12px 0 0; }
+.nav-drop a:last-child { padding-bottom: 16px; border-radius: 0 0 12px 12px; box-shadow: 0 22px 30px -20px rgba(28, 27, 24, 0.5); }
+@media (max-width: 820px) { .nav-menu { display: none; } }

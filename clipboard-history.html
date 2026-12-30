@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Analytics and PostHog wait for consent.js; EU/EEA visitors are asked for consent first -->
+  <script src="consent.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clipboard history for Mac, free | Amlin</title>
+  <meta name="description" content="Find and paste text, links, images and files you copied days ago. Press Control Command V in any Mac app. Included in Amlin’s Free plan." />
+  <link rel="canonical" href="https://amlin.ai/clipboard-history.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Clipboard history for Mac, free | Amlin" />
+  <meta property="og:description" content="Press Control Command V in any Mac app to paste something you copied days ago. Free with Amlin." />
+  <meta property="og:url" content="https://amlin.ai/clipboard-history.html" />
+  <meta property="og:image" content="https://amlin.ai/assets/features/clipboard-history.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300..700&family=Schibsted+Grotesk:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="styles.css?v=19" />
+  <link rel="stylesheet" href="features.css?v=1" />
+  <script defer src="assets/ph.js"></script>
+  <script defer src="features.js?v=1"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is clipboard history free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It’s included in the Free plan, and in Pro and Team. There is no separate charge."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it save my passwords?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Amlin skips copies that an app marks as private, and copies from password managers it recognizes. A password you copy from somewhere else, such as a plain text note, looks like any other text and is saved. You can remove it from the list, or tell Amlin to skip that app."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does it keep?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "200 items for 30 days after you last used them. In Settings you can change that to as many as 1,000 items, and keep them for a day, a week, 90 days or forever. Single copies over 20 MB are skipped."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I change the shortcut?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, in Settings, under Shortcuts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I turn it off?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Open Settings, then Clipboard, to pause it, clear it or switch it off."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can I read more?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The help center has a full guide to clipboard history."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="wrap">
+      <a class="brand" href="index.html" style="text-decoration:none"><img class="brand-mark" src="assets/icon.svg" alt="" width="26" height="26" />Amlin<span class="dot">.</span></a>
+      <div class="nav-links">
+        <a href="index.html#how">How it works</a>
+        <span class="nav-menu"><a href="index.html#features">Features</a><span class="nav-drop">
+          <a href="live-answers.html">Live Answers</a>
+          <a href="clipboard-history.html">Clipboard history</a>
+          <a href="window-snap.html">Window Snap</a>
+          <a href="chatgpt-and-claude.html">ChatGPT and Claude</a>
+        </span></span>
+        <a href="index.html#pricing">Pricing</a>
+        <a class="btn btn-primary" href="download.html">Download free</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="lp-hero">
+    <span class="eyebrow">Clipboard history</span>
+    <h1>Paste something you copied days ago</h1>
+    <p class="lp-sub">Amlin remembers what you copy on your Mac: text, links, images and files. Press Control Command V in any app, pick what you need, and it pastes where your cursor is.</p>
+    <span class="free-tag">Included in the Free plan</span>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="download.html">Download free</a>
+      <a class="btn btn-ghost" href="#how">See how it works</a>
+    </div>
+  </header>
+
+  <section class="fx">
+    <div class="wrap">
+      <figure>
+        <div class="cb" id="clipDemo" role="group" aria-label="Example clipboard history list">
+          <div class="cb__top"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5"/><path d="M13 13l4 4"/></svg><input type="text" placeholder="Search what you copied" aria-label="Search the example list" autocomplete="off" spellcheck="false" disabled />
+            <div class="cb__filters"><button type="button" data-kind="all" aria-pressed="true">All</button><button type="button" data-kind="text" aria-pressed="false">Text</button><button type="button" data-kind="links" aria-pressed="false">Links</button><button type="button" data-kind="images" aria-pressed="false">Images</button><button type="button" data-kind="files" aria-pressed="false">Files</button><button type="button" data-kind="pinned" aria-pressed="false">Pinned</button></div>
+          </div>
+          <div class="cb__main">
+            <div class="cb__list">
+              <button type="button" class="cb__row" data-kind="text pinned" aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5h12M4 9h12M4 13h8"/></svg><span>Thanks for the time today. Here is the link to book our next call:</span><em>Pinned</em><small>⌘1</small></button>
+              <button type="button" class="cb__row" data-kind="links" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8.5 11.5l3-3M7 9.5L5.2 11.3a2.6 2.6 0 003.6 3.6L10.6 13M9.4 7l1.8-1.8a2.6 2.6 0 013.6 3.6L13 10.6"/></svg><span>https://example.com/acme/renewal-quote-v2</span><small>⌘2</small></button>
+              <button type="button" class="cb__row" data-kind="text" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5h12M4 9h12M4 13h8"/></svg><span>Revised two-year quote goes to Dana by Thursday</span><small>⌘3</small></button>
+              <button type="button" class="cb__row" data-kind="images" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="4" width="14" height="12" rx="2"/><path d="M4 14l4-4 3 3 2-2 3 3"/><circle cx="12.5" cy="7.5" r="1"/></svg><span>Image, 1280 x 720</span><small>⌘4</small></button>
+              <button type="button" class="cb__row" data-kind="files" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3h6l4 4v10H5zM11 3v4h4"/></svg><span>Acme security questionnaire.pdf</span><small>⌘5</small></button>
+              <button type="button" class="cb__row" data-kind="text" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5h12M4 9h12M4 13h8"/></svg><span>415 Market Street, Suite 200, San Francisco</span><small>⌘6</small></button>
+              <button type="button" class="cb__row" data-kind="text" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5h12M4 9h12M4 13h8"/></svg><span>Can we move Friday to 2pm? Priya is out in the morning.</span><small>⌘7</small></button>
+              <button type="button" class="cb__row" data-kind="links" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8.5 11.5l3-3M7 9.5L5.2 11.3a2.6 2.6 0 003.6 3.6L10.6 13M9.4 7l1.8-1.8a2.6 2.6 0 013.6 3.6L13 10.6"/></svg><span>https://example.com/help/okta-setup</span><small>⌘8</small></button>
+              <p class="cb__none" hidden>Nothing matches.</p>
+            </div>
+            <div class="cb__view"><div>Thanks for the time today. Here is the link to book our next call:<br><br>https://example.com/book</div><p>Mail, pinned, last used yesterday</p></div>
+            <div class="cb__view" hidden><div>https://example.com/acme/renewal-quote-v2</div><p>Safari, 4 minutes ago</p></div>
+            <div class="cb__view" hidden><div>Revised two-year quote goes to Dana by Thursday. She can sign this month if the price holds.</div><p>Amlin, 12 minutes ago</p></div>
+            <div class="cb__view" hidden><div><img src="assets/desktop-actions.jpg" alt="A copied screenshot" loading="lazy" /></div><p>Screenshot, 1 hour ago</p></div>
+            <div class="cb__view" hidden><div>Acme security questionnaire.pdf<br><br>Documents, Clients, Acme</div><p>Finder, 3 hours ago</p></div>
+            <div class="cb__view" hidden><div>415 Market Street, Suite 200<br>San Francisco, CA 94105</div><p>Maps, yesterday</p></div>
+            <div class="cb__view" hidden><div>Can we move Friday to 2pm? Priya is out in the morning.</div><p>Slack, 2 days ago</p></div>
+            <div class="cb__view" hidden><div>https://example.com/help/okta-setup</div><p>Safari, 5 days ago</p></div>
+            </div>
+          <div class="cb__foot"><span><b>Return</b> paste</span><span><b>⇧ Return</b> plain text</span><span><b>⌘P</b> pin</span><span><b>⌘ Delete</b> remove</span><span>Stays on this Mac</span></div>
+        </div>
+        <figcaption>Try it: search for &ldquo;Acme&rdquo;, or pick a filter. This is a web version of the list, with made-up content.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="wrap">
+      <div class="frow la-row">
+        <div class="ftext">
+          <h2>How it works</h2>
+          <ol class="la-steps">
+            <li><strong>Copy as you always do.</strong> Amlin saves each copy in the background. It&rsquo;s on from the start, so there is nothing to set up.</li>
+            <li><strong>Press Control Command V.</strong> The list opens over whatever you&rsquo;re doing, full screen apps included.</li>
+            <li><strong>Pick one.</strong> Press Return, or click it, and it goes in at your cursor.</li>
+          </ol>
+        </div>
+        <table class="keys">
+          <tbody>
+            <tr><th scope="row">Open the list</th><td><kbd>Control</kbd> <kbd>Command</kbd> <kbd>V</kbd></td></tr>
+            <tr><th scope="row">Paste</th><td><kbd>Return</kbd></td></tr>
+            <tr><th scope="row">Paste without formatting</th><td><kbd>Shift</kbd> <kbd>Return</kbd></td></tr>
+            <tr><th scope="row">Paste one of the first nine</th><td><kbd>Command</kbd> <kbd>1</kbd> to <kbd>9</kbd></td></tr>
+            <tr><th scope="row">Pin to the top</th><td><kbd>Command</kbd> <kbd>P</kbd></td></tr>
+            <tr><th scope="row">Remove</th><td><kbd>Command</kbd> <kbd>Delete</kbd></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="la-text">
+        <h2>Search by what it said, or where it came from</h2>
+        <p>Start typing and the list narrows to match. You can search the text itself, a file name, or the app you copied from. Each item shows a preview, so you can check it&rsquo;s the right one before you paste.</p>
+      </div>
+      <div class="la-text">
+        <h2>Pin the things you paste every week</h2>
+        <p>A booking link, your address, the reply you send to every new client. Pinned items stay at the top and don&rsquo;t expire. Everything else is removed 30 days after you last used it, and you can change that to a day, a week, 90 days or never.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="inner">
+        <h2>It stays on your Mac</h2>
+        <ul class="la-band-list">
+          <li>Your history isn&rsquo;t sent to Amlin, and it doesn&rsquo;t sync to your other devices.</li>
+          <li>Amlin&rsquo;s AI never reads it. AI tools you connect to Amlin can&rsquo;t either.</li>
+          <li>Copies an app marks as private are never saved. Neither are copies from the password managers Amlin recognizes, including 1Password, Bitwarden and Apple Passwords.</li>
+          <li>You can pause it, clear it, or tell it to skip an app.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <div style="height:clamp(56px, 7vw, 100px)"></div>
+
+  <section class="section" id="free" style="padding-top:0">
+    <div class="wrap">
+      <div class="freebox">
+        <div>
+          <h2>Free, on every plan</h2>
+          <p>Clipboard history comes with every Amlin plan, including Free. It doesn&rsquo;t use up your meeting-hours or Ask queries.</p>
+          <p><a class="btn btn-primary" href="download.html">Download free</a></p>
+        </div>
+        <ul>
+          <li>No limit on how often you use it</li>
+          <li>Keeps 200 items to start with, and up to 1,000</li>
+          <li>Works whether or not you&rsquo;re in a meeting</li>
+          <li>Comes with free dictation and <a href="window-snap.html">Window Snap</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head"><h2>Questions</h2></div>
+      <div class="faq">
+          <details>
+            <summary>Is clipboard history free?</summary>
+            <p>Yes. It&rsquo;s included in the Free plan, and in Pro and Team. There is no separate charge.</p>
+          </details>
+          <details>
+            <summary>Does it save my passwords?</summary>
+            <p>Amlin skips copies that an app marks as private, and copies from password managers it recognizes. A password you copy from somewhere else, such as a plain text note, looks like any other text and is saved. You can remove it from the list, or tell Amlin to skip that app.</p>
+          </details>
+          <details>
+            <summary>How much does it keep?</summary>
+            <p>200 items for 30 days after you last used them. In Settings you can change that to as many as 1,000 items, and keep them for a day, a week, 90 days or forever. Single copies over 20 MB are skipped.</p>
+          </details>
+          <details>
+            <summary>Can I change the shortcut?</summary>
+            <p>Yes, in Settings, under Shortcuts.</p>
+          </details>
+          <details>
+            <summary>Can I turn it off?</summary>
+            <p>Yes. Open Settings, then Clipboard, to pause it, clear it or switch it off.</p>
+          </details>
+          <details>
+            <summary>Where can I read more?</summary>
+            <p>The help center has <a href="https://help.amlin.ai/en/articles/19249710-clipboard-history" target="_blank" rel="noopener">a full guide to clipboard history</a>.</p>
+          </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="close-cta">
+    <div class="wrap">
+      <h2>Find the thing you copied on Tuesday</h2>
+      <a class="btn btn-primary" href="download.html">Download free for Mac</a>
+      <p class="micro" style="margin-top:16px">Included in the Free plan. macOS 14 or later, Apple silicon.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="inner">
+        <div>
+          <span class="brand"><img class="brand-mark" src="assets/icon.svg" alt="Amlin" width="26" height="26" />Amlin</span>
+          <p class="tagline">Meeting notes, live answers, dictation &amp; to-dos in one Mac app.</p>
+        </div>
+        <div class="footer-cols">
+          <nav class="fcol" aria-label="Product">
+            <h4>Product</h4>
+            <a href="index.html#how">How it works</a>
+            <a href="live-answers.html">Live Answers</a>
+            <a href="clipboard-history.html">Clipboard history</a>
+            <a href="window-snap.html">Window Snap</a>
+            <a href="chatgpt-and-claude.html">ChatGPT and Claude</a>
+            <a href="index.html#pricing">Pricing</a>
+            <a href="download.html">Download</a>
+          </nav>
+          <nav class="fcol" aria-label="Compare">
+            <h4>Compare</h4>
+            <a href="amlin-vs-granola.html">Amlin vs Granola</a>
+            <a href="amlin-vs-otter.html">Amlin vs Otter</a>
+            <a href="amlin-vs-fathom.html">Amlin vs Fathom</a>
+            <a href="amlin-vs-fireflies.html">Amlin vs Fireflies</a>
+            <a href="amlin-vs-tldv.html">Amlin vs tl;dv</a>
+            <a href="amlin-vs-wispr-flow.html">Amlin vs Wispr Flow</a>
+            <a href="amlin-vs-superwhisper.html">Amlin vs Superwhisper</a>
+            <a href="amlin-vs-mac-dictation.html">Amlin vs Mac dictation</a>
+          </nav>
+          <nav class="fcol" aria-label="Who it's for">
+            <h4>Who it&rsquo;s for</h4>
+            <a href="for-consultants.html">Consultants &amp; advisors</a>
+            <a href="for-financial-advisors.html">Financial advisors</a>
+            <a href="for-recruiters.html">Recruiters</a>
+            <a href="for-coaches.html">Coaches</a>
+            <a href="for-sales.html">Sales</a>
+            <a href="for-executive-assistants.html">Executive assistants</a>
+            <a href="for-project-managers.html">Project managers</a>
+          </nav>
+          <nav class="fcol" aria-label="Learn">
+            <h4>Learn</h4>
+            <a href="how-to-take-meeting-notes.html">How to take meeting notes</a>
+            <a href="meeting-notes-template.html">Meeting notes template</a>
+            <a href="talk-to-text-mac.html">Talk to text on Mac</a>
+            <a href="app-that-takes-notes-for-you.html">App that takes notes for you</a>
+            <a href="notes-without-a-bot.html">Notes without a bot</a>
+            <a href="meeting-notes-privacy.html">Meeting notes privacy</a>
+          </nav>
+          <nav class="fcol" aria-label="Support and legal">
+            <h4>Support &amp; legal</h4>
+            <a href="https://help.amlin.ai/" target="_blank" rel="noopener">Help Center</a>
+            <a href="mailto:support@amlin.ai">support@amlin.ai</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="terms.html">Terms</a>
+            <a href="refund.html">Refunds</a>
+          </nav>
+        </div>
+      </div>
+      <div class="copyright">© 2026 Amlin. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Intercom messenger -->
+  <script>
+    const APP_ID = "l6xy5i6c"
+    window.intercomSettings = {
+      api_base: "https://api-iam.intercom.io",
+      app_id: APP_ID,
+    };
+    (function () { var w = window; var ic = w.Intercom; if (typeof ic === "function") { ic('reattach_activator'); ic('update', w.intercomSettings); } else { var d = document; var i = function () { i.c(arguments); }; i.q = []; i.c = function (args) { i.q.push(args); }; w.Intercom = i; var l = function () { var s = d.createElement('script'); s.type = 'text/javascript'; s.async = true; s.src = 'https://widget.intercom.io/widget/' + APP_ID; var x = d.getElementsByTagName('script')[0]; x.parentNode.insertBefore(s, x); }; if (document.readyState === 'complete') { l(); } else if (w.attachEvent) { w.attachEvent('onload', l); } else { w.addEventListener('load', l, false); } } })();
+  </script>
+</body>
+</html>
