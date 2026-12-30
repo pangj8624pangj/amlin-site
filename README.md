@@ -8,7 +8,7 @@ Static HTML served by GitHub Pages. Pages worth reading:
 - [Dictation](https://amlin.ai/dictation.html)
 - [Clipboard history](https://amlin.ai/clipboard-history.html)
 - [Window Snap](https://amlin.ai/window-snap.html)
-- [Amlin in ChatGPT and Claude](https://amlin.ai/chatgpt-and-claude.html)
+- [Amlin MCP server for AI tools](https://amlin.ai/chatgpt-and-claude.html)
 - [Amlin vs Granola](https://amlin.ai/amlin-vs-granola.html)
 - [Amlin vs Otter.ai](https://amlin.ai/amlin-vs-otter.html)
 - [Amlin vs Fathom](https://amlin.ai/amlin-vs-fathom.html)

@@ -5,12 +5,12 @@
   <script src="consent.js"></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Meeting notes in ChatGPT and Claude (MCP) | Amlin</title>
-  <meta name="description" content="Connect Amlin to ChatGPT, Claude or Cursor with MCP and ask about your meetings, notes and to-dos. Included in Amlin’s Free plan." />
+  <title>Meeting notes MCP server for ChatGPT, Claude and more | Amlin</title>
+  <meta name="description" content="Amlin has an MCP server. Connect it to ChatGPT, Claude, Meta Muse, Cursor or another AI tool and ask about your meetings and to-dos. Included in the Free plan." />
   <link rel="canonical" href="https://amlin.ai/chatgpt-and-claude.html" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Meeting notes in ChatGPT and Claude (MCP) | Amlin" />
-  <meta property="og:description" content="Connect Amlin to ChatGPT or Claude and ask about your meetings and to-dos. Free with Amlin." />
+  <meta property="og:title" content="Meeting notes MCP server for ChatGPT, Claude and more | Amlin" />
+  <meta property="og:description" content="Amlin has an MCP server, so you can ask ChatGPT, Claude, Muse, Cursor and other AI tools about your meetings. Free with Amlin." />
   <meta property="og:url" content="https://amlin.ai/chatgpt-and-claude.html" />
   <meta property="og:image" content="https://amlin.ai/assets/features/chatgpt-and-claude.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -21,7 +21,7 @@
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="styles.css?v=20" />
-  <link rel="stylesheet" href="features.css?v=5" />
+  <link rel="stylesheet" href="features.css?v=6" />
   <script defer src="assets/ph.js"></script>
   <script defer src="features.js?v=2"></script>
   <script type="application/ld+json">
@@ -29,6 +29,14 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is an MCP server?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "MCP stands for Model Context Protocol. It’s a standard that many AI tools use to read from other apps. Amlin’s MCP server is the part of Amlin that those tools connect to."
+        }
+      },
       {
         "@type": "Question",
         "name": "Is this included in the Free plan?",
@@ -42,7 +50,7 @@
         "name": "Which AI tools work with Amlin?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "ChatGPT, Claude and Meta Muse on the web. On your Mac: the Claude desktop app, Claude Code, Cursor and other tools that support MCP."
+          "text": "On your Mac, any AI tool that supports MCP, including the Claude app, Claude Code and Cursor. On the web, ChatGPT, Claude and Meta Muse."
         }
       },
       {
@@ -93,7 +101,7 @@
           <a href="live-answers.html">Live Answers</a>
           <a href="clipboard-history.html">Clipboard history</a>
           <a href="window-snap.html">Window Snap</a>
-          <a href="chatgpt-and-claude.html">ChatGPT and Claude</a>
+          <a href="chatgpt-and-claude.html">AI tools (MCP)</a>
         </span></span>
         <a href="index.html#pricing">Pricing</a>
         <a class="btn btn-primary" href="download.html">Download free</a>
@@ -102,9 +110,10 @@
   </nav>
 
   <header class="lp-hero">
-    <span class="eyebrow">Amlin in ChatGPT and Claude</span>
-    <h1>Ask ChatGPT or Claude about your meetings</h1>
-    <p class="lp-sub">Connect Amlin to the AI tool you already use, and it can look up your meeting notes and to-dos. You can ask what a client wanted, have it draft a follow-up or prepare for your next call.</p>
+    <span class="eyebrow">Amlin MCP server</span>
+    <h1>Ask ChatGPT, Claude and other AI tools about your meetings</h1>
+    <p class="lp-sub">Amlin has an MCP server, which lets AI tools look up your meeting notes and to-dos. You can ask what a client wanted, have it draft a follow-up or prepare for your next call.</p>
+    <ul class="logos"><li><img src="assets/logos/chatgpt.svg" alt="" width="24" height="24" />ChatGPT</li><li><img src="assets/logos/claude.svg" alt="" width="24" height="24" />Claude</li><li><img src="assets/logos/muse.svg" alt="" width="24" height="24" />Meta Muse</li><li><img src="assets/logos/cursor.svg" alt="" width="24" height="24" />Cursor</li><li class="logos__more">and other tools that support MCP</li></ul>
     <span class="free-tag">Included in the Free plan</span>
     <div class="cta-row">
       <a class="btn btn-primary" href="download.html">Download free</a>
@@ -115,18 +124,21 @@
   <section class="fx">
     <div class="wrap">
       <figure>
-        <div class="ac__asks" id="askDemo" role="group" aria-label="Example questions" hidden>
-          <button type="button" data-show="ask0" aria-pressed="true">What do I owe people this week?</button>
-          <button type="button" data-show="ask1" aria-pressed="false">Draft the follow-up to Dana</button>
-          <button type="button" data-show="ask2" aria-pressed="false">Get me ready for my Acme call</button>
+        <div class="ac__asks" id="askDemo" role="group" aria-label="Example AI tools" hidden>
+          <button type="button" data-show="ask0" aria-pressed="true"><img src="assets/logos/chatgpt.svg" alt="" width="24" height="24" />In ChatGPT</button>
+          <button type="button" data-show="ask1" aria-pressed="false"><img src="assets/logos/claude.svg" alt="" width="24" height="24" />In Claude</button>
         </div>
-        <div class="ac" aria-live="polite">
-          <div class="ac__bar"><i></i><i></i><i></i><span>Your AI tool</span></div>
-          <div class="ac__chat" id="ask0"><p class="ac__q">What do I owe people this week?</p><p class="ac__use"><img src="assets/icon.svg" alt="" width="20" height="20" />Looked in Amlin</p><div class="ac__a"><p>Three things, from two meetings:</p><ul><li><b>Thursday:</b> send Dana the revised two-year quote (Acme renewal)</li><li><b>Friday:</b> confirm Okta sign-in with their IT team (Acme renewal)</li><li><b>Friday:</b> tighten the pricing page copy (Beta launch planning)</li></ul></div></div>
-          <div class="ac__chat" id="ask1" hidden><p class="ac__q">Draft the follow-up to Dana from today&rsquo;s call</p><p class="ac__use"><img src="assets/icon.svg" alt="" width="20" height="20" />Looked in Amlin</p><div class="ac__a"><p>Hi Dana,</p><p>Thanks for the time today. I&rsquo;ll send the two-year quote by Thursday. I&rsquo;m also checking on Okta sign-in for your IT team, and once that&rsquo;s confirmed I&rsquo;ll set up the rollout call.</p></div></div>
-          <div class="ac__chat" id="ask2" hidden><p class="ac__q">Get me ready for my Acme call</p><p class="ac__use"><img src="assets/icon.svg" alt="" width="20" height="20" />Looked in Amlin</p><div class="ac__a"><p>Where you left it with Dana Kim:</p><ul><li>She can sign a two-year term this month if the price holds. Three years is more than she has approval for.</li><li>Okta sign-in has to be sorted before anyone rolls out.</li><li>You still owe her the revised quote.</li></ul></div></div>
+        <div aria-live="polite">
+          <div class="ai" id="ask0">
+            <div class="ai__side" aria-hidden="true"><div class="ai__brand"><img src="assets/logos/chatgpt.svg" alt="" width="24" height="24" />ChatGPT</div><p>New chat</p><p>Search chats</p><small>Chats</small><p class="is-on">What I owe people this week</p><p>Offsite agenda ideas</p><p>Pricing page headline</p></div>
+            <div class="ai__main"><div class="ai__chat"><p class="ai__q">What do I owe people this week?</p><p class="ai__use"><img src="assets/icon.svg" alt="" width="20" height="20" />Looked in Amlin</p><div class="ai__a"><p>Three things, from two meetings:</p><ul><li><b>Thursday:</b> send Dana the revised two-year quote (Acme renewal)</li><li><b>Friday:</b> confirm Okta sign-in with their IT team (Acme renewal)</li><li><b>Friday:</b> tighten the pricing page copy (Beta launch planning)</li></ul><p>Do you want me to draft the email to Dana?</p></div></div><div class="ai__box" aria-hidden="true">Ask anything<i><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 16V4M5 9l5-5 5 5"/></svg></i></div></div>
+          </div>
+          <div class="ai ai--claude" id="ask1" hidden>
+            <div class="ai__side" aria-hidden="true"><div class="ai__brand"><img src="assets/logos/claude.svg" alt="" width="24" height="24" />Claude</div><p>New chat</p><p>Chats</p><p>Projects</p><small>Recents</small><p class="is-on">Prep for the Acme call</p><p>Kickoff summary</p><p>Interview questions</p></div>
+            <div class="ai__main"><div class="ai__chat"><p class="ai__q">Get me ready for my Acme call</p><p class="ai__use"><img src="assets/icon.svg" alt="" width="20" height="20" />Looked in Amlin</p><div class="ai__a"><p>Here&rsquo;s where you left it with Dana Kim:</p><ul><li>Dana can sign a two-year term this month if the price holds. Three years is more than Dana has approval for.</li><li>Okta sign-in has to be set up before anyone gets access.</li><li>You still owe Dana the revised quote. It&rsquo;s due Thursday.</li></ul></div></div><div class="ai__box" aria-hidden="true">Reply to Claude<i><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 16V4M5 9l5-5 5 5"/></svg></i></div></div>
+          </div>
         </div>
-        <figcaption>The meetings and answers are made up. What you get back depends on the AI tool you use.</figcaption>
+        <figcaption>Mockups with made-up meetings. Each tool looks a little different, and the answers depend on the tool you use.</figcaption>
       </figure>
     </div>
   </section>
@@ -135,39 +147,47 @@
     <div class="wrap">
       <div class="section-head">
         <h2>Two ways to connect</h2>
-        <p>Both use MCP, the standard that lets AI tools read from other apps. Both are in Amlin&rsquo;s Settings, under Import &amp; Connect.</p>
+        <p>MCP is a standard way for AI tools to read from other apps. Set up either one in Amlin&rsquo;s Settings, under Import &amp; Connect.</p>
       </div>
       <div class="two">
         <div>
-          <h3>ChatGPT and Claude on the web</h3>
-          <p>Works on your phone too, once it&rsquo;s connected.</p>
+          <h3>On the web</h3>
+          <ul class="logos"><li><img src="assets/logos/chatgpt.svg" alt="" width="24" height="24" />ChatGPT</li><li><img src="assets/logos/claude.svg" alt="" width="24" height="24" />Claude</li><li><img src="assets/logos/muse.svg" alt="" width="24" height="24" />Meta Muse</li></ul>
+          <p>Once it&rsquo;s connected, it works on your phone too.</p>
           <ol>
             <li>Sign in to Amlin and switch on <strong>Use Amlin in ChatGPT and on the web</strong>.</li>
             <li>Click <strong>Connect a tool</strong> and copy the address.</li>
-            <li>In ChatGPT, open Plugins and add a custom MCP server. In Claude, open Settings, then Connectors, and add a custom connector. Paste the address.</li>
+            <li>In ChatGPT, open Plugins and add a custom MCP server. In Claude, open Settings, then Connectors, and add a custom connector. In Muse, ask it to create a custom connector. Paste the address.</li>
             <li>Sign in with Google on the Amlin page that opens, and click <strong>Allow</strong>.</li>
           </ol>
-          <p>Meta Muse works as well. <a href="https://help.amlin.ai/en/articles/19264374-use-amlin-in-chatgpt-and-on-the-web" target="_blank" rel="noopener">Full steps in the help center</a></p>
+          <p><a href="https://help.amlin.ai/en/articles/19264374-use-amlin-in-chatgpt-and-on-the-web" target="_blank" rel="noopener">Full steps in the help center</a></p>
         </div>
         <div>
-          <h3>AI apps on your Mac</h3>
-          <p>For the Claude desktop app, Claude Code, Cursor and other tools that support MCP. They read from your Mac directly.</p>
+          <h3>On your Mac</h3>
+          <ul class="logos"><li><img src="assets/logos/claude.svg" alt="" width="24" height="24" />Claude</li><li><img src="assets/logos/claude-code.svg" alt="" width="24" height="24" />Claude Code</li><li><img src="assets/logos/cursor.svg" alt="" width="24" height="24" />Cursor</li><li><img src="assets/logos/mcp.svg" alt="" width="24" height="24" />Any MCP tool</li></ul>
+          <p>Any AI tool on your Mac that supports MCP can connect. It reads from your Mac directly.</p>
           <ol>
             <li>For the Claude app, click <strong>Add to Claude</strong> and choose Install.</li>
-            <li>For Claude Code or Cursor, copy the setup from the same screen.</li>
+            <li>For Claude Code, copy the command from the same screen and run it.</li>
+            <li>For Cursor or any other tool, copy the setup and paste it into the tool&rsquo;s MCP settings.</li>
           </ol>
           <p>These tools can also see your upcoming calendar events. If you allow changes, they can add to-dos and notes for you.</p>
           <p><a href="https://help.amlin.ai/en/articles/16244401-connect-your-ai-tools-mcp" target="_blank" rel="noopener">Full steps in the help center</a></p>
         </div>
       </div>
-      <div class="la-text" style="border-top:0">
-        <h2>What you can ask</h2>
-        <ul class="la-steps" style="list-style:disc">
-          <li>What did I promise clients this week?</li>
-          <li>Summarize everything we&rsquo;ve discussed with Acme since October.</li>
-          <li>Write a follow-up email from this morning&rsquo;s call.</li>
-          <li>Which customers have asked about single sign-on?</li>
-        </ul>
+      <div class="tiles">
+        <div class="tile tile--petrol tile--wide">
+          <div class="tile__text">
+            <h2>What you can ask</h2>
+            <p>Ask about one meeting or all of them. The tool looks in Amlin and answers from your notes, so you don&rsquo;t have to copy anything over.</p>
+          </div>
+          <figure class="tl-asks">
+            <span class="tl-q">What did I promise clients this week?</span>
+            <span class="tl-q">Summarize everything we&rsquo;ve discussed with Acme since October.</span>
+            <span class="tl-q">Write a follow-up email from this morning&rsquo;s call.</span>
+            <span class="tl-q">Which customers have asked about single sign-on?</span>
+          </figure>
+        </div>
       </div>
     </div>
   </section>
@@ -199,7 +219,7 @@
         <ul>
           <li>Connect more than one tool</li>
           <li>Ask about any meeting you&rsquo;ve synced</li>
-          <li>Works with Claude, ChatGPT, Cursor and other MCP tools</li>
+          <li>Works with ChatGPT, Claude, Muse, Cursor and other MCP tools</li>
           <li>Comes with free <a href="clipboard-history.html">clipboard history</a> and <a href="window-snap.html">Window Snap</a></li>
         </ul>
       </div>
@@ -211,12 +231,16 @@
       <div class="section-head"><h2>Questions</h2></div>
       <div class="faq">
           <details>
+            <summary>What is an MCP server?</summary>
+            <p>MCP stands for Model Context Protocol. It&rsquo;s a standard that many AI tools use to read from other apps. Amlin&rsquo;s MCP server is the part of Amlin that those tools connect to.</p>
+          </details>
+          <details>
             <summary>Is this included in the Free plan?</summary>
             <p>Yes. Connecting AI tools is part of the Free plan, and of Pro and Team. You need your own account with the AI tool.</p>
           </details>
           <details>
             <summary>Which AI tools work with Amlin?</summary>
-            <p>ChatGPT, Claude and Meta Muse on the web. On your Mac: the Claude desktop app, Claude Code, Cursor and other tools that support MCP.</p>
+            <p>On your Mac, any AI tool that supports MCP, including the Claude app, Claude Code and Cursor. On the web, ChatGPT, Claude and Meta Muse.</p>
           </details>
           <details>
             <summary>What can a connected tool read?</summary>
@@ -262,7 +286,7 @@
             <a href="live-answers.html">Live Answers</a>
             <a href="clipboard-history.html">Clipboard history</a>
             <a href="window-snap.html">Window Snap</a>
-            <a href="chatgpt-and-claude.html">ChatGPT and Claude</a>
+            <a href="chatgpt-and-claude.html">AI tools (MCP)</a>
             <a href="index.html#pricing">Pricing</a>
             <a href="download.html">Download</a>
           </nav>
@@ -306,7 +330,7 @@
           </nav>
         </div>
       </div>
-      <div class="copyright">© 2026 Amlin. All rights reserved.</div>
+      <div class="copyright">© 2026 Amlin. All rights reserved. ChatGPT, Claude, Meta Muse and Cursor are trademarks of their owners. Amlin is not affiliated with or endorsed by them.</div>
     </div>
   </footer>
 

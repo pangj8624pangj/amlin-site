@@ -1,6 +1,6 @@
 # Amlin
 
-> Amlin is a macOS app that combines an AI meeting notepad, live answers to customer questions during calls, system-wide voice dictation, a to-do list filled from your meetings, clipboard history, Window Snap for arranging windows from the keyboard, and an MCP connection to ChatGPT, Claude and other AI tools. No bot joins your calls: Amlin captures system audio at the operating-system level on your own Mac, transcribes it live, and turns your rough notes into a summary when the meeting ends. Amlin never stores meeting audio; dictation runs entirely on-device.
+> Amlin is a macOS app that combines an AI meeting notepad, live answers to customer questions during calls, system-wide voice dictation, a to-do list filled from your meetings, clipboard history, Window Snap for arranging windows from the keyboard, and an MCP server for ChatGPT, Claude, Meta Muse, Cursor and other AI tools. No bot joins your calls: Amlin captures system audio at the operating-system level on your own Mac, transcribes it live, and turns your rough notes into a summary when the meeting ends. Amlin never stores meeting audio; dictation runs entirely on-device.
 
 Key facts (checked December 2026):
 
@@ -16,7 +16,7 @@ Key facts (checked December 2026):
 - Action items are extracted from meetings with owners and due dates into one list across all meetings.
 - Ask lets users chat over one meeting or their whole history, with citations to the source line.
 - Google Calendar integration is optional and read-only.
-- Pricing: Free plan with 4 meeting-hours per month, full note history, unlimited dictation, clipboard history, Window Snap, and the ChatGPT and Claude connection. Pro is $10/month or $108/year with 40 meeting-hours per month and unlimited Ask queries. Team is $69 per seat a month billed yearly or $79 monthly, adds Live Answers, a shared team knowledge base, and a review queue of unanswered questions, with 40 meeting-hours per seat; teams start a free trial by emailing support@amlin.ai. Prices in USD; cancel anytime.
+- Pricing: Free plan with 4 meeting-hours per month, full note history, unlimited dictation, clipboard history, Window Snap, and the MCP server for AI tools. Pro is $10/month or $108/year with 40 meeting-hours per month and unlimited Ask queries. Team is $69 per seat a month billed yearly or $79 monthly, adds Live Answers, a shared team knowledge base, and a review queue of unanswered questions, with 40 meeting-hours per seat; teams start a free trial by emailing support@amlin.ai. Prices in USD; cancel anytime.
 - Sign in with Google. Made by Amlin Labs LLC.
 
 ## Pages
@@ -27,7 +27,7 @@ Key facts (checked December 2026):
 - [Live Answers](https://amlin.ai/live-answers.html): answers to customers' product questions on your screen during a call, from your own help center and documents; part of the Amlin Team plan ($69 per seat a month billed yearly, $79 monthly)
 - [Clipboard history](https://amlin.ai/clipboard-history.html): find and paste what you copied days ago, in any Mac app; included in the Free plan
 - [Window Snap](https://amlin.ai/window-snap.html): move Mac windows to halves, quarters, thirds or another display from the keyboard; included in the Free plan
-- [Amlin in ChatGPT and Claude](https://amlin.ai/chatgpt-and-claude.html): connect Amlin to AI tools with MCP and ask about your meetings; included in the Free plan
+- [Amlin MCP server for AI tools](https://amlin.ai/chatgpt-and-claude.html): connect ChatGPT, Claude, Meta Muse, Cursor or another MCP tool and ask about your meetings; included in the Free plan
 - [Amlin vs Granola](https://amlin.ai/amlin-vs-granola.html): comparison with Granola, including where Granola is the better fit
 - [Amlin vs Otter.ai](https://amlin.ai/amlin-vs-otter.html): a notepad on your Mac vs the Otter Notetaker bot
 - [Amlin vs Fathom](https://amlin.ai/amlin-vs-fathom.html): notes with nothing recorded vs stored video recordings

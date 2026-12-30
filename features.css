@@ -265,3 +265,50 @@ kbd { display: inline-block; padding: 2px 8px; border: 1px solid var(--line-stro
 .tl-screen img { flex: 1; min-height: 0; width: 100%; object-fit: cover; }
 .tile .wd__name { color: inherit; }
 @media (max-width: 480px) { .tile .wd__body span { display: none; } }
+
+/* ── the AI tools page: logos, and Amlin inside two of them ─ */
+.logos { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 30px; padding: 0; list-style: none; }
+.logos li { display: inline-flex; align-items: center; gap: 9px; margin: 0; padding: 9px 15px 9px 11px; border-radius: 10px; background: #fff; color: var(--ink); font-size: 16px; font-weight: 600; line-height: 1.3; }
+.logos img { width: 22px; height: 22px; }
+.logos li.logos__more { background: none; padding-left: 4px; color: inherit; font-weight: 500; }
+.two .logos { margin: 0 0 18px; gap: 8px; }
+.two .logos li { margin: 0; padding: 7px 12px 7px 9px; font-size: 15px; color: var(--ink); }
+.two .logos img { width: 19px; height: 19px; }
+.ac__asks button img { width: 20px; height: 20px; margin-right: 9px; vertical-align: -4px; }
+.ac__asks button[aria-pressed="true"] img[src*="chatgpt"] { filter: invert(1); }
+.ai { display: grid; grid-template-columns: 218px minmax(0, 1fr); min-height: 470px; border-radius: 14px; overflow: hidden; background: #fff; color: #0d0d0d; text-align: left; font: 400 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif; box-shadow: 0 0 0 1px rgba(28, 27, 24, 0.12), 0 34px 60px -28px rgba(28, 27, 24, 0.5); }
+.ai[hidden] { display: none; }
+.ai__side { padding: 16px 12px; background: #f9f9f9; font-size: 14px; line-height: 1.4; }
+.ai__brand { display: flex; align-items: center; gap: 9px; padding: 2px 10px 18px; font-size: 16px; font-weight: 600; }
+.ai__brand img { width: 22px; height: 22px; }
+.ai__side p { padding: 8px 10px; border-radius: 9px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.ai__side small { display: block; padding: 18px 10px 6px; color: #6b6b6b; font-size: 13px; }
+.ai__side .is-on { background: #ececec; }
+.ai__main { display: flex; flex-direction: column; min-width: 0; padding: 26px clamp(18px, 4vw, 56px) 20px; }
+.ai__chat { flex: 1; width: 100%; max-width: 660px; margin: 0 auto; }
+.ai__q { width: fit-content; max-width: 85%; margin-left: auto; padding: 10px 18px; border-radius: 22px; background: #f3f3f3; }
+.ai__use { display: flex; align-items: center; gap: 9px; margin: 24px 0 14px; color: #6b6b6b; font-size: 15px; }
+.ai__use img { width: 20px; height: 20px; border-radius: 5px; }
+.ai__a p + p, .ai__a ul + p { margin-top: 12px; }
+.ai__a ul { margin: 10px 0 0 1.25em; }
+.ai__a li { margin-bottom: 7px; }
+.ai__box { display: flex; align-items: center; justify-content: space-between; width: 100%; max-width: 660px; margin: 26px auto 0; padding: 12px 12px 12px 20px; border: 1px solid #dedede; border-radius: 28px; color: #757575; box-shadow: 0 4px 14px -6px rgba(0, 0, 0, 0.14); }
+.ai__box i { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: #0d0d0d; }
+.ai__box svg { width: 18px; height: 18px; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.ai--claude { background: #faf9f5; color: #141413; }
+.ai--claude .ai__side { background: #f5f4ed; border-right: 1px solid #e8e6dc; }
+.ai--claude .ai__brand { font: 500 21px/1.2 var(--serif); }
+.ai--claude .ai__side .is-on { background: #e8e6dc; }
+.ai--claude .ai__q { margin-left: auto; border-radius: 13px; background: #efede4; }
+.ai--claude .ai__a { font: 400 18px/1.6 var(--serif); }
+.ai--claude .ai__use { width: fit-content; padding: 8px 14px 8px 10px; border: 1px solid #e0ddd0; border-radius: 10px; color: #5e5d59; }
+.ai--claude .ai__box { border-color: #dcd9cc; border-radius: 18px; background: #fff; color: #73726c; }
+.ai--claude .ai__box i { border-radius: 10px; background: #d97757; }
+.tl-asks { display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
+@media (max-width: 760px) {
+  .ai { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .ai__side { padding: 12px 12px 0; }
+  .ai--claude .ai__side { border-right: 0; }
+  .ai__side p, .ai__side small { display: none; }
+  .ai__brand { padding-bottom: 12px; }
+}
