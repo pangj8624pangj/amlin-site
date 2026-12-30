@@ -95,7 +95,7 @@ kbd { display: inline-block; padding: 2px 8px; border: 1px solid var(--line-stro
 .two li { margin-bottom: 9px; }
 .two p + p { margin-top: 12px; }
 .freebox { display: grid; grid-template-columns: 1fr 1fr; gap: 24px clamp(28px, 5vw, 64px); align-items: center; padding: clamp(24px, 4vw, 56px); border-radius: 18px; background: var(--sun); color: #2a2207; }
-.freebox h2 { margin-bottom: 14px; font-size: clamp(32px, 3.8vw, 52px); color: inherit; }
+.freebox h2 { margin-bottom: 14px; font-size: var(--t-small); color: inherit; }
 .freebox p { font-size: 17px; margin-bottom: 20px; }
 .freebox p:last-child { margin-bottom: 0; }
 .freebox ul { list-style: none; }
