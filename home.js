@@ -169,30 +169,6 @@
     v.autoplay = false; v.pause(); v.controls = true;
   });
 
-  // ---- iPhone beta: hand the request to the site's Intercom messenger ----
-  // The visitor sends the message, so nothing leaves the page on its own.
-  // Without Intercom (blocked, offline) it falls back to an email.
-  (function () {
-    var form = $('betaForm');
-    if (!form) return;
-    form.hidden = false;
-    $('betaMail').hidden = true;
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var email = $('betaEmail').value.trim();
-      var message = 'Please send me an invite to the Amlin for iPhone beta. My email is ' + email;
-      // until the widget loads, window.Intercom is a stub that only queues calls
-      if (typeof window.Intercom === 'function' && !window.Intercom.q) {
-        window.Intercom('update', { email: email });
-        window.Intercom('showNewMessage', message);
-        $('betaStatus').textContent = 'Your request is ready in the chat window. Press send and we’ll reply with an invite.';
-      } else {
-        location.href = 'mailto:support@amlin.ai?subject=' + encodeURIComponent('Amlin for iPhone beta') + '&body=' + encodeURIComponent(message);
-        $('betaStatus').textContent = 'Your request is ready in your email app. If nothing opened, write to support@amlin.ai.';
-      }
-    });
-  })();
-
   // ---- the pinwheel in the bar turns with the speed of the scroll ----
   (function () {
     var blades = document.querySelector('.pinwheel .pw-blades');

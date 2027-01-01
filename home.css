@@ -201,13 +201,9 @@
 .tier .btn + .btn { margin-top: 10px; }
 .tier__note { font-size: 14px; line-height: 1.5; margin-top: 14px; }
 .extras { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; margin-top: 28px; }
-.extras p, .extras form { max-width: 40em; }
-.extras p + p, .extras form { margin-top: 14px; }
-.extras form { display: flex; flex-wrap: wrap; gap: 8px; }
-.extras input { flex: 1 1 190px; min-width: 0; min-height: 50px; padding: 0 14px; font: 16px var(--sans); color: var(--ink); background: #fff; border: 1.5px solid rgba(28, 27, 24, 0.5); border-radius: 10px; }
+.extras p { max-width: 40em; }
+.extras p + p, .extras .btn { margin-top: 14px; }
 .home .extras .btn { min-height: 50px; }
-.extras__status { font-size: 15px; }
-.extras__status:empty { display: none; }
 .questions { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); gap: 24px clamp(32px, 6vw, 96px); margin-top: clamp(64px, 8vw, 120px); }
 .questions details { border-top: 1px solid var(--line-strong); }
 .questions summary { position: relative; list-style: none; cursor: pointer; padding: 18px 40px 18px 0; font: 500 21px/1.3 var(--serif); }
