@@ -20,7 +20,8 @@
       var notes = near.querySelectorAll('.fine, .micro')
       for (var j = 0; j < notes.length; j++) {
         notes[j].innerHTML = notes[j].innerHTML.replace(
-          /macOS 14 or later(, Apple silicon)?\./, 'iOS 17 or later. US App Store only for now.')
+          /runs on Macs with Apple silicon and macOS 14 or later\./,
+          'needs iOS 17 or later. For now, it’s only on the US App Store.')
       }
     }
   }
