@@ -33,7 +33,10 @@
 .asks :focus-visible, .private :focus-visible { outline-color: var(--cream) !important; }
 .on-phone { display: none; }
 /* a phone or tablet can't install a Mac app: download.html offers to send the link */
-@media (hover: none) and (pointer: coarse) { .on-mac { display: none; } .on-phone { display: inline; } }
+@media (hover: none) and (pointer: coarse) {
+  .on-mac { display: none; } .on-phone { display: inline; }
+  .home .btn:has(.on-phone)::before { display: none; }
+}
 
 /* ── hero ────────────────────────────────────────────── */
 .hero { color: var(--deep); padding: clamp(20px, 3vw, 40px) 0 clamp(48px, 6vw, 80px); }

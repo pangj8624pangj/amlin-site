@@ -1,0 +1,35 @@
+/* On an iPhone, every link to the Mac download goes to the App Store instead.
+ * Other devices keep the links as written: iPads, Android phones and computers
+ * go to download.html, which offers the Mac download or sends the link to a Mac.
+ * download.html has its own iPhone view and does not load this file. */
+(function () {
+  var STORE = 'https://apps.apple.com/us/app/id6837880484'
+  if (!/iPhone|iPod/.test(navigator.userAgent || '')) return
+
+  function swap() {
+    var links = document.querySelectorAll('a[href="download.html"]')
+    for (var i = 0; i < links.length; i++) {
+      var a = links[i]
+      a.href = STORE
+      if (!a.classList.contains('btn')) continue
+      a.textContent = a.closest('.nav') ? 'Get the app' : 'Get it on the App Store'
+      // The small print beside a button names the Mac's requirements.
+      var near = a.parentNode.classList.contains('cta-row') ? a.parentNode.parentNode : a.parentNode
+      var notes = near.querySelectorAll('.fine, .micro')
+      for (var j = 0; j < notes.length; j++) {
+        notes[j].innerHTML = notes[j].innerHTML.replace(
+          /macOS 14 or later(, Apple silicon)?\./, 'iOS 17 or later. US App Store only for now.')
+      }
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', swap)
+  else swap()
+
+  // An App Store tap is this phone's download start.
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="https://apps.apple.com/"]')
+    if (a && window.amlinTrackOnce && window.amlinIsAutomated && !window.amlinIsAutomated()) {
+      window.amlinTrackOnce('app_store_opened', {})
+    }
+  })
+})()

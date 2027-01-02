@@ -90,6 +90,8 @@ document.addEventListener('click', function (e) {
   var placement = host ? (host.id || String(host.className).split(' ')[0]) : 'page'
   if (href.indexOf('download.html') !== -1) {
     gtag('event', 'download_click', { placement: placement })
+  } else if (href.indexOf('apps.apple.com') !== -1) {
+    gtag('event', 'app_store_click', { placement: placement })
   } else if (href.indexOf('web-checkout') !== -1) {
     gtag('event', 'get_pro_click', {
       plan: href.indexOf('plan=annual') !== -1 ? 'annual' : 'monthly',

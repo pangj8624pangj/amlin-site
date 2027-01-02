@@ -11,6 +11,8 @@
  * pro_landing_viewed, download_blocked_mobile (a phone or tablet reached the
  * download page and was shown the send-to-Mac options) and download_link_sent
  * (they tapped email or copy).
+ * On an iPhone, app_store_opened is the download start: a tap on an App Store
+ * link (get-app.js, and download.html's own iPhone view).
  * The token below is the public project write key — the same value already
  * shipped inside every desktop build; it can only ingest, never read.
  *
