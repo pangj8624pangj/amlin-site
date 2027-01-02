@@ -22,7 +22,7 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="styles.css?v=22" />
   <script defer src="assets/ph.js"></script>
-  <script defer src="get-app.js?v=3"></script>
+  <script defer src="get-app.js?v=4"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -38,10 +38,18 @@
       },
       {
         "@type": "Question",
+        "name": "Does it work when I meet a candidate in person?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Start a note on your Mac and Amlin listens through its microphone. If you only have your phone with you, Amlin for iPhone can take the notes, and they show up on your Mac afterward. The iPhone app can't record phone or video calls, so use your Mac for those."
+        }
+      },
+      {
+        "@type": "Question",
         "name": "Where are the notes and transcripts stored?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Notes sync to your own account so your other Macs can reach them. Amlin stores the transcript only on the Mac that captured it, unless you choose to share it with an AI tool. Amlin does not store meeting audio. It is streamed for transcription to Deepgram, which keeps it to improve its speech models. Deleting a note deletes it from our servers too. The privacy policy has the details."
+          "text": "Notes sync to your own account so your other Macs and your iPhone can reach them. Amlin stores the transcript only on the Mac that captured it, unless you choose to share it with an AI tool. Transcripts from an iPhone sync to your account. Amlin does not store meeting audio. It is streamed for transcription to Deepgram, which keeps it to improve its speech models. Deleting a note deletes it from our servers too. The privacy policy has the details."
         }
       },
       {
@@ -115,7 +123,7 @@
       <div class="pillars four">
         <div class="pillar">
           <h3>Amlin keeps no recording</h3>
-          <p>Candidates tell you about their pay and why they want to leave, and Amlin never stores the audio. It is streamed for transcription to Deepgram, which keeps it to improve its speech models. What Amlin keeps is text: your notes, synced to your own account, and the transcript, stored only on your Mac. The <a href="privacy.html">privacy policy</a> explains this if a candidate asks.</p>
+          <p>Candidates tell you about their pay and why they want to leave, and Amlin never stores the audio. It is streamed for transcription to Deepgram, which keeps it to improve its speech models. What Amlin keeps is text: your notes, synced to your own account, and the transcript. A transcript from your Mac is stored only on that Mac, and one from your iPhone syncs to your account. The <a href="privacy.html">privacy policy</a> explains this if a candidate asks.</p>
         </div>
         <div class="pillar">
           <h3>Follow-ups with dates</h3>
@@ -155,8 +163,12 @@
           <p>No. Amlin runs on your Mac and captures the sound your Mac plays plus your microphone, so no bot joins and the candidate sees no extra attendee. Recording-consent rules vary by place, and our <a href="terms.html">terms</a> make telling participants and following the rules that apply to your calls your responsibility. You can say something like, "I'm using an app that transcribes this call for my notes. Is that okay?"</p>
         </details>
         <details>
+          <summary>Does it work when I meet a candidate in person?</summary>
+          <p>Yes. Start a note on your Mac and Amlin listens through its microphone. If you only have your phone with you, Amlin for iPhone can take the notes, and they show up on your Mac afterward. The iPhone app can't record phone or video calls, so use your Mac for those.</p>
+        </details>
+        <details>
           <summary>Where are the notes and transcripts stored?</summary>
-          <p>Notes sync to your own account so your other Macs can reach them. Amlin stores the transcript only on the Mac that captured it, unless you choose to share it with an AI tool. Amlin does not store meeting audio. It is streamed for transcription to Deepgram, which keeps it to improve its speech models. Deleting a note deletes it from our servers too. The <a href="privacy.html">privacy policy</a> has the details.</p>
+          <p>Notes sync to your own account so your other Macs and your iPhone can reach them. Amlin stores the transcript only on the Mac that captured it, unless you choose to share it with an AI tool. Transcripts from an iPhone sync to your account. Amlin does not store meeting audio. It is streamed for transcription to Deepgram, which keeps it to improve its speech models. Deleting a note deletes it from our servers too. The <a href="privacy.html">privacy policy</a> has the details.</p>
         </details>
         <details>
           <summary>Does it connect to my applicant tracking system?</summary>
@@ -183,7 +195,7 @@
       <h2>Try Amlin on your next candidate call.</h2>
       <p>The Free plan includes 4 meeting-hours a month with full note history.</p>
       <a class="btn btn-primary" href="download.html">Download for Mac</a>
-      <p class="micro" style="margin-top:16px">It’s free to start and runs on Macs with Apple silicon and macOS 14 or later.</p>
+      <p class="micro" style="margin-top:16px">It’s free to start and runs on Macs with Apple silicon and macOS 14 or later. There’s also an iPhone app for in-person meetings and dictation.</p>
     </div>
   </section>
 

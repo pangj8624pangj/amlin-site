@@ -19,9 +19,10 @@
       var near = a.parentNode.classList.contains('cta-row') ? a.parentNode.parentNode : a.parentNode
       var notes = near.querySelectorAll('.fine, .micro')
       for (var j = 0; j < notes.length; j++) {
-        notes[j].innerHTML = notes[j].innerHTML.replace(
-          /runs on Macs with Apple silicon and macOS 14 or later\./,
-          'needs iOS 17 or later. For now, it’s only on the US App Store.')
+        notes[j].innerHTML = notes[j].innerHTML
+          .replace(/(Clipboard history|Window Snap) is included in the Free plan\. Amlin /, '$1 is part of the Mac app. Amlin for iPhone ')
+          .replace(/runs on Macs with Apple silicon and macOS 14 or later\.( There’s also an iPhone app[^.]*\.)?/,
+            'needs iOS 17 or later. For now, it’s only on the US App Store. Use the Mac app to take notes on calls.')
       }
     }
   }
