@@ -1,6 +1,6 @@
 # Amlin
 
-> Amlin is a macOS app that combines an AI meeting notepad, live answers to customer questions during calls, system-wide voice dictation, a to-do list filled from your meetings, clipboard history, Window Snap for arranging windows from the keyboard, and an MCP server for ChatGPT, Claude, Meta Muse, Grok Build (formerly Cursor) and other AI tools. No bot joins your calls: Amlin captures system audio at the operating-system level on your own Mac, transcribes it live, and turns your rough notes into a summary when the meeting ends. Amlin never stores meeting audio; dictation runs entirely on-device.
+> Amlin is an app for Mac and iPhone. Both have meeting notes, dictation, and to-dos. The Mac app combines an AI meeting notepad, live answers to customer questions during calls, system-wide voice dictation, a to-do list filled from your meetings, clipboard history, Window Snap for arranging windows from the keyboard, and an MCP server for ChatGPT, Claude, Meta Muse, Grok Build (formerly Cursor) and other AI tools. No bot joins your calls: Amlin captures system audio at the operating-system level on your own Mac, transcribes it live, and turns your rough notes into a summary when the meeting ends. Amlin never stores meeting audio; dictation runs entirely on-device.
 
 Key facts (checked December 2026):
 

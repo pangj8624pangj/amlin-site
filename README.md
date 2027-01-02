@@ -1,6 +1,6 @@
 # amlin.ai
 
-Source for [amlin.ai](https://amlin.ai/), the website for Amlin, a Mac app for AI meeting notes, system-wide dictation, and a to-do list that fills itself. No bot joins your calls and Amlin never stores meeting audio.
+Source for [amlin.ai](https://amlin.ai/), the website for Amlin, a Mac and iPhone app for meeting notes, dictation and to-dos. No bot joins your calls and Amlin never stores meeting audio.
 
 Static HTML served by GitHub Pages. Pages worth reading:
 
