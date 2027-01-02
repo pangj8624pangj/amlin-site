@@ -12,7 +12,9 @@
       var a = links[i]
       a.href = STORE
       if (!a.classList.contains('btn')) continue
-      a.textContent = a.closest('.nav') ? 'Get the app' : 'Get it on the App Store'
+      // Apple's own badge, unaltered, in place of the button.
+      a.className = 'store-badge'
+      a.innerHTML = '<img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="120" height="40" />'
       // The small print beside a button names the Mac's requirements.
       var near = a.parentNode.classList.contains('cta-row') ? a.parentNode.parentNode : a.parentNode
       var notes = near.querySelectorAll('.fine, .micro')

@@ -83,7 +83,7 @@
 
 // ── CTA click events (fires only when GA is loaded, i.e. after consent) ────
 document.addEventListener('click', function (e) {
-  var a = e.target.closest ? e.target.closest('a.btn') : null
+  var a = e.target.closest ? e.target.closest('a.btn, a.store-badge') : null
   if (!a || typeof window.gtag !== 'function') return
   var href = a.getAttribute('href') || ''
   var host = a.closest('#pricing, .close-cta, .hero, .nav, .footer, .plan')
